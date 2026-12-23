@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "kinetika:colored_bricks_red",
+  "result": {
+    "id": "kinetika:colored_bricks_red_stairs",
+    "count": 1
+  }
+}

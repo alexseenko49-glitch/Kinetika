@@ -15,10 +15,8 @@ import net.minecraft.storage.WriteView;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.util.math.Direction;
 
-/** Takes items from the container behind it and sends them out of the front. Redstone stops it. */
+/** The fast extractor moves whole stacks four times as often. Takes items from the container behind it and sends them out of the front. Redstone stops it. */
 public class ExtractorEntity extends SyncedBlockEntity implements UsableBlockEntity {
-	private static final int INTERVAL = 8;
-	private static final int BATCH = 16;
 	private ItemStack filter = ItemStack.EMPTY;
 
 	public ExtractorEntity(BlockPos pos, BlockState state) {
@@ -27,11 +25,12 @@ public class ExtractorEntity extends SyncedBlockEntity implements UsableBlockEnt
 
 	@Override
 	public void tick() {
-		if (!world.isClient() && (world.getTime() + pos.asLong()) % INTERVAL == 0 && !world.isReceivingRedstonePower(pos)) {
+		boolean fast = getCachedState().isOf(com.kinetika.registry.KBlocks.FAST_EXTRACTOR);
+		if (!world.isClient() && (world.getTime() + pos.asLong()) % (fast ? 2 : 8) == 0 && !world.isReceivingRedstonePower(pos)) {
 			Direction facing = getCachedState().get(FacingEntityBlock.FACING);
 			Inventory source = HopperBlockEntity.getInventoryAt(world, pos.offset(facing.getOpposite()));
 			if (source != null) {
-				ItemStack taken = ItemTransfer.extract(source, facing, s -> ItemFilterItem.matches(filter, s), BATCH);
+				ItemStack taken = ItemTransfer.extract(source, facing, s -> ItemFilterItem.matches(filter, s), fast ? 64 : 16);
 				if (!taken.isEmpty()) {
 					ItemStack rest = ItemTransfer.eject(world, pos, facing, taken);
 					giveBack(source, rest);

@@ -23,6 +23,15 @@ public class FluidMixerEntity extends ProcessorEntity implements FluidHolder {
 		super(MachineType.BLENDING, 6, KBlockEntities.FLUID_MIXER, pos, state);
 	}
 
+	private FluidMixerEntity(ProcessorBlock block, BlockPos pos, BlockState state) {
+		super(block.machine, block.inputs, KBlockEntities.WET_PROCESSOR, pos, state);
+	}
+
+	/** Any {@link ProcessorBlock} that works with water. */
+	public static FluidMixerEntity of(BlockPos pos, BlockState state) {
+		return new FluidMixerEntity((ProcessorBlock) state.getBlock(), pos, state);
+	}
+
 	@Override
 	public MachineTank tank() {
 		return tank;

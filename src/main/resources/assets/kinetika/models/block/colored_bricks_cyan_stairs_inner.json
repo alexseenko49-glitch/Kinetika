@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/inner_stairs",
+  "textures": {
+    "bottom": "kinetika:block/colored_bricks_cyan",
+    "top": "kinetika:block/colored_bricks_cyan",
+    "side": "kinetika:block/colored_bricks_cyan"
+  }
+}

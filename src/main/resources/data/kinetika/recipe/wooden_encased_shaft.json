@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "kinetika:shaft",
+    "#minecraft:planks",
+    "#minecraft:planks",
+    "kinetika:tin_nugget"
+  ],
+  "result": {
+    "id": "kinetika:wooden_encased_shaft",
+    "count": 1
+  }
+}

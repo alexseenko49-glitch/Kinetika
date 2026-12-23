@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "RBR",
+    "GCG"
+  ],
+  "key": {
+    "R": "kinetika:rubber",
+    "B": "minecraft:bucket",
+    "G": "kinetika:small_gear",
+    "C": "kinetika:aluminium_casing"
+  },
+  "result": {
+    "id": "kinetika:milking_machine",
+    "count": 1
+  }
+}

@@ -12,6 +12,10 @@ public final class KWorldGen {
 	}
 
 	public static void init() {
+		for (String ore : new String[] {"ore_tungsten", "ore_bauxite"}) {
+			BiomeModifications.addFeature(BiomeSelectors.foundInOverworld(), GenerationStep.Feature.UNDERGROUND_ORES,
+				RegistryKey.of(RegistryKeys.PLACED_FEATURE, Kinetika.id(ore)));
+		}
 		BiomeModifications.addFeature(BiomeSelectors.foundInOverworld(), GenerationStep.Feature.UNDERGROUND_ORES,
 			RegistryKey.of(RegistryKeys.PLACED_FEATURE, Kinetika.id("ore_tin")));
 		BiomeModifications.addFeature(BiomeSelectors.foundInOverworld(), GenerationStep.Feature.LAKES,

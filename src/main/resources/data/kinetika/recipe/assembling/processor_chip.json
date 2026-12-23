@@ -1,0 +1,28 @@
+{
+  "type": "kinetika:assembling",
+  "inputs": [
+    {
+      "ingredient": "kinetika:circuit_board",
+      "count": 1
+    },
+    {
+      "ingredient": "kinetika:silicon",
+      "count": 2
+    },
+    {
+      "ingredient": "kinetika:gold_sheet",
+      "count": 1
+    },
+    {
+      "ingredient": "minecraft:redstone",
+      "count": 2
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:processor_chip",
+      "count": 1
+    }
+  ],
+  "time": 300
+}

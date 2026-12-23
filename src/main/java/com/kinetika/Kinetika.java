@@ -29,6 +29,7 @@ public class Kinetika implements ModInitializer {
 		KWorldGen.init();
 		KineticSolver.init();
 		ClockworkDrillItem.registerEvents();
+		com.kinetika.item.ClockworkChainsawItem.registerEvents();
 		BlueprintGuideItem.registerEvents();
 		LOGGER.info("Kinetika: {} blocks, {} items", KBlocks.ALL.size(), KItems.ALL.size());
 	}

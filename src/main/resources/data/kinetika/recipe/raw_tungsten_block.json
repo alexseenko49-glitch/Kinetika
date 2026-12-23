@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": "kinetika:raw_tungsten"
+  },
+  "result": {
+    "id": "kinetika:raw_tungsten_block",
+    "count": 1
+  }
+}

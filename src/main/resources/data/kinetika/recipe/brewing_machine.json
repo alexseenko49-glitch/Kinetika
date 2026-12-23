@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "THT",
+    " C "
+  ],
+  "key": {
+    "T": "kinetika:copper_sheet",
+    "H": "kinetika:heating_element",
+    "C": "kinetika:copper_casing"
+  },
+  "result": {
+    "id": "kinetika:brewing_machine",
+    "count": 1
+  }
+}

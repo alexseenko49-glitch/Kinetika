@@ -168,6 +168,7 @@ ADVANCEMENTS = {
 }
 
 # ---------------------------------------------------------------- version 1.1
+import content12
 import content11 as v11
 for _name, (_en, _ru) in v11.EXTRA.items():
     _table = BLOCKS if _name in BLOCKS else ITEMS

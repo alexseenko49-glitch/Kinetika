@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "kinetika:block/bauxite_bricks",
+    "top": "kinetika:block/bauxite_bricks",
+    "side": "kinetika:block/bauxite_bricks"
+  }
+}

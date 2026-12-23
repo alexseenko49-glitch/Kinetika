@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "kinetika:block/lift_chute"
+    },
+    "facing=east": {
+      "model": "kinetika:block/lift_chute",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "kinetika:block/lift_chute",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "kinetika:block/lift_chute",
+      "y": 270
+    }
+  }
+}

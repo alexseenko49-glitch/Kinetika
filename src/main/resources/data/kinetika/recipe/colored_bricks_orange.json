@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "#D#",
+    "###"
+  ],
+  "key": {
+    "D": "minecraft:orange_dye",
+    "#": "kinetika:factory_bricks"
+  },
+  "result": {
+    "id": "kinetika:colored_bricks_orange",
+    "count": 8
+  }
+}

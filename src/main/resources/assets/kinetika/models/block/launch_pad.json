@@ -1,0 +1,152 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "kinetika:block/tuff_casing",
+    "launch_pad_side": "kinetika:block/launch_pad_side",
+    "tuff_casing": "kinetika:block/tuff_casing",
+    "launch_pad_top": "kinetika:block/launch_pad_top"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        6,
+        16
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            5,
+            16,
+            11
+          ],
+          "texture": "#launch_pad_side",
+          "cullface": "north"
+        },
+        "south": {
+          "uv": [
+            0,
+            5,
+            16,
+            11
+          ],
+          "texture": "#launch_pad_side",
+          "cullface": "south"
+        },
+        "west": {
+          "uv": [
+            0,
+            5,
+            16,
+            11
+          ],
+          "texture": "#launch_pad_side",
+          "cullface": "west"
+        },
+        "east": {
+          "uv": [
+            0,
+            5,
+            16,
+            11
+          ],
+          "texture": "#launch_pad_side",
+          "cullface": "east"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#tuff_casing"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#tuff_casing",
+          "cullface": "down"
+        }
+      }
+    },
+    {
+      "from": [
+        1,
+        6,
+        1
+      ],
+      "to": [
+        15,
+        8,
+        15
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            1,
+            8,
+            15,
+            10
+          ],
+          "texture": "#launch_pad_side"
+        },
+        "south": {
+          "uv": [
+            1,
+            8,
+            15,
+            10
+          ],
+          "texture": "#launch_pad_side"
+        },
+        "west": {
+          "uv": [
+            1,
+            8,
+            15,
+            10
+          ],
+          "texture": "#launch_pad_side"
+        },
+        "east": {
+          "uv": [
+            1,
+            8,
+            15,
+            10
+          ],
+          "texture": "#launch_pad_side"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#launch_pad_top"
+        },
+        "down": {
+          "uv": [
+            1,
+            1,
+            15,
+            15
+          ],
+          "texture": "#launch_pad_side"
+        }
+      }
+    }
+  ]
+}

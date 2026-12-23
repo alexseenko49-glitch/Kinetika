@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "B",
+    "P",
+    "B"
+  ],
+  "key": {
+    "B": "kinetika:bronze_gear",
+    "P": "kinetika:mechanical_pump"
+  },
+  "result": {
+    "id": "kinetika:bronze_mechanical_pump",
+    "count": 1
+  }
+}

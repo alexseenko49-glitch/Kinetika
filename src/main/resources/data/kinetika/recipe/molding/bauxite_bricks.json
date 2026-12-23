@@ -1,0 +1,16 @@
+{
+  "type": "kinetika:molding",
+  "inputs": [
+    {
+      "ingredient": "kinetika:bauxite",
+      "count": 4
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:bauxite_bricks",
+      "count": 6
+    }
+  ],
+  "time": 80
+}

@@ -1,0 +1,16 @@
+{
+  "type": "kinetika:compacting",
+  "inputs": [
+    {
+      "ingredient": "minecraft:bone_meal",
+      "count": 6
+    }
+  ],
+  "outputs": [
+    {
+      "id": "minecraft:bone_block",
+      "count": 1
+    }
+  ],
+  "time": 60
+}

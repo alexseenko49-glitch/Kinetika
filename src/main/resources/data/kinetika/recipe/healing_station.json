@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "LGL",
+    "PCP"
+  ],
+  "key": {
+    "L": "kinetika:lens",
+    "G": "minecraft:golden_apple",
+    "P": "kinetika:processor_chip",
+    "C": "kinetika:aluminium_casing"
+  },
+  "result": {
+    "id": "kinetika:healing_station",
+    "count": 1
+  }
+}

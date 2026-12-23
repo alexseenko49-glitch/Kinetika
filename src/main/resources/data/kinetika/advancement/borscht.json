@@ -1,0 +1,27 @@
+{
+  "parent": "kinetika:soda",
+  "display": {
+    "icon": {
+      "id": "kinetika:borscht"
+    },
+    "title": {
+      "translate": "advancements.kinetika.borscht.title"
+    },
+    "description": {
+      "translate": "advancements.kinetika.borscht.description"
+    },
+    "frame": "task"
+  },
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:borscht"
+          }
+        ]
+      }
+    }
+  }
+}

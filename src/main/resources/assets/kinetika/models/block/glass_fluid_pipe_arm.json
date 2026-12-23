@@ -1,0 +1,149 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "kinetika:block/glass_pipe_end",
+    "glass_pipe": "kinetika:block/glass_pipe",
+    "glass_pipe_end": "kinetika:block/glass_pipe_end",
+    "copper_casing": "kinetika:block/copper_casing"
+  },
+  "elements": [
+    {
+      "from": [
+        4.01,
+        4.01,
+        0
+      ],
+      "to": [
+        11.99,
+        11.99,
+        4
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            4.01,
+            4.01,
+            11.99,
+            11.99
+          ],
+          "texture": "#glass_pipe",
+          "cullface": "north"
+        },
+        "south": {
+          "uv": [
+            4.01,
+            4.01,
+            11.99,
+            11.99
+          ],
+          "texture": "#glass_pipe"
+        },
+        "west": {
+          "uv": [
+            0,
+            4.01,
+            4,
+            11.99
+          ],
+          "texture": "#glass_pipe"
+        },
+        "east": {
+          "uv": [
+            12,
+            4.01,
+            16,
+            11.99
+          ],
+          "texture": "#glass_pipe"
+        },
+        "up": {
+          "uv": [
+            4.01,
+            0,
+            11.99,
+            4
+          ],
+          "texture": "#glass_pipe"
+        },
+        "down": {
+          "uv": [
+            4.01,
+            12,
+            11.99,
+            16
+          ],
+          "texture": "#glass_pipe"
+        }
+      }
+    },
+    {
+      "from": [
+        3.2,
+        3.2,
+        0
+      ],
+      "to": [
+        12.8,
+        12.8,
+        1.5
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#glass_pipe_end",
+          "cullface": "north"
+        },
+        "south": {
+          "uv": [
+            3.2,
+            3.2,
+            12.8,
+            12.8
+          ],
+          "texture": "#copper_casing"
+        },
+        "west": {
+          "uv": [
+            0,
+            3.2,
+            1.5,
+            12.8
+          ],
+          "texture": "#copper_casing"
+        },
+        "east": {
+          "uv": [
+            14.5,
+            3.2,
+            16,
+            12.8
+          ],
+          "texture": "#copper_casing"
+        },
+        "up": {
+          "uv": [
+            3.2,
+            0,
+            12.8,
+            1.5
+          ],
+          "texture": "#copper_casing"
+        },
+        "down": {
+          "uv": [
+            3.2,
+            14.5,
+            12.8,
+            16
+          ],
+          "texture": "#copper_casing"
+        }
+      }
+    }
+  ]
+}

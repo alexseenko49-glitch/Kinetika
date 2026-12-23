@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SBS",
+    "BPB",
+    "SBS"
+  ],
+  "key": {
+    "S": "kinetika:steel_sheet",
+    "B": "kinetika:aluminium_nugget",
+    "P": "kinetika:propeller"
+  },
+  "result": {
+    "id": "kinetika:exhaust_vent",
+    "count": 4
+  }
+}

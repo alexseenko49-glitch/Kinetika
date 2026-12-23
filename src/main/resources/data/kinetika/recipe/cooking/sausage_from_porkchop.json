@@ -1,0 +1,16 @@
+{
+  "type": "kinetika:cooking",
+  "inputs": [
+    {
+      "ingredient": "minecraft:porkchop",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:sausage",
+      "count": 2
+    }
+  ],
+  "time": 100
+}

@@ -1,0 +1,16 @@
+{
+  "type": "kinetika:polishing",
+  "inputs": [
+    {
+      "ingredient": "minecraft:basalt",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "minecraft:polished_basalt",
+      "count": 1
+    }
+  ],
+  "time": 40
+}

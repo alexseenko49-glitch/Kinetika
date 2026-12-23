@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###"
+  ],
+  "key": {
+    "#": "kinetika:bauxite_bricks"
+  },
+  "result": {
+    "id": "kinetika:bauxite_brick_slab",
+    "count": 6
+  }
+}

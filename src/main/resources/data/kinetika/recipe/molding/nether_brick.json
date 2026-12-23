@@ -1,0 +1,16 @@
+{
+  "type": "kinetika:molding",
+  "inputs": [
+    {
+      "ingredient": "minecraft:netherrack",
+      "count": 2
+    }
+  ],
+  "outputs": [
+    {
+      "id": "minecraft:nether_brick",
+      "count": 3
+    }
+  ],
+  "time": 80
+}

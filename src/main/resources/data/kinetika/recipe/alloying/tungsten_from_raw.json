@@ -1,0 +1,20 @@
+{
+  "type": "kinetika:alloying",
+  "inputs": [
+    {
+      "ingredient": "kinetika:raw_tungsten",
+      "count": 1
+    },
+    {
+      "ingredient": "kinetika:coal_dust",
+      "count": 3
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:tungsten_ingot",
+      "count": 1
+    }
+  ],
+  "time": 500
+}

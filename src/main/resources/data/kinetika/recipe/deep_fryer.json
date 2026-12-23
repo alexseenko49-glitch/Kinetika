@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "I I",
+    "HCH"
+  ],
+  "key": {
+    "I": "kinetika:steel_sheet",
+    "H": "kinetika:heating_element",
+    "C": "kinetika:steel_casing"
+  },
+  "result": {
+    "id": "kinetika:deep_fryer",
+    "count": 1
+  }
+}

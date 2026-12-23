@@ -1,6 +1,8 @@
 {
   "values": [
     "kinetika:factory_brick_wall",
-    "kinetika:dark_factory_brick_wall"
+    "kinetika:dark_factory_brick_wall",
+    "kinetika:bauxite_brick_wall",
+    "kinetika:monitor_wall"
   ]
 }

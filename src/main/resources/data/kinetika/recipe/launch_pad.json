@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PPP",
+    "SCS"
+  ],
+  "key": {
+    "P": "kinetika:rubber",
+    "S": "kinetika:spring",
+    "C": "kinetika:tuff_casing"
+  },
+  "result": {
+    "id": "kinetika:launch_pad",
+    "count": 1
+  }
+}

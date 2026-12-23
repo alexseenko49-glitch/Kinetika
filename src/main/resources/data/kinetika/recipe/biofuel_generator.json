@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PBP",
+    "KCK",
+    "GFG"
+  ],
+  "key": {
+    "P": "kinetika:engine_piston",
+    "B": "minecraft:composter",
+    "K": "kinetika:copper_coil",
+    "C": "kinetika:copper_casing",
+    "G": "kinetika:bronze_gear",
+    "F": "minecraft:furnace"
+  },
+  "result": {
+    "id": "kinetika:biofuel_generator",
+    "count": 1
+  }
+}

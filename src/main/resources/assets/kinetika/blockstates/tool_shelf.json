@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "kinetika:block/tool_shelf"
+    },
+    "facing=east": {
+      "model": "kinetika:block/tool_shelf",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "kinetika:block/tool_shelf",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "kinetika:block/tool_shelf",
+      "y": 270
+    }
+  }
+}

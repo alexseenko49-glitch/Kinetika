@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ABA",
+    "UCU"
+  ],
+  "key": {
+    "A": "kinetika:aluminium_sheet",
+    "B": "minecraft:ender_pearl",
+    "U": "kinetika:drive_unit",
+    "C": "kinetika:aluminium_casing"
+  },
+  "result": {
+    "id": "kinetika:elevator",
+    "count": 2
+  }
+}

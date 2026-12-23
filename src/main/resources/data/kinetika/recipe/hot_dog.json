@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "kinetika:burger_bun",
+    "kinetika:sausage",
+    "kinetika:ketchup"
+  ],
+  "result": {
+    "id": "kinetika:hot_dog",
+    "count": 1
+  }
+}

@@ -105,7 +105,7 @@ public class KineticRenderer<T extends KineticBlockEntity> implements BlockEntit
 			return;
 		}
 		for (Direction face : Direction.values()) {
-			if (block.hasShaft(state, face)) {
+			if (block.hasShaft(state, face) && !(block == KBlocks.GLASS_ENCASED_SHAFT || block == KBlocks.LIFT_CHUTE && face.getAxis().isVertical())) {
 				BlockPos neighbor = be.getPos().offset(face);
 				if (!be.getWorld().getBlockState(neighbor).isOpaqueFullCube()) {
 					Matrix4f at = spin(face, degrees * block.faceFactor(state, face));
@@ -125,15 +125,23 @@ public class KineticRenderer<T extends KineticBlockEntity> implements BlockEntit
 			out.add(PartModels.SHAFT, spin(dir, degrees));
 		} else if (kinetic.getCog(state) != CogType.NONE && state.getRenderType() == BlockRenderType.INVISIBLE) {
 			out.add(PartModels.SHAFT, spin(dir, degrees));
-			boolean steel = block == KBlocks.STEEL_COGWHEEL || block == KBlocks.LARGE_STEEL_COGWHEEL;
-			var wheel = kinetic.getCog(state) == CogType.SMALL ? steel ? PartModels.STEEL_COGWHEEL : PartModels.COGWHEEL
-				: steel ? PartModels.LARGE_STEEL_COGWHEEL : PartModels.LARGE_COGWHEEL;
+			var wheel = block == KBlocks.STEEL_COGWHEEL ? PartModels.STEEL_COGWHEEL : block == KBlocks.LARGE_STEEL_COGWHEEL ? PartModels.LARGE_STEEL_COGWHEEL
+				: block == KBlocks.BRONZE_COGWHEEL ? PartModels.BRONZE_COGWHEEL : block == KBlocks.LARGE_BRONZE_COGWHEEL ? PartModels.LARGE_BRONZE_COGWHEEL
+				: kinetic.getCog(state) == CogType.SMALL ? PartModels.COGWHEEL : PartModels.LARGE_COGWHEEL;
 			out.add(wheel, spin(dir, degrees + meshOffset(be.getPos(), dir.getAxis(), kinetic.getCog(state))));
-		} else if (block == KBlocks.MECHANICAL_PUMP) {
+		} else if (block == KBlocks.MECHANICAL_PUMP || block == KBlocks.BRONZE_MECHANICAL_PUMP) {
 			out.add(PartModels.PUMP_GEAR, spin(dir, degrees + dir.getDirection().offset() * meshOffset(be.getPos(), dir.getAxis(), CogType.SMALL)));
 		} else if (block == KBlocks.FLYWHEEL) {
 			out.add(PartModels.SHAFT, spin(dir, degrees));
 			out.add(PartModels.FLYWHEEL, spin(dir, degrees));
+		} else if (block == KBlocks.STEEL_FLYWHEEL) {
+			out.add(PartModels.SHAFT, spin(dir, degrees));
+			out.add(PartModels.STEEL_FLYWHEEL, spin(dir, degrees));
+		} else if (block == KBlocks.GLASS_ENCASED_SHAFT) {
+			out.add(PartModels.SHAFT, spin(dir, degrees));
+		} else if (block == KBlocks.TUNNEL_BORER) {
+			// the cutter head covers most of the 3x3 face
+			out.add(PartModels.BORER_HEAD, spin(dir, degrees).translate(0.5f, 0, 0.5f).scale(2.7f, 1, 2.7f).translate(-0.5f, 0, -0.5f));
 		} else if (block == KBlocks.SPEED_GAUGE) {
 			out.add(PartModels.NEEDLE, needle(state, Math.abs(be.getSpeed()) / 256f));
 		} else if (block == KBlocks.STRESS_GAUGE) {

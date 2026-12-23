@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "GGG",
+    "CMC",
+    "PPP"
+  ],
+  "key": {
+    "G": "minecraft:glass",
+    "C": "kinetika:cable",
+    "M": "kinetika:processor_chip",
+    "P": "kinetika:plastic"
+  },
+  "result": {
+    "id": "kinetika:monitor_wall",
+    "count": 4
+  }
+}

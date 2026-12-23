@@ -1,0 +1,149 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "kinetika:block/steel_casing",
+    "fast_extractor_side": "kinetika:block/fast_extractor_side",
+    "fast_extractor_back": "kinetika:block/fast_extractor_back",
+    "steel_casing": "kinetika:block/steel_casing",
+    "fast_extractor_front": "kinetika:block/fast_extractor_front"
+  },
+  "elements": [
+    {
+      "from": [
+        3,
+        0,
+        3
+      ],
+      "to": [
+        13,
+        12,
+        13
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#fast_extractor_side"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#fast_extractor_side"
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#fast_extractor_side"
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#fast_extractor_side"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#fast_extractor_side"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#fast_extractor_back",
+          "cullface": "down"
+        }
+      }
+    },
+    {
+      "from": [
+        2,
+        11,
+        2
+      ],
+      "to": [
+        14,
+        14,
+        14
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            2,
+            2,
+            14,
+            5
+          ],
+          "texture": "#steel_casing"
+        },
+        "south": {
+          "uv": [
+            2,
+            2,
+            14,
+            5
+          ],
+          "texture": "#steel_casing"
+        },
+        "west": {
+          "uv": [
+            2,
+            2,
+            14,
+            5
+          ],
+          "texture": "#steel_casing"
+        },
+        "east": {
+          "uv": [
+            2,
+            2,
+            14,
+            5
+          ],
+          "texture": "#steel_casing"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#fast_extractor_front"
+        },
+        "down": {
+          "uv": [
+            2,
+            2,
+            14,
+            14
+          ],
+          "texture": "#steel_casing"
+        }
+      }
+    }
+  ]
+}

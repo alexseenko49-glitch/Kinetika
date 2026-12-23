@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "#D#",
+    "###"
+  ],
+  "key": {
+    "D": "minecraft:light_blue_dye",
+    "#": "kinetika:factory_bricks"
+  },
+  "result": {
+    "id": "kinetika:colored_bricks_light_blue",
+    "count": 8
+  }
+}

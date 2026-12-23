@@ -1,0 +1,16 @@
+{
+  "type": "kinetika:polishing",
+  "inputs": [
+    {
+      "ingredient": "minecraft:blackstone",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "minecraft:polished_blackstone",
+      "count": 1
+    }
+  ],
+  "time": 40
+}

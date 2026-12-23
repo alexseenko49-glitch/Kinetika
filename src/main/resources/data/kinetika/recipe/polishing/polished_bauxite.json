@@ -1,0 +1,16 @@
+{
+  "type": "kinetika:polishing",
+  "inputs": [
+    {
+      "ingredient": "kinetika:bauxite",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:polished_bauxite",
+      "count": 1
+    }
+  ],
+  "time": 40
+}

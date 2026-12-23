@@ -1,0 +1,155 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "kinetika:block/tungsten_casing",
+    "xp_collector_front_on": "kinetika:block/xp_collector_front_on",
+    "xp_collector_side": "kinetika:block/xp_collector_side",
+    "tungsten_port": "kinetika:block/tungsten_port",
+    "xp_collector_top": "kinetika:block/xp_collector_top",
+    "tungsten_casing": "kinetika:block/tungsten_casing"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#xp_collector_front_on",
+          "cullface": "north"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#xp_collector_side",
+          "cullface": "south"
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#tungsten_port",
+          "cullface": "west"
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#tungsten_port",
+          "cullface": "east"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#xp_collector_top",
+          "cullface": "up"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#tungsten_casing",
+          "cullface": "down"
+        }
+      }
+    },
+    {
+      "from": [
+        5.5,
+        16,
+        5.5
+      ],
+      "to": [
+        10.5,
+        18,
+        10.5
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            5.5,
+            0,
+            10.5,
+            2
+          ],
+          "texture": "#tungsten_casing"
+        },
+        "south": {
+          "uv": [
+            5.5,
+            0,
+            10.5,
+            2
+          ],
+          "texture": "#tungsten_casing"
+        },
+        "west": {
+          "uv": [
+            5.5,
+            0,
+            10.5,
+            2
+          ],
+          "texture": "#tungsten_casing"
+        },
+        "east": {
+          "uv": [
+            5.5,
+            0,
+            10.5,
+            2
+          ],
+          "texture": "#tungsten_casing"
+        },
+        "up": {
+          "uv": [
+            5.5,
+            5.5,
+            10.5,
+            10.5
+          ],
+          "texture": "#tungsten_casing"
+        },
+        "down": {
+          "uv": [
+            5.5,
+            5.5,
+            10.5,
+            10.5
+          ],
+          "texture": "#tungsten_casing"
+        }
+      }
+    }
+  ]
+}

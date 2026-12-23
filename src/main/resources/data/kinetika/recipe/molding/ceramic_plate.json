@@ -1,0 +1,20 @@
+{
+  "type": "kinetika:molding",
+  "inputs": [
+    {
+      "ingredient": "minecraft:clay_ball",
+      "count": 2
+    },
+    {
+      "ingredient": "kinetika:alumina",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:ceramic_plate",
+      "count": 2
+    }
+  ],
+  "time": 100
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SLS",
+    "CLC",
+    "SLS"
+  ],
+  "key": {
+    "S": "kinetika:steel_sheet",
+    "L": "minecraft:lever",
+    "C": "kinetika:cable"
+  },
+  "result": {
+    "id": "kinetika:switchboard",
+    "count": 4
+  }
+}

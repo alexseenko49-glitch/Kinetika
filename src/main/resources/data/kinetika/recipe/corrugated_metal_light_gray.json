@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    " D ",
+    "###"
+  ],
+  "key": {
+    "D": "minecraft:light_gray_dye",
+    "#": "kinetika:aluminium_sheet"
+  },
+  "result": {
+    "id": "kinetika:corrugated_metal_light_gray",
+    "count": 12
+  }
+}

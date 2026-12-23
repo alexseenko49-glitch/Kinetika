@@ -1,0 +1,26 @@
+{
+  "type": "kinetika:fermenting",
+  "inputs": [
+    {
+      "ingredient": "minecraft:bread",
+      "count": 1
+    },
+    {
+      "ingredient": "minecraft:sugar",
+      "count": 1
+    },
+    {
+      "ingredient": "minecraft:glass_bottle",
+      "count": 3
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:kvass",
+      "count": 3
+    }
+  ],
+  "time": 400,
+  "fluid": "minecraft:water",
+  "fluid_amount": 750
+}

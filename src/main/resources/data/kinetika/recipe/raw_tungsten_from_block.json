@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "kinetika:raw_tungsten_block"
+  ],
+  "result": {
+    "id": "kinetika:raw_tungsten",
+    "count": 9
+  }
+}

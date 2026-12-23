@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "kinetika:block/server_rack"
+    },
+    "facing=east": {
+      "model": "kinetika:block/server_rack",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "kinetika:block/server_rack",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "kinetika:block/server_rack",
+      "y": 270
+    }
+  }
+}

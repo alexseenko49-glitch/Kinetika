@@ -1,0 +1,28 @@
+{
+  "type": "kinetika:baking",
+  "inputs": [
+    {
+      "ingredient": "kinetika:dough",
+      "count": 1
+    },
+    {
+      "ingredient": "kinetika:butter",
+      "count": 1
+    },
+    {
+      "ingredient": "minecraft:sugar",
+      "count": 1
+    },
+    {
+      "ingredient": "minecraft:sweet_berries",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:cupcake",
+      "count": 2
+    }
+  ],
+  "time": 100
+}

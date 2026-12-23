@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BUB",
+    " C "
+  ],
+  "key": {
+    "B": "kinetika:bronze_sheet",
+    "U": "minecraft:barrel",
+    "C": "kinetika:bronze_casing"
+  },
+  "result": {
+    "id": "kinetika:fermenter",
+    "count": 1
+  }
+}

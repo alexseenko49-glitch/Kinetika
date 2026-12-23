@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BBB",
+    "SCS"
+  ],
+  "key": {
+    "B": "kinetika:conveyor_belt",
+    "S": "kinetika:shaft",
+    "C": "kinetika:bronze_casing"
+  },
+  "result": {
+    "id": "kinetika:treadmill",
+    "count": 1
+  }
+}

@@ -47,7 +47,7 @@ public class PumpEntity extends KineticBlockEntity {
 			return;
 		}
 		Network in = explore(world, facing.getOpposite());
-		long budget = (long) (FluidConstants.BUCKET / 20f * INTERVAL * workRate());
+		long budget = (long) (FluidConstants.BUCKET / 20f * INTERVAL * workRate() * (getCachedState().isOf(com.kinetika.registry.KBlocks.BRONZE_MECHANICAL_PUMP) ? 3 : 1));
 		for (Storage<FluidVariant> target : out.tanks) {
 			for (Storage<FluidVariant> source : in.tanks) {
 				if (budget > 0 && source != target) {

@@ -1,0 +1,16 @@
+{
+  "type": "kinetika:compacting",
+  "inputs": [
+    {
+      "ingredient": "minecraft:wheat",
+      "count": 6
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:biomass",
+      "count": 1
+    }
+  ],
+  "time": 60
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "WGL",
+    " C "
+  ],
+  "key": {
+    "W": "minecraft:water_bucket",
+    "G": "kinetika:steel_gear",
+    "L": "minecraft:lava_bucket",
+    "C": "kinetika:steel_casing"
+  },
+  "result": {
+    "id": "kinetika:cobble_generator",
+    "count": 1
+  }
+}

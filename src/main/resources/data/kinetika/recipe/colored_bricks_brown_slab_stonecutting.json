@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "kinetika:colored_bricks_brown",
+  "result": {
+    "id": "kinetika:colored_bricks_brown_slab",
+    "count": 2
+  }
+}

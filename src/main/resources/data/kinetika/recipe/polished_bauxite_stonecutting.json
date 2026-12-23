@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "kinetika:bauxite",
+  "result": {
+    "id": "kinetika:polished_bauxite",
+    "count": 1
+  }
+}

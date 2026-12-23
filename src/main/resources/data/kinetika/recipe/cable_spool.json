@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "S",
+    "C",
+    "S"
+  ],
+  "key": {
+    "S": "#minecraft:wooden_slabs",
+    "C": "kinetika:cable"
+  },
+  "result": {
+    "id": "kinetika:cable_spool",
+    "count": 1
+  }
+}

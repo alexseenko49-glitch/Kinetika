@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "kinetika:bauxite_bricks",
+  "result": {
+    "id": "kinetika:bauxite_brick_wall",
+    "count": 1
+  }
+}

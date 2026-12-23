@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "kinetika:tungsten_ingot"
+  ],
+  "result": {
+    "id": "kinetika:tungsten_nugget",
+    "count": 9
+  }
+}

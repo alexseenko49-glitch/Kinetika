@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CBC",
+    "BGB",
+    "CBC"
+  ],
+  "key": {
+    "C": "kinetika:steel_cogwheel",
+    "B": "kinetika:bearing",
+    "G": "kinetika:gearbox"
+  },
+  "result": {
+    "id": "kinetika:universal_gearbox",
+    "count": 1
+  }
+}

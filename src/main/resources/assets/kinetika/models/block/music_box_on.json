@@ -1,0 +1,155 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "kinetika:block/bronze_casing",
+    "music_box_front_on": "kinetika:block/music_box_front_on",
+    "music_box_side": "kinetika:block/music_box_side",
+    "bronze_port": "kinetika:block/bronze_port",
+    "music_box_top": "kinetika:block/music_box_top",
+    "bronze_casing": "kinetika:block/bronze_casing"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#music_box_front_on",
+          "cullface": "north"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#music_box_side",
+          "cullface": "south"
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#bronze_port",
+          "cullface": "west"
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#bronze_port",
+          "cullface": "east"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#music_box_top",
+          "cullface": "up"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#bronze_casing",
+          "cullface": "down"
+        }
+      }
+    },
+    {
+      "from": [
+        1,
+        16,
+        13.5
+      ],
+      "to": [
+        15,
+        24,
+        15
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            1,
+            0,
+            15,
+            8
+          ],
+          "texture": "#music_box_side"
+        },
+        "south": {
+          "uv": [
+            1,
+            0,
+            15,
+            8
+          ],
+          "texture": "#music_box_side"
+        },
+        "west": {
+          "uv": [
+            13.5,
+            0,
+            15,
+            8
+          ],
+          "texture": "#music_box_side"
+        },
+        "east": {
+          "uv": [
+            1,
+            0,
+            2.5,
+            8
+          ],
+          "texture": "#music_box_side"
+        },
+        "up": {
+          "uv": [
+            1,
+            13.5,
+            15,
+            15
+          ],
+          "texture": "#music_box_side"
+        },
+        "down": {
+          "uv": [
+            1,
+            1,
+            15,
+            2.5
+          ],
+          "texture": "#music_box_side"
+        }
+      }
+    }
+  ]
+}

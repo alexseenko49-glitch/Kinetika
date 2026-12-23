@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "key": {
+    "#": "kinetika:bauxite"
+  },
+  "result": {
+    "id": "kinetika:polished_bauxite",
+    "count": 4
+  }
+}

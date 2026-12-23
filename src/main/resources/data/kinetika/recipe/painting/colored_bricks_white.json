@@ -1,0 +1,20 @@
+{
+  "type": "kinetika:painting",
+  "inputs": [
+    {
+      "ingredient": "kinetika:factory_bricks",
+      "count": 16
+    },
+    {
+      "ingredient": "minecraft:white_dye",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:colored_bricks_white",
+      "count": 16
+    }
+  ],
+  "time": 100
+}

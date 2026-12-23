@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "GLG",
+    " C "
+  ],
+  "key": {
+    "G": "kinetika:bronze_gear",
+    "L": "minecraft:loom",
+    "C": "kinetika:bronze_casing"
+  },
+  "result": {
+    "id": "kinetika:mechanical_loom",
+    "count": 1
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "GLG",
+    "KCK"
+  ],
+  "key": {
+    "G": "minecraft:glass",
+    "L": "kinetika:lens",
+    "K": "kinetika:copper_coil",
+    "C": "kinetika:aluminium_casing"
+  },
+  "result": {
+    "id": "kinetika:crystallizer",
+    "count": 1
+  }
+}

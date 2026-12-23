@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "RRR",
+    "RRR"
+  ],
+  "key": {
+    "R": "kinetika:aluminium_ingot"
+  },
+  "result": {
+    "id": "kinetika:radiator",
+    "count": 3
+  }
+}

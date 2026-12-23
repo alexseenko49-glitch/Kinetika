@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "GDG",
+    "RLR",
+    "GDG"
+  ],
+  "key": {
+    "G": "minecraft:glass",
+    "D": "minecraft:lime_dye",
+    "R": "minecraft:redstone",
+    "L": "minecraft:glowstone"
+  },
+  "result": {
+    "id": "kinetika:neon_lamp_lime",
+    "count": 4
+  }
+}

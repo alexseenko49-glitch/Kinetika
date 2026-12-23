@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "kinetika:shaft",
+    "kinetika:bronze_sheet",
+    "kinetika:bronze_sheet"
+  ],
+  "result": {
+    "id": "kinetika:large_bronze_cogwheel",
+    "count": 1
+  }
+}

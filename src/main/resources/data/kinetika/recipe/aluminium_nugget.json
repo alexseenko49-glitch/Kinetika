@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "kinetika:aluminium_ingot"
+  ],
+  "result": {
+    "id": "kinetika:aluminium_nugget",
+    "count": 9
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SNS",
+    "S S",
+    "SNS"
+  ],
+  "key": {
+    "S": "kinetika:steel_sheet",
+    "N": "kinetika:steel_nugget"
+  },
+  "result": {
+    "id": "kinetika:steel_barrel",
+    "count": 3
+  }
+}

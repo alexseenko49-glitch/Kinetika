@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "RYB",
+    "SCS"
+  ],
+  "key": {
+    "R": "minecraft:red_dye",
+    "Y": "minecraft:yellow_dye",
+    "B": "minecraft:blue_dye",
+    "S": "kinetika:aluminium_sheet",
+    "C": "kinetika:aluminium_casing"
+  },
+  "result": {
+    "id": "kinetika:painting_machine",
+    "count": 1
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "kinetika:painted_plating_gray",
+  "result": {
+    "id": "kinetika:painted_plating_gray_stairs",
+    "count": 1
+  }
+}

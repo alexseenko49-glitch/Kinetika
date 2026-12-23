@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "R R",
+    "RRR",
+    "R R"
+  ],
+  "key": {
+    "R": "kinetika:bronze_ingot"
+  },
+  "result": {
+    "id": "kinetika:bronze_ladder",
+    "count": 12
+  }
+}

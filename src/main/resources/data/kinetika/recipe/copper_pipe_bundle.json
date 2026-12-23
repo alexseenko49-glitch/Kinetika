@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SS",
+    "SS"
+  ],
+  "key": {
+    "S": "kinetika:fluid_pipe"
+  },
+  "result": {
+    "id": "kinetika:copper_pipe_bundle",
+    "count": 4
+  }
+}

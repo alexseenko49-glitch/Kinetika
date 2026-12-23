@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "TTT",
+    " R ",
+    " R "
+  ],
+  "key": {
+    "T": "kinetika:tungsten_ingot",
+    "R": "kinetika:tungsten_rod"
+  },
+  "result": {
+    "id": "kinetika:tungsten_pickaxe",
+    "count": 1
+  }
+}

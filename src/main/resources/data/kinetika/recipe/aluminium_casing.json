@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#minecraft:logs",
+    "kinetika:aluminium_sheet"
+  ],
+  "result": {
+    "id": "kinetika:aluminium_casing",
+    "count": 1
+  }
+}

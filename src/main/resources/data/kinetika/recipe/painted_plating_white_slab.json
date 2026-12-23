@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###"
+  ],
+  "key": {
+    "#": "kinetika:painted_plating_white"
+  },
+  "result": {
+    "id": "kinetika:painted_plating_white_slab",
+    "count": 6
+  }
+}

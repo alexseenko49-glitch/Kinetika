@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PRP",
+    "BCB",
+    "GTG"
+  ],
+  "key": {
+    "P": "kinetika:circuit_board",
+    "R": "kinetika:precision_mechanism",
+    "B": "kinetika:bearing",
+    "C": "kinetika:aluminium_casing",
+    "G": "kinetika:steel_gear",
+    "T": "minecraft:crafting_table"
+  },
+  "result": {
+    "id": "kinetika:assembler",
+    "count": 1
+  }
+}

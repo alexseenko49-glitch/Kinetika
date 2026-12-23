@@ -1,0 +1,20 @@
+{
+  "type": "kinetika:centrifuging",
+  "inputs": [
+    {
+      "ingredient": "minecraft:milk_bucket",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:butter",
+      "count": 3
+    },
+    {
+      "id": "minecraft:bucket",
+      "count": 1
+    }
+  ],
+  "time": 120
+}

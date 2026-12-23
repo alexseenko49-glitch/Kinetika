@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "RLR",
+    "NCN"
+  ],
+  "key": {
+    "R": "minecraft:red_dye",
+    "L": "kinetika:industrial_lamp",
+    "N": "minecraft:note_block",
+    "C": "kinetika:tuff_casing"
+  },
+  "result": {
+    "id": "kinetika:siren",
+    "count": 1
+  }
+}

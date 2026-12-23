@@ -1,0 +1,16 @@
+{
+  "type": "kinetika:polishing",
+  "inputs": [
+    {
+      "ingredient": "minecraft:sandstone",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "minecraft:smooth_sandstone",
+      "count": 1
+    }
+  ],
+  "time": 40
+}

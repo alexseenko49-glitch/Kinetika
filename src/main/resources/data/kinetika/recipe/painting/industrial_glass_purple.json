@@ -1,0 +1,20 @@
+{
+  "type": "kinetika:painting",
+  "inputs": [
+    {
+      "ingredient": "kinetika:industrial_glass",
+      "count": 16
+    },
+    {
+      "ingredient": "minecraft:purple_dye",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:industrial_glass_purple",
+      "count": 16
+    }
+  ],
+  "time": 100
+}

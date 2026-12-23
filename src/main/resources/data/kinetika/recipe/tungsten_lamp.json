@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "GNG",
+    "NRN",
+    "GNG"
+  ],
+  "key": {
+    "G": "minecraft:glass",
+    "N": "kinetika:tungsten_nugget",
+    "R": "minecraft:glowstone"
+  },
+  "result": {
+    "id": "kinetika:tungsten_lamp",
+    "count": 4
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "T T",
+    "TTT",
+    "TTT"
+  ],
+  "key": {
+    "T": "kinetika:tungsten_ingot"
+  },
+  "result": {
+    "id": "kinetika:tungsten_chestplate",
+    "count": 1
+  }
+}

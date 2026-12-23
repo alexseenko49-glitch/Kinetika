@@ -1,0 +1,16 @@
+{
+  "type": "kinetika:baking",
+  "inputs": [
+    {
+      "ingredient": "minecraft:wheat",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:roasted_grain",
+      "count": 2
+    }
+  ],
+  "time": 60
+}

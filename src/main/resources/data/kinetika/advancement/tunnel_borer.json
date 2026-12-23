@@ -1,0 +1,27 @@
+{
+  "parent": "kinetika:tungsten",
+  "display": {
+    "icon": {
+      "id": "kinetika:tunnel_borer"
+    },
+    "title": {
+      "translate": "advancements.kinetika.tunnel_borer.title"
+    },
+    "description": {
+      "translate": "advancements.kinetika.tunnel_borer.description"
+    },
+    "frame": "challenge"
+  },
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:tunnel_borer"
+          }
+        ]
+      }
+    }
+  }
+}

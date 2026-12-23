@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/door_bottom_right_open",
+  "textures": {
+    "bottom": "kinetika:block/aluminium_door_bottom",
+    "top": "kinetika:block/aluminium_door_top"
+  }
+}

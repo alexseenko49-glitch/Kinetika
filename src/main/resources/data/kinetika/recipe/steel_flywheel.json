@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "TST",
+    "SFS",
+    "TST"
+  ],
+  "key": {
+    "T": "kinetika:tungsten_nugget",
+    "S": "kinetika:steel_sheet",
+    "F": "kinetika:flywheel"
+  },
+  "result": {
+    "id": "kinetika:steel_flywheel",
+    "count": 1
+  }
+}

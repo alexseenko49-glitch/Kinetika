@@ -1,0 +1,16 @@
+{
+  "type": "kinetika:molding",
+  "inputs": [
+    {
+      "ingredient": "kinetika:rubber",
+      "count": 2
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:conveyor_belt",
+      "count": 3
+    }
+  ],
+  "time": 80
+}

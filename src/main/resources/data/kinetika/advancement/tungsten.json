@@ -1,0 +1,27 @@
+{
+  "parent": "kinetika:aluminium",
+  "display": {
+    "icon": {
+      "id": "kinetika:tungsten_ingot"
+    },
+    "title": {
+      "translate": "advancements.kinetika.tungsten.title"
+    },
+    "description": {
+      "translate": "advancements.kinetika.tungsten.description"
+    },
+    "frame": "goal"
+  },
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:tungsten_ingot"
+          }
+        ]
+      }
+    }
+  }
+}

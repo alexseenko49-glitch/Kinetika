@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "kinetika:aluminium_block"
+  ],
+  "result": {
+    "id": "kinetika:aluminium_ingot",
+    "count": 9
+  }
+}

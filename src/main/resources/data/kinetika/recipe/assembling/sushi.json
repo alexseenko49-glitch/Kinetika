@@ -1,0 +1,24 @@
+{
+  "type": "kinetika:assembling",
+  "inputs": [
+    {
+      "ingredient": "minecraft:salmon",
+      "count": 1
+    },
+    {
+      "ingredient": "minecraft:dried_kelp",
+      "count": 1
+    },
+    {
+      "ingredient": "minecraft:wheat",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:sushi",
+      "count": 4
+    }
+  ],
+  "time": 100
+}

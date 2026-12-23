@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "kinetika:encased_shaft",
+    "minecraft:repeater",
+    "minecraft:clock"
+  ],
+  "result": {
+    "id": "kinetika:pulse_generator",
+    "count": 1
+  }
+}

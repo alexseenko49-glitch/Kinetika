@@ -9,13 +9,17 @@ import net.minecraft.storage.ReadView;
 import net.minecraft.storage.WriteView;
 import net.minecraft.util.math.BlockPos;
 
-/** Sixteen buckets, or 64 in steel; stacked tanks drain into the lowest one. */
+/** Sixteen buckets, 32 in bronze, 64 in steel, 8 in an oil drum; stacked tanks drain into the lowest one. */
 public class TankEntity extends SyncedBlockEntity implements FluidHolder {
 	private final MachineTank tank;
 
 	public TankEntity(BlockPos pos, BlockState state) {
 		super(KBlockEntities.TANK, pos, state);
-		tank = new MachineTank(state.isOf(KBlocks.STEEL_FLUID_TANK) ? 64 : 16, this::sync, v -> true);
+		tank = new MachineTank(capacity(state), this::sync, v -> true);
+	}
+
+	private static int capacity(BlockState state) {
+		return state.isOf(KBlocks.STEEL_FLUID_TANK) ? 64 : state.isOf(KBlocks.BRONZE_FLUID_TANK) ? 32 : state.isOf(KBlocks.OIL_DRUM) ? 8 : 16;
 	}
 
 	@Override

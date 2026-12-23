@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=y": {
+      "model": "kinetika:block/glass_encased_shaft"
+    },
+    "axis=x": {
+      "model": "kinetika:block/glass_encased_shaft",
+      "x": 90,
+      "y": 90
+    },
+    "axis=z": {
+      "model": "kinetika:block/glass_encased_shaft",
+      "x": 90
+    }
+  }
+}

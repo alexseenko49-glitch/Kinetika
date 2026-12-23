@@ -415,13 +415,106 @@ b("bronze_catwalk", [box((0, 7, 0), (16, 8, 16), "bronze_catwalk")], "bronze_cat
 b("bronze_catwalk_top", [box((0, 15, 0), (16, 16, 16), "bronze_catwalk")], "bronze_catwalk")
 b("bronze_catwalk_double", BLOCKS["bronze_catwalk"][0] + BLOCKS["bronze_catwalk_top"][0], "bronze_catwalk")
 
+# ---------------------------------------------------------------- version 1.2, first part
+MACHINES12 = {n: metal for metal, names in {
+    "steel": "lathe molding_press deep_fryer cobble_generator shearing_machine", "aluminium": "polisher crystallizer painting_machine milking_machine healing_station",
+    "tungsten": "compactor assembler xp_collector lightning_dynamo", "bronze": "sifter mechanical_loom fermenter animal_feeder music_box spring_accumulator", "copper": "brewing_machine biofuel_generator"}.items() for n in names.split()}
+EXTRA12 = {
+    "deep_fryer": frame_walls("steel_casing", 16, 17.5, 2), "crystallizer": _top((4, 16, 4), (12, 20, 12), "crystallizer_side") + _top((3, 20, 3), (13, 21.5, 13), "aluminium_casing"),
+    "brewing_machine": _top((5, 16, 5), (11, 20, 11), "copper_casing") + _top((6.5, 20, 6.5), (9.5, 21.5, 9.5), "bronze_casing"), "fermenter": _top((6, 16, 6), (10, 18, 10), "bronze_casing"),
+    "biofuel_generator": _top((11, 16, 11), (14, 22, 14), "copper_casing"), "lightning_dynamo": _top((5, 16, 5), (11, 17, 11), "copper_casing"), "music_box": _top((1, 16, 13.5), (15, 24, 15), "music_box_side"),
+    "cobble_generator": frame_walls("steel_casing", 16, 17, 2), "xp_collector": _top((5.5, 16, 5.5), (10.5, 18, 10.5), "tungsten_casing"), "molding_press": _top((5, 16, 5), (11, 18, 11), "steel_casing"),
+    "assembler": _top((10, 16, 10), (14, 19, 14), "tungsten_casing"), "milking_machine": _top((3, 16, 5), (8, 20, 11), "aluminium_casing"),
+}
+for n, metal in MACHINES12.items():
+    for s in ("", "_on"):
+        b(n + s, cube(side=n + "_side", north=n + "_front" + s, up=n + "_top", down=metal + "_casing", **ports(metal + "_port")) + EXTRA12.get(n, []), metal + "_casing")
+for s in ("", "_on"):
+    b("pulse_generator" + s, cube(side="pulse_generator_side", north="pulse_generator_front" + s, **ports("tuff_port")), "tuff_casing")
+    b("growth_lamp" + s, cube(all="growth_lamp" + s), "growth_lamp")
+    b("siren" + s, [box((2, 0, 2), (14, 3, 14), {"up": "siren_top", "*": "steel_casing"}, uv={"up": [0, 0, 16, 16]}),
+                    box((4, 3, 4), (12, 14, 12), {"up": "siren_top", "*": "siren_side" + s}, uv={f: [0, 0, 16, 16] for f in SIDES})], "steel_casing")
+    b("inverted_clutch" + s, cube(side="inverted_clutch_side" + s, up="tuff_port", down="tuff_port"), "tuff_casing")
+LIT12 = [*MACHINES12, "pulse_generator", "siren"]
+b("treadmill", [box((0, 0, 0), (16, 14, 16), {"down": "bronze_casing", "north": "treadmill_side", "south": "treadmill_side", **ports("bronze_port")}, uv=F4, skip=("up",)),
+                box((2, 14, 0), (14, 15, 16), {"up": "treadmill_belt", "*": "treadmill_belt"}, uv={"up": [0, 0, 16, 16]}),
+                box((0, 14, 0), (2, 16, 16), "bronze_casing"), box((14, 14, 0), (16, 16, 16), "bronze_casing")]
+  + [box((0, 16, 0), (2, 26, 2), "bronze_casing"), box((14, 16, 0), (16, 26, 2), "bronze_casing"), box((0, 26, 0), (16, 28, 2), "treadmill_side")], "bronze_casing")
+b("elevator", cube(side="elevator_side", up="elevator_top", down="aluminium_casing", **ports("aluminium_port")), "aluminium_casing")
+b("launch_pad", [box((0, 0, 0), (16, 6, 16), {"up": "tuff_casing", "down": "tuff_casing", "*": "launch_pad_side"}, uv={f: [0, 5, 16, 11] for f in F4}),
+                 box((1, 6, 1), (15, 8, 15), {"up": "launch_pad_top", "*": "launch_pad_side"}, uv={"up": [0, 0, 16, 16]})], "tuff_casing")
+b("tesla_coil", [box((0, 0, 0), (16, 4, 16), {"down": "steel_port", "*": "steel_casing"}), box((4, 4, 4), (12, 11, 12), "tesla_coil_side", uv=F4),
+                 box((3, 11, 3), (13, 16, 13), {"up": "tesla_coil_top", "*": "tungsten_block"}, uv={"up": [0, 0, 16, 16]})], "steel_casing")
+b("tunnel_borer", [box((0, 0, 0), (16, 13, 16), {"down": "tunnel_borer_back", "up": "tunnel_borer_front", "*": "tunnel_borer_side"}, uv=F4), box((5.5, 13, 5.5), (10.5, 16, 10.5), "tungsten_casing")], "tungsten_casing")
+b("lift_chute", [box((2, 0, 2), (14, 16, 14), {"up": "chute_top", "down": "chute_top", "*": "lift_chute_side"}, uv={f: [0, 0, 16, 16] for f in SIDES})]
+  + [box((0, 5, 5), (2, 11, 11), {"west": "aluminium_port", "*": "aluminium_casing"}), box((14, 5, 5), (16, 11, 11), {"east": "aluminium_port", "*": "aluminium_casing"})], "aluminium_casing")
+b("steel_vault", cube(side="steel_vault_side", north="steel_vault_front", up="steel_vault_top", down="steel_vault_top"), "steel_vault_side")
+b("wooden_crate", cube(all="wooden_crate"), "wooden_crate")
+b("rain_collector", [box((1, 0, 1), (15, 11, 15), {"up": "copper_casing", "down": "copper_port", "*": "rain_collector_side"}, uv=F4),
+                     box((0, 11, 0), (16, 16, 16), {"up": "rain_collector_top", "*": "copper_casing"}, uv={"up": [0, 0, 16, 16]})], "copper_casing")
+b("bronze_fluid_tank", cube(side="bronze_tank_side", up="bronze_tank_top", down="bronze_tank_top"), "bronze_tank_top")
+b("oil_drum", [box((1, 0, 1), (15, 16, 15), {"up": "oil_drum_top", "down": "oil_drum_top", "*": "oil_drum_side"}, uv={f: [0, 0, 16, 16] for f in SIDES})]
+  + [box((0.5, y, 0.5), (15.5, y + 1, 15.5), "gauge_needle") for y in (5, 10)], "oil_drum_side")
 
-def lantern(y):
-    return [box((5, y, 5), (11, y + 1, 11), "bronze_lantern"), box((5.5, y + 1, 5.5), (10.5, y + 6, 10.5), "bronze_lantern_glow"),
-            *[box((x, y + 1, z), (x + 1, y + 6, z + 1), "bronze_lantern") for x in (5, 10) for z in (5, 10)],
-            box((4.5, y + 6, 4.5), (11.5, y + 7, 11.5), "bronze_lantern"), box((6.5, y + 7, 6.5), (9.5, y + 8.5, 9.5), "bronze_lantern")]
+
+def retexture(elements, swap):
+    elements = json.loads(json.dumps(elements))
+    for e in elements:
+        for f in e["faces"].values():
+            f["tex"] = swap.get(f["tex"], f["tex"])
+    return elements
 
 
+_GLASS_PIPE = {"fluid_pipe": "glass_pipe", "fluid_pipe_end": "glass_pipe_end"}
+b("glass_fluid_pipe_core", retexture(BLOCKS["fluid_pipe_core"][0], _GLASS_PIPE), "glass_pipe_end")
+b("glass_fluid_pipe_arm", retexture(BLOCKS["fluid_pipe_arm"][0], _GLASS_PIPE), "glass_pipe_end")
+b("fast_extractor", retexture(BLOCKS["extractor"][0], {"extractor_" + p: "fast_extractor_" + p for p in ("front", "back", "side")} | {"bronze_casing": "steel_casing"}), "steel_casing")
+b("bronze_mechanical_pump", retexture(BLOCKS["mechanical_pump"][0], {"copper_port": "bronze_port", "copper_casing": "bronze_casing"}), "bronze_casing")
+b("universal_gearbox", cube(all="tungsten_port"), "tungsten_casing")
+b("quad_overdrive", cube(side="quad_overdrive_side", up="quad_overdrive_end", down="quad_overdrive_end"), "tungsten_casing")
+b("quad_reducer", cube(side="quad_reducer_side", up="quad_reducer_end", down="quad_reducer_end"), "tungsten_casing")
+b("glass_encased_shaft", [box((0, 0, 0), (16, 16, 16), "industrial_glass", skip=("up", "down")), box((0, 0, 0), (16, 1.5, 16), {"down": "steel_port", "*": "steel_casing"}),
+                          box((0, 14.5, 0), (16, 16, 16), {"up": "steel_port", "*": "steel_casing"})], "steel_casing")
+b("wooden_encased_shaft", cube(side="wooden_casing", up="wooden_port", down="wooden_port"), "wooden_casing")
+for n in ("steel_barrel",):
+    b(n, cube(side=n + "_side", up=n + "_top", down=n + "_top"), n + "_side")
+for n in ("cable_spool", "pipe_bundle", "copper_pipe_bundle"):
+    b(n, cube(side=n + "_side", up=n + "_end", down=n + "_end"), n + "_side")
+b("pallet", [box((0, 3.5, 0), (16, 5, 16), {"up": "pallet_top", "down": "pallet_top", "*": "pallet_side"}, uv={"up": [0, 0, 16, 16], "down": [0, 0, 16, 16]}),
+             *[box((x, 0, 0), (x + 3, 3.5, 16), "pallet_side") for x in (0, 6.5, 13)]], "pallet_side")
+for n, back in (("server_rack", "steel_casing"), ("monitor_wall", "steel_casing"), ("switchboard", "steel_casing"), ("tool_shelf", "wooden_casing")):
+    b(n, cube(side=back, north=n + "_front"), back)
+b("radiator", cube(side="radiator_side", north="radiator_front", south="radiator_front"), "radiator_side")
+for m in ("aluminium",):
+    b(m + "_catwalk", [box((0, 7, 0), (16, 8, 16), m + "_catwalk")], m + "_catwalk")
+    b(m + "_catwalk_top", [box((0, 15, 0), (16, 16, 16), m + "_catwalk")], m + "_catwalk")
+    b(m + "_catwalk_double", BLOCKS[m + "_catwalk"][0] + BLOCKS[m + "_catwalk_top"][0], m + "_catwalk")
+import content11
+COLORS = list(content11.COLORS)
+CUBES12 = ("tungsten_ore deepslate_tungsten_ore raw_tungsten_block tungsten_block aluminium_block bauxite polished_bauxite bauxite_bricks aluminium_plating tungsten_plating aluminium_casing tungsten_casing "
+           "aluminium_grate exhaust_vent chimney_bricks tungsten_lamp red_hazard_block reinforced_glass rubber_block plastic_block silicon_block metro_tiles chocolate_block").split()
+CUBES12 += [f"{f}_{c}" for f in ("colored_bricks", "corrugated_metal", "neon_lamp", "industrial_glass") for c in COLORS]
+for n in CUBES12:
+    b(n, cube(all=n), n)
+_bronze = {"cogwheel_face": "bronze_cogwheel_face", "large_cogwheel_face": "large_bronze_cogwheel_face", "cogwheel_teeth": "bronze_cogwheel_teeth"}
+for n in ("cogwheel", "large_cogwheel"):
+    PARTS[n.replace("cogwheel", "bronze_cogwheel")] = (retexture(PARTS[n][0], _bronze), "bronze_cogwheel_teeth")
+PARTS["steel_flywheel"] = (retexture(PARTS["flywheel"][0], {"flywheel_face": "steel_flywheel_face", "flywheel_rim": "steel_flywheel_rim", "bronze_block": "tungsten_block"}), "steel_flywheel_rim")
+PARTS["borer_head"] = ([box((0, 14.5, 0), (16, 15, 16), {"up": "borer_head", "down": "borer_head"}, uv={"up": [0, 0, 16, 16], "down": [0, 0, 16, 16]}), box((6.5, 13, 6.5), (9.5, 17, 9.5), "tungsten_block")]
+                       + [box((7.2, 14.8, 1 + 4 * i), (8.8, 16.6, 2.6 + 4 * i), "drill_bit", ("y", 45 * j)) for j in range(4) for i in (0, 3)], "tungsten_block")
+FACE_BLOCKS12 = ["universal_gearbox", "quad_overdrive", "quad_reducer", "tunnel_borer", "fast_extractor", "bronze_mechanical_pump"]
+AXIS_BLOCKS12 = ["glass_encased_shaft", "wooden_encased_shaft", "steel_barrel", "cable_spool", "pipe_bundle", "copper_pipe_bundle"]
+HORIZONTAL12 = ["treadmill", "elevator", "launch_pad", "lift_chute", "steel_vault", "wooden_crate", "server_rack", "monitor_wall", "switchboard", "tool_shelf", "radiator"]
+
+
+def lantern(y, metal="bronze"):
+    return [box((5, y, 5), (11, y + 1, 11), metal + "_lantern"), box((5.5, y + 1, 5.5), (10.5, y + 6, 10.5), metal + "_lantern_glow"),
+            *[box((x, y + 1, z), (x + 1, y + 6, z + 1), metal + "_lantern") for x in (5, 10) for z in (5, 10)],
+            box((4.5, y + 6, 4.5), (11.5, y + 7, 11.5), metal + "_lantern"), box((6.5, y + 7, 6.5), (9.5, y + 8.5, 9.5), metal + "_lantern")]
+
+
+b("aluminium_lantern", lantern(0, "aluminium"), "aluminium_lantern")
+b("aluminium_lantern_hanging", lantern(2, "aluminium") + [box((7.3, 10.5, 7.3), (8.7, 16, 8.7), "aluminium_lantern")], "aluminium_lantern")
 b("bronze_lantern", lantern(0), "bronze_lantern")
 b("bronze_lantern_hanging", lantern(2) + [box((7.3, 10.5, 7.3), (8.7, 16, 8.7), "bronze_lantern")], "bronze_lantern")
 
@@ -452,6 +545,11 @@ ITEM_MODELS = {
 
 AXIS = {"y": {}, "x": {"x": 90, "y": 90}, "z": {"x": 90}}
 FACE_UP = {"up": {}, "down": {"x": 180}, "north": {"x": 90}, "south": {"x": 90, "y": 180}, "east": {"x": 90, "y": 90}, "west": {"x": 90, "y": 270}}
+ITEM_MODELS |= {
+    "bronze_cogwheel": (P("shaft") + P("bronze_cogwheel"), 0.62), "large_bronze_cogwheel": (P("shaft") + P("large_bronze_cogwheel"), 0.42), "steel_flywheel": (P("shaft") + P("steel_flywheel"), 0.45),
+    "tunnel_borer": (M("tunnel_borer") + P("borer_head"), 0.55), "glass_encased_shaft": (M("glass_encased_shaft") + P("shaft"), 0.625), "bronze_mechanical_pump": (M("bronze_mechanical_pump") + P("pump_gear"), 0.56),
+    "treadmill": (M("treadmill"), 0.45), "glass_fluid_pipe": (retexture(ITEM_MODELS["fluid_pipe"][0], _GLASS_PIPE), 0.625),
+}
 HORIZONTAL = {"north": {}, "east": {"y": 90}, "south": {"y": 180}, "west": {"y": 270}}
 AXIS_BLOCKS = ["copper_encased_shaft", "steel_encased_shaft", "steel_beam", "bronze_pillar", "gearbox", "encased_shaft", "bronze_encased_shaft", "chain_drive"]
 FACE_BLOCKS = ["overdrive", "reducer", "creative_motor", "mechanical_placer", "mechanical_saw", "mechanical_drill", "mechanical_fan", "mechanical_magnet",
@@ -459,7 +557,7 @@ FACE_BLOCKS = ["overdrive", "reducer", "creative_motor", "mechanical_placer", "m
 HORIZONTAL_BLOCKS = ["control_panel", "speed_gauge", "stress_gauge", "crusher", "mechanical_press", "mechanical_mixer", "mechanical_harvester", "rolling_mill", "auto_fisher",
                      "item_vault", "ejector", "splitter"]
 SIMPLE = CUBES + ["flour_sack", "soda_crate", "incinerator", "steel_fluid_tank", "jelly_block", "solar_panel", "bronze_solar_panel", "steel_solar_panel", "millstone", "centrifuge", "sprinkler", "winding_station", "basin", "depot", "chute", "filter_chute", "fluid_tank"]
-INVISIBLE = {"steel_cogwheel": "steel_cogwheel_teeth", "large_steel_cogwheel": "steel_cogwheel_teeth", "shaft": "shaft", "cogwheel": "cogwheel_teeth", "large_cogwheel": "cogwheel_teeth", "flywheel": "flywheel_rim", "hand_crank": "crank_handle",
+INVISIBLE = {"bronze_cogwheel": "bronze_cogwheel_teeth", "large_bronze_cogwheel": "bronze_cogwheel_teeth", "steel_flywheel": "steel_flywheel_rim", "steel_cogwheel": "steel_cogwheel_teeth", "large_steel_cogwheel": "steel_cogwheel_teeth", "shaft": "shaft", "cogwheel": "cogwheel_teeth", "large_cogwheel": "cogwheel_teeth", "flywheel": "flywheel_rim", "hand_crank": "crank_handle",
              "water_wheel": "water_wheel_planks", "windmill": "crank_handle"}
 
 
@@ -510,32 +608,34 @@ def generate(items):
     for name, particle in INVISIBLE.items():
         write(ASSETS / f"models/block/{name}.json", {"textures": {"particle": k("block/" + particle)}})
         state(name, {"": ref(name)})
-    for name in SIMPLE:
+    for name in SIMPLE + CUBES12 + ["pallet", "tesla_coil", "rain_collector", "bronze_fluid_tank", "oil_drum"]:
         state(name, {"": ref(name)})
-    for name in AXIS_BLOCKS:
+    for name in AXIS_BLOCKS + AXIS_BLOCKS12:
         state(name, {f"axis={a}": ref(name, r) for a, r in AXIS.items()})
     for name in ("clutch", "reverser"):
         state(name, {f"axis={a},powered={p}": ref(name + ("_on" if p == "true" else ""), r) for a, r in AXIS.items() for p in ("false", "true")})
+    state("inverted_clutch", {f"axis={a},powered={p}": ref("inverted_clutch" + ("_on" if p == "true" else ""), r) for a, r in AXIS.items() for p in ("false", "true")})
     state("kinetic_sensor", {f"axis={a},power={p}": ref("kinetic_sensor" + ("_on" if p else ""), r) for a, r in AXIS.items() for p in range(16)})
-    for name in FACE_BLOCKS:
+    for name in FACE_BLOCKS + FACE_BLOCKS12:
         state(name, {f"facing={f}": ref(name, r) for f, r in FACE_UP.items()})
-    for name in ("spring_motor", "kinetic_lamp"):
+    for name in ("spring_motor", "kinetic_lamp", "growth_lamp"):
         state(name, {f"facing={f},lit={l}": ref(name + ("_on" if l == "true" else ""), r) for f, r in FACE_UP.items() for l in ("false", "true")})
-    for name in HORIZONTAL_BLOCKS:
+    for name in HORIZONTAL_BLOCKS + HORIZONTAL12:
         variants = {f"facing={f}": ref(name, r) for f, r in HORIZONTAL.items()}
         if name == "splitter":
             variants |= {"facing=up": ref(name), "facing=down": ref(name)}
         state(name, variants)
-    for name in ("steam_engine", "thermal_engine", "alloy_smelter", "conveyor", "fast_conveyor", *LIT_HORIZONTAL):
+    for name in ("steam_engine", "thermal_engine", "alloy_smelter", "conveyor", "fast_conveyor", *LIT_HORIZONTAL, *LIT12):
         state(name, {f"facing={f},lit={l}": ref(name + ("_on" if l == "true" else ""), r) for f, r in HORIZONTAL.items() for l in ("false", "true")})
-    for n in ("steel_catwalk", "bronze_catwalk"):
+    for n in ("steel_catwalk", "bronze_catwalk", "aluminium_catwalk"):
         state(n, {"type=bottom": ref(n), "type=top": ref(n + "_top"), "type=double": ref(n + "_double")})
     stairs_and_slab("steel_plating", "steel_plating")
     stairs_and_slab("bronze_tiles", "bronze_tile")
-    write(ASSETS / "blockstates/fluid_pipe.json", {"multipart": [{"apply": ref("fluid_pipe_core")}] + [
-        {"when": {d: "true"}, "apply": ref("fluid_pipe_arm", r)}
-        for d, r in {**HORIZONTAL, "up": {"x": 270}, "down": {"x": 90}}.items()]})
-    for metal in ("steel", "bronze"):
+    for pipe in ("fluid_pipe", "glass_fluid_pipe"):
+        write(ASSETS / f"blockstates/{pipe}.json", {"multipart": [{"apply": ref(pipe + "_core")}] + [
+            {"when": {d: "true"}, "apply": ref(pipe + "_arm", r)}
+            for d, r in {**HORIZONTAL, "up": {"x": 270}, "down": {"x": 90}}.items()]})
+    for metal in ("steel", "bronze", "aluminium"):
         bars(metal + "_bars", metal + "_bars", metal + "_bars")
     for glass in ("industrial_glass", "framed_bronze_glass"):
         panes(glass)
@@ -555,12 +655,12 @@ def generate(items):
     for name, texture in FLAT_ICONS.items():
         write(ASSETS / f"models/item/{name}.json", {"parent": "minecraft:item/generated", "textures": {"layer0": k(texture)}})
     for name in items["items"]:
-        parent = "handheld" if name in ("wrench", "clockwork_drill") else "generated"
+        parent = "handheld" if name in ("wrench", "clockwork_drill", "clockwork_chainsaw", *(f"tungsten_{t}" for t in ("pickaxe", "axe", "shovel", "sword", "hoe"))) else "generated"
         write(ASSETS / f"models/item/{name}.json", {"parent": "minecraft:item/" + parent, "textures": {"layer0": k("item/" + name)}})
         write(ASSETS / f"items/{name}.json", {"model": {"type": "minecraft:model", "model": k("item/" + name)}})
 
 
-FLAT_ICONS = {"steel_bars": "block/steel_bars", "bronze_bars": "block/bronze_bars", "industrial_glass_pane": "block/industrial_glass",
+FLAT_ICONS = {"aluminium_bars": "block/aluminium_bars", "bronze_ladder": "block/bronze_ladder", "aluminium_door": "item/aluminium_door", "steel_bars": "block/steel_bars", "bronze_bars": "block/bronze_bars", "industrial_glass_pane": "block/industrial_glass",
               "framed_bronze_glass_pane": "block/framed_bronze_glass", "steel_ladder": "block/steel_ladder", "steel_door": "item/steel_door", "bronze_door": "item/bronze_door"}
 DIRS = ("east", "north", "south", "west")
 
@@ -640,7 +740,8 @@ def fence(name, texture):
 
 
 BLOCK_ICONS = {"factory_brick_wall": "factory_brick_wall_inventory", "dark_factory_brick_wall": "dark_factory_brick_wall_inventory", "steel_railing": "steel_railing_inventory",
-               "steel_trapdoor": "steel_trapdoor_bottom", "bronze_trapdoor": "bronze_trapdoor_bottom"}
+               "steel_trapdoor": "steel_trapdoor_bottom", "bronze_trapdoor": "bronze_trapdoor_bottom", "aluminium_trapdoor": "aluminium_trapdoor_bottom",
+               **{n: n + "_inventory" for n in ("aluminium_railing", "bronze_railing", "bauxite_brick_wall")}}
 FLUIDS = ("crude_oil", "refined_oil", "diesel")
 
 
@@ -651,17 +752,23 @@ def version11():
     for n in ("curved_shaft", "bronze_curved_shaft"):
         state(n, {f"bend={b_}": ref(n, r) for b_, r in bends.items()} | {f"bend={b_}": ref(n + "_flat", r) for b_, r in flat.items()})
     for base, prefix in (("copper_plating", "copper_plating"), ("tin_tiles", "tin_tile"), ("hazard_block", "hazard"), ("factory_bricks", "factory_brick"), ("dark_factory_bricks", "dark_factory_brick"),
-                         ("kitchen_tiles", "kitchen_tile"), ("reinforced_concrete", "reinforced_concrete"), ("asphalt", "asphalt")):
+                         ("kitchen_tiles", "kitchen_tile"), ("reinforced_concrete", "reinforced_concrete"), ("asphalt", "asphalt"),
+                         ("bauxite_bricks", "bauxite_brick"), ("aluminium_plating", "aluminium_plating"), ("tungsten_plating", "tungsten_plating"),
+                         *((f"{f}_{c}", f"{f}_{c}") for f in ("colored_bricks", "painted_plating") for c in COLORS)):
         stairs_and_slab(base, prefix, base != "asphalt")
     wall("factory_brick_wall", "factory_bricks")
     wall("dark_factory_brick_wall", "dark_factory_bricks")
-    fence("steel_railing", "steel_railing")
-    for metal in ("steel", "bronze"):
+    wall("bauxite_brick_wall", "bauxite_bricks")
+    for metal in ("steel", "bronze", "aluminium"):
+        fence(metal + "_railing", metal + "_railing")
         door(metal + "_door")
         trapdoor(metal + "_trapdoor")
-    derived("steel_ladder", "ladder", texture="steel_ladder", particle="steel_ladder")
-    state("steel_ladder", {f"facing={f}": ref("steel_ladder", r) for f, r in HORIZONTAL.items()})
-    state("bronze_lantern", {"hanging=false": ref("bronze_lantern"), "hanging=true": ref("bronze_lantern_hanging")})
+    for n in ("steel_ladder", "bronze_ladder"):
+        derived(n, "ladder", texture=n, particle=n)
+        state(n, {f"facing={f}": ref(n, r) for f, r in HORIZONTAL.items()})
+    for n in ("bronze_lantern", "aluminium_lantern"):
+        state(n, {"hanging=false": ref(n), "hanging=true": ref(n + "_hanging")})
+    write(ASSETS / "equipment/tungsten.json", {"layers": {layer: [{"texture": "kinetika:tungsten"}] for layer in ("humanoid", "humanoid_leggings")}})
     for f in FLUIDS:
         write(ASSETS / f"models/block/{f}.json", {"textures": {"particle": k(f"block/{f}_still")}})
         state(f, {"": ref(f)})

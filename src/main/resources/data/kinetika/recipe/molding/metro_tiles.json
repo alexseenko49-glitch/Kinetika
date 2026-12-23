@@ -1,0 +1,20 @@
+{
+  "type": "kinetika:molding",
+  "inputs": [
+    {
+      "ingredient": "kinetika:ceramic_plate",
+      "count": 1
+    },
+    {
+      "ingredient": "minecraft:quartz",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:metro_tiles",
+      "count": 8
+    }
+  ],
+  "time": 100
+}

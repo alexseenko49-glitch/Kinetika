@@ -1,0 +1,16 @@
+{
+  "type": "kinetika:baking",
+  "inputs": [
+    {
+      "ingredient": "minecraft:bread",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:toast",
+      "count": 2
+    }
+  ],
+  "time": 60
+}

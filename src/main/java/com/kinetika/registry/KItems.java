@@ -3,7 +3,9 @@ package com.kinetika.registry;
 import com.kinetika.Kinetika;
 import com.kinetika.item.BlueprintGuideItem;
 import com.kinetika.item.ClockworkDrillItem;
+import com.kinetika.item.ClockworkChainsawItem;
 import com.kinetika.item.ItemFilterItem;
+import com.kinetika.item.ItemMagnetItem;
 import com.kinetika.item.WrenchItem;
 import net.fabricmc.fabric.api.registry.FuelRegistryEvents;
 import net.minecraft.block.Block;
@@ -14,7 +16,15 @@ import net.minecraft.component.type.ToolComponent;
 import net.minecraft.entity.effect.StatusEffect;
 import net.minecraft.entity.effect.StatusEffectInstance;
 import net.minecraft.entity.effect.StatusEffects;
+import net.minecraft.item.AxeItem;
 import net.minecraft.item.BucketItem;
+import net.minecraft.item.HoeItem;
+import net.minecraft.item.ShovelItem;
+import net.minecraft.item.ToolMaterial;
+import net.minecraft.item.equipment.ArmorMaterial;
+import net.minecraft.item.equipment.EquipmentAssetKeys;
+import net.minecraft.item.equipment.EquipmentType;
+import net.minecraft.sound.SoundEvents;
 import net.minecraft.item.Item;
 import net.minecraft.item.Items;
 import net.minecraft.item.consume.ApplyEffectsConsumeEffect;
@@ -30,6 +40,7 @@ import net.minecraft.util.Rarity;
 
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Map;
 import java.util.Optional;
 import java.util.function.Function;
 
@@ -139,6 +150,74 @@ public final class KItems {
 	public static final Item FRENCH_FRIES = food("french_fries", 6, 0.6f);
 	public static final Item PIZZA = food("pizza", 9, 0.8f);
 
+	// ================================================================ version 1.2
+	private static final TagKey<Item> TUNGSTEN_REPAIR = TagKey.of(RegistryKeys.ITEM, Kinetika.id("tungsten_tool_materials"));
+	private static final ToolMaterial TUNGSTEN_TOOLS = new ToolMaterial(BlockTags.INCORRECT_FOR_DIAMOND_TOOL, 2400, 8.5f, 3.5f, 12, TUNGSTEN_REPAIR);
+	private static final ArmorMaterial TUNGSTEN_ARMOR = new ArmorMaterial(38, Map.of(EquipmentType.BOOTS, 3, EquipmentType.LEGGINGS, 6, EquipmentType.CHESTPLATE, 8, EquipmentType.HELMET, 3, EquipmentType.BODY, 11),
+		12, SoundEvents.ITEM_ARMOR_EQUIP_NETHERITE, 2.5f, 0.05f, TUNGSTEN_REPAIR, RegistryKey.of(EquipmentAssetKeys.REGISTRY_KEY, Kinetika.id("tungsten")));
+	public static final Item CLOCKWORK_CHAINSAW = register("clockwork_chainsaw", ClockworkChainsawItem::new, new Item.Settings().maxDamage(1024).rarity(Rarity.UNCOMMON)
+		.enchantable(10).component(DataComponentTypes.TOOL, new ToolComponent(List.of(
+			ToolComponent.Rule.ofAlwaysDropping(Registries.createEntryLookup(Registries.BLOCK).getOrThrow(BlockTags.AXE_MINEABLE), 9)), 1, 0, true)));
+	public static final Item ITEM_MAGNET = register("item_magnet", ItemMagnetItem::new, new Item.Settings().maxCount(1).rarity(Rarity.UNCOMMON));
+	public static final Item TUNGSTEN_PICKAXE = register("tungsten_pickaxe", Item::new, new Item.Settings().pickaxe(TUNGSTEN_TOOLS, 1, -2.8f));
+	public static final Item TUNGSTEN_AXE = register("tungsten_axe", s -> new AxeItem(TUNGSTEN_TOOLS, 5, -3, s), new Item.Settings());
+	public static final Item TUNGSTEN_SHOVEL = register("tungsten_shovel", s -> new ShovelItem(TUNGSTEN_TOOLS, 1.5f, -3, s), new Item.Settings());
+	public static final Item TUNGSTEN_SWORD = register("tungsten_sword", Item::new, new Item.Settings().sword(TUNGSTEN_TOOLS, 3, -2.4f));
+	public static final Item TUNGSTEN_HOE = register("tungsten_hoe", s -> new HoeItem(TUNGSTEN_TOOLS, -3, 0, s), new Item.Settings());
+	public static final Item TUNGSTEN_HELMET = register("tungsten_helmet", Item::new, new Item.Settings().armor(TUNGSTEN_ARMOR, EquipmentType.HELMET));
+	public static final Item TUNGSTEN_CHESTPLATE = register("tungsten_chestplate", Item::new, new Item.Settings().armor(TUNGSTEN_ARMOR, EquipmentType.CHESTPLATE));
+	public static final Item TUNGSTEN_LEGGINGS = register("tungsten_leggings", Item::new, new Item.Settings().armor(TUNGSTEN_ARMOR, EquipmentType.LEGGINGS));
+	public static final Item TUNGSTEN_BOOTS = register("tungsten_boots", Item::new, new Item.Settings().armor(TUNGSTEN_ARMOR, EquipmentType.BOOTS));
+	public static final Item RAW_TUNGSTEN = register("raw_tungsten");
+	public static final Item TUNGSTEN_INGOT = register("tungsten_ingot");
+	public static final Item TUNGSTEN_NUGGET = register("tungsten_nugget");
+	public static final Item TUNGSTEN_SHEET = register("tungsten_sheet");
+	public static final Item TUNGSTEN_ROD = register("tungsten_rod");
+	public static final Item TUNGSTEN_GEAR = register("tungsten_gear");
+	public static final Item CRUSHED_TUNGSTEN = register("crushed_tungsten");
+	public static final Item ALUMINA = register("alumina");
+	public static final Item ALUMINIUM_INGOT = register("aluminium_ingot");
+	public static final Item ALUMINIUM_NUGGET = register("aluminium_nugget");
+	public static final Item ALUMINIUM_SHEET = register("aluminium_sheet");
+	public static final Item ALUMINIUM_CAN = register("aluminium_can");
+	public static final Item QUARTZ_DUST = register("quartz_dust");
+	public static final Item STONE_DUST = register("stone_dust");
+	public static final Item LENS = register("lens");
+	public static final Item BEARING = register("bearing");
+	public static final Item PROCESSOR_CHIP = register("processor_chip");
+	public static final Item HEATING_ELEMENT = register("heating_element");
+	public static final Item CERAMIC_PLATE = register("ceramic_plate");
+	public static final Item CABLE = register("cable");
+	public static final Item BIOMASS = register("biomass");
+	public static final Item DRIVE_UNIT = register("drive_unit");
+	public static final Item TEA_LEAVES = register("tea_leaves");
+	public static final Item ROASTED_GRAIN = register("roasted_grain");
+	public static final Item TEA = drink("tea", 3, 0.3f, effect(StatusEffects.REGENERATION, 5, 0));
+	public static final Item BERRY_TEA = drink("berry_tea", 4, 0.4f, effect(StatusEffects.REGENERATION, 8, 0));
+	public static final Item GRAIN_COFFEE = drink("grain_coffee", 3, 0.3f, effect(StatusEffects.HASTE, 60, 0));
+	public static final Item LATTE = drink("latte", 6, 0.6f, effect(StatusEffects.HASTE, 90, 0));
+	public static final Item KEFIR = drink("kefir", 5, 0.6f, effect(StatusEffects.RESISTANCE, 20, 0));
+	public static final Item KVASS = drink("kvass", 5, 0.4f, effect(StatusEffects.SPEED, 45, 0));
+	public static final Item YOGURT = food("yogurt", 5, 0.5f);
+	public static final Item BUTTER = food("butter", 2, 0.4f);
+	public static final Item KETCHUP = food("ketchup", 1, 0.2f);
+	public static final Item TOAST = food("toast", 6, 0.7f);
+	public static final Item BERRY_JAM = food("berry_jam", 3, 0.3f);
+	public static final Item JAM_TOAST = food("jam_toast", 9, 0.7f);
+	public static final Item FRIED_EGG = food("fried_egg", 5, 0.6f);
+	public static final Item CHICKEN_NUGGETS = food("chicken_nuggets", 5, 0.6f);
+	public static final Item POTATO_CHIPS = food("potato_chips", 4, 0.4f);
+	public static final Item FISH_STICKS = food("fish_sticks", 6, 0.6f);
+	public static final Item SAUSAGE = food("sausage", 6, 0.7f);
+	public static final Item HOT_DOG = food("hot_dog", 12, 0.8f);
+	public static final Item SANDWICH = food("sandwich", 10, 0.8f);
+	public static final Item SHAWARMA = food("shawarma", 13, 0.9f);
+	public static final Item SUSHI = food("sushi", 6, 0.6f);
+	public static final Item DUMPLINGS = food("dumplings", 7, 0.7f);
+	public static final Item BORSCHT = register("borscht", Item::new, new Item.Settings().maxCount(16).useRemainder(Items.BOWL).food(nutrition(10, 0.9f).build()));
+	public static final Item SYRNIKI = food("syrniki", 7, 0.7f);
+	public static final Item CUPCAKE = food("cupcake", 6, 0.5f);
+
 	private KItems() {
 	}
 
@@ -185,6 +264,7 @@ public final class KItems {
 		FuelRegistryEvents.BUILD.register((builder, context) -> {
 			builder.add(COAL_DUST, 1600);
 			builder.add(KBlocks.COAL_DUST_BLOCK, 16000);
+			builder.add(BIOMASS, 2400);
 		});
 	}
 }

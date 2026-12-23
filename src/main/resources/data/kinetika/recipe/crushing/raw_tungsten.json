@@ -1,0 +1,16 @@
+{
+  "type": "kinetika:crushing",
+  "inputs": [
+    {
+      "ingredient": "kinetika:raw_tungsten",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:crushed_tungsten",
+      "count": 2
+    }
+  ],
+  "time": 240
+}

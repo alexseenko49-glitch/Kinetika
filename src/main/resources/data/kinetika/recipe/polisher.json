@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SWS",
+    "GCG"
+  ],
+  "key": {
+    "S": "kinetika:aluminium_sheet",
+    "W": "minecraft:grindstone",
+    "G": "kinetika:bronze_gear",
+    "C": "kinetika:aluminium_casing"
+  },
+  "result": {
+    "id": "kinetika:polisher",
+    "count": 1
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/inner_stairs",
+  "textures": {
+    "bottom": "kinetika:block/painted_plating_cyan",
+    "top": "kinetika:block/painted_plating_cyan",
+    "side": "kinetika:block/painted_plating_cyan"
+  }
+}

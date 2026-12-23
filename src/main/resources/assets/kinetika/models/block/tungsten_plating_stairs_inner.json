@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/inner_stairs",
+  "textures": {
+    "bottom": "kinetika:block/tungsten_plating",
+    "top": "kinetika:block/tungsten_plating",
+    "side": "kinetika:block/tungsten_plating"
+  }
+}

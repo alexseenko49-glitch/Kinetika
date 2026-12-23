@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "kinetika:tungsten"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "kinetika:tungsten"
+      }
+    ]
+  }
+}

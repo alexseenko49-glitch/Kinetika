@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PPP",
+    "WIA",
+    "PPP"
+  ],
+  "key": {
+    "P": "#minecraft:planks",
+    "W": "minecraft:iron_ingot",
+    "I": "minecraft:stick",
+    "A": "kinetika:steel_nugget"
+  },
+  "result": {
+    "id": "kinetika:tool_shelf",
+    "count": 2
+  }
+}

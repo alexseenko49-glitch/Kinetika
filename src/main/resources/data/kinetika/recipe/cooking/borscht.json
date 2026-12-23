@@ -1,0 +1,28 @@
+{
+  "type": "kinetika:cooking",
+  "inputs": [
+    {
+      "ingredient": "minecraft:beetroot",
+      "count": 3
+    },
+    {
+      "ingredient": "minecraft:potato",
+      "count": 1
+    },
+    {
+      "ingredient": "minecraft:carrot",
+      "count": 1
+    },
+    {
+      "ingredient": "minecraft:bowl",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:borscht",
+      "count": 1
+    }
+  ],
+  "time": 160
+}

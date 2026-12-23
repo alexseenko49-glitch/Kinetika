@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "kinetika:dough",
+    "minecraft:cooked_chicken",
+    "kinetika:ketchup",
+    "minecraft:carrot",
+    "kinetika:kefir"
+  ],
+  "result": {
+    "id": "kinetika:shawarma",
+    "count": 2
+  }
+}

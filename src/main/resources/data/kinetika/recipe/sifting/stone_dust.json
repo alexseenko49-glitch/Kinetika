@@ -1,0 +1,32 @@
+{
+  "type": "kinetika:sifting",
+  "inputs": [
+    {
+      "ingredient": "kinetika:stone_dust",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:quartz_dust",
+      "count": 1,
+      "chance": 0.2
+    },
+    {
+      "id": "minecraft:redstone",
+      "count": 1,
+      "chance": 0.12
+    },
+    {
+      "id": "kinetika:coal_dust",
+      "count": 1,
+      "chance": 0.15
+    },
+    {
+      "id": "minecraft:emerald",
+      "count": 1,
+      "chance": 0.004
+    }
+  ],
+  "time": 60
+}

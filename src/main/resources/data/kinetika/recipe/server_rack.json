@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PLP",
+    "CMC",
+    "PLP"
+  ],
+  "key": {
+    "P": "kinetika:steel_sheet",
+    "L": "minecraft:redstone",
+    "C": "kinetika:cable",
+    "M": "kinetika:processor_chip"
+  },
+  "result": {
+    "id": "kinetika:server_rack",
+    "count": 4
+  }
+}

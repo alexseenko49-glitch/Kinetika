@@ -1,0 +1,20 @@
+{
+  "type": "kinetika:painting",
+  "inputs": [
+    {
+      "ingredient": "kinetika:aluminium_plating",
+      "count": 16
+    },
+    {
+      "ingredient": "minecraft:magenta_dye",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:corrugated_metal_magenta",
+      "count": 16
+    }
+  ],
+  "time": 100
+}

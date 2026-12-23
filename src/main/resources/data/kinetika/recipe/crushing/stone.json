@@ -1,0 +1,16 @@
+{
+  "type": "kinetika:crushing",
+  "inputs": [
+    {
+      "ingredient": "minecraft:stone",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:stone_dust",
+      "count": 2
+    }
+  ],
+  "time": 80
+}

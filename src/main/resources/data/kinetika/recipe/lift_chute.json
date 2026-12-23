@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "C",
+    "B",
+    "C"
+  ],
+  "key": {
+    "C": "kinetika:chute",
+    "B": "kinetika:bearing"
+  },
+  "result": {
+    "id": "kinetika:lift_chute",
+    "count": 2
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "kinetika:block/painted_plating_purple",
+    "top": "kinetika:block/painted_plating_purple",
+    "side": "kinetika:block/painted_plating_purple"
+  }
+}

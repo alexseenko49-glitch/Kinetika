@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "kinetika:block/colored_bricks_black_slab"
+    },
+    "type=top": {
+      "model": "kinetika:block/colored_bricks_black_slab_top"
+    },
+    "type=double": {
+      "model": "kinetika:block/colored_bricks_black"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "#  ",
+    "## ",
+    "###"
+  ],
+  "key": {
+    "#": "kinetika:tungsten_plating"
+  },
+  "result": {
+    "id": "kinetika:tungsten_plating_stairs",
+    "count": 4
+  }
+}

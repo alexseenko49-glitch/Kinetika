@@ -1,0 +1,28 @@
+{
+  "type": "kinetika:assembling",
+  "inputs": [
+    {
+      "ingredient": "kinetika:copper_wire",
+      "count": 2
+    },
+    {
+      "ingredient": "minecraft:redstone",
+      "count": 1
+    },
+    {
+      "ingredient": "kinetika:plastic",
+      "count": 1
+    },
+    {
+      "ingredient": "kinetika:silicon",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:circuit_board",
+      "count": 2
+    }
+  ],
+  "time": 200
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###"
+  ],
+  "key": {
+    "#": "kinetika:colored_bricks_pink"
+  },
+  "result": {
+    "id": "kinetika:colored_bricks_pink_slab",
+    "count": 6
+  }
+}

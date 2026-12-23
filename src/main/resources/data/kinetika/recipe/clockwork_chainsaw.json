@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "  S",
+    "MP ",
+    "GM "
+  ],
+  "key": {
+    "S": "kinetika:saw_blade",
+    "M": "kinetika:steel_gear",
+    "P": "kinetika:precision_mechanism",
+    "G": "minecraft:leather"
+  },
+  "result": {
+    "id": "kinetika:clockwork_chainsaw",
+    "count": 1
+  }
+}

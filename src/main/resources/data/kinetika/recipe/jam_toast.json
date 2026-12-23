@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "kinetika:toast",
+    "kinetika:butter",
+    "kinetika:berry_jam"
+  ],
+  "result": {
+    "id": "kinetika:jam_toast",
+    "count": 1
+  }
+}

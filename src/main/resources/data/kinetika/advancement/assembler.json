@@ -1,0 +1,27 @@
+{
+  "parent": "kinetika:aluminium",
+  "display": {
+    "icon": {
+      "id": "kinetika:processor_chip"
+    },
+    "title": {
+      "translate": "advancements.kinetika.assembler.title"
+    },
+    "description": {
+      "translate": "advancements.kinetika.assembler.description"
+    },
+    "frame": "goal"
+  },
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:processor_chip"
+          }
+        ]
+      }
+    }
+  }
+}

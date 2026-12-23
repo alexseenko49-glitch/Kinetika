@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SNS",
+    "GCG"
+  ],
+  "key": {
+    "S": "kinetika:spring",
+    "N": "minecraft:note_block",
+    "G": "kinetika:bronze_gear",
+    "C": "kinetika:bronze_casing"
+  },
+  "result": {
+    "id": "kinetika:music_box",
+    "count": 1
+  }
+}

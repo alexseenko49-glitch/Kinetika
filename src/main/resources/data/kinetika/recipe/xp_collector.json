@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "LEL",
+    "KCK"
+  ],
+  "key": {
+    "L": "kinetika:lens",
+    "E": "minecraft:ender_pearl",
+    "K": "kinetika:copper_coil",
+    "C": "kinetika:tungsten_casing"
+  },
+  "result": {
+    "id": "kinetika:xp_collector",
+    "count": 1
+  }
+}

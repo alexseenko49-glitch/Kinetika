@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SRS",
+    "GCG"
+  ],
+  "key": {
+    "S": "kinetika:steel_sheet",
+    "R": "kinetika:steel_rod",
+    "G": "kinetika:bronze_gear",
+    "C": "kinetika:steel_casing"
+  },
+  "result": {
+    "id": "kinetika:lathe",
+    "count": 1
+  }
+}

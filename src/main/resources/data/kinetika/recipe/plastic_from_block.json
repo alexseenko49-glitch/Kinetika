@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "kinetika:plastic_block"
+  ],
+  "result": {
+    "id": "kinetika:plastic",
+    "count": 9
+  }
+}

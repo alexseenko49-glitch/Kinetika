@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "kinetika:block/painted_plating_lime",
+    "top": "kinetika:block/painted_plating_lime",
+    "side": "kinetika:block/painted_plating_lime"
+  }
+}

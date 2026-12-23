@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " T ",
+    "TGT",
+    " T "
+  ],
+  "key": {
+    "T": "kinetika:tungsten_ingot",
+    "G": "kinetika:steel_gear"
+  },
+  "result": {
+    "id": "kinetika:tungsten_gear",
+    "count": 1
+  }
+}

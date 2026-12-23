@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SS",
+    "SS"
+  ],
+  "key": {
+    "S": "kinetika:tungsten_sheet"
+  },
+  "result": {
+    "id": "kinetika:tungsten_plating",
+    "count": 8
+  }
+}

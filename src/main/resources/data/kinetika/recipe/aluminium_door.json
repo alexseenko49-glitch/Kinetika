@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SS",
+    "SS",
+    "SS"
+  ],
+  "key": {
+    "S": "kinetika:aluminium_sheet"
+  },
+  "result": {
+    "id": "kinetika:aluminium_door",
+    "count": 3
+  }
+}

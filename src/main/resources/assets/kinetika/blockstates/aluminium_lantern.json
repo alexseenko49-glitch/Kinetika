@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "hanging=false": {
+      "model": "kinetika:block/aluminium_lantern"
+    },
+    "hanging=true": {
+      "model": "kinetika:block/aluminium_lantern_hanging"
+    }
+  }
+}

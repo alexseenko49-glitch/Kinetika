@@ -1,0 +1,20 @@
+{
+  "type": "kinetika:cooking",
+  "inputs": [
+    {
+      "ingredient": "kinetika:dough",
+      "count": 1
+    },
+    {
+      "ingredient": "minecraft:beef",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:dumplings",
+      "count": 3
+    }
+  ],
+  "time": 120
+}

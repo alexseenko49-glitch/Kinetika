@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=y": {
+      "model": "kinetika:block/steel_barrel"
+    },
+    "axis=x": {
+      "model": "kinetika:block/steel_barrel",
+      "x": 90,
+      "y": 90
+    },
+    "axis=z": {
+      "model": "kinetika:block/steel_barrel",
+      "x": 90
+    }
+  }
+}

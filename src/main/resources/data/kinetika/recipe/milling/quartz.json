@@ -1,0 +1,16 @@
+{
+  "type": "kinetika:milling",
+  "inputs": [
+    {
+      "ingredient": "minecraft:quartz",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:quartz_dust",
+      "count": 1
+    }
+  ],
+  "time": 60
+}

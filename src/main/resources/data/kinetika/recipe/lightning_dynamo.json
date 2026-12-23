@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "GLG",
+    "KTK",
+    "WDW"
+  ],
+  "key": {
+    "G": "minecraft:glass",
+    "L": "minecraft:lightning_rod",
+    "K": "kinetika:copper_coil",
+    "T": "kinetika:tungsten_casing",
+    "W": "kinetika:tungsten_gear",
+    "D": "kinetika:drive_unit"
+  },
+  "result": {
+    "id": "kinetika:lightning_dynamo",
+    "count": 1
+  }
+}

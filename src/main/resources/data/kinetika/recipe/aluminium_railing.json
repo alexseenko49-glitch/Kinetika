@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "RSR",
+    "R R"
+  ],
+  "key": {
+    "R": "kinetika:aluminium_ingot",
+    "S": "kinetika:aluminium_nugget"
+  },
+  "result": {
+    "id": "kinetika:aluminium_railing",
+    "count": 8
+  }
+}

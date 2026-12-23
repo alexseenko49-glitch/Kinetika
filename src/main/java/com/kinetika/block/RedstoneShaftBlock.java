@@ -15,11 +15,19 @@ import net.minecraft.world.block.WireOrientation;
 public class RedstoneShaftBlock extends AxisBlock {
 	public static final BooleanProperty POWERED = Properties.POWERED;
 	private final boolean reverser;
+	/** The shaft is joined while the signal has this value. */
+	private boolean joinedWhenPowered;
 
 	public RedstoneShaftBlock(Settings settings, EntityFactory entityFactory, boolean reverser) {
 		super(settings, entityFactory);
 		this.reverser = reverser;
 		setDefaultState(getDefaultState().with(POWERED, false));
+	}
+
+	/** A clutch that needs a signal to pass rotation on. */
+	public RedstoneShaftBlock inverted() {
+		joinedWhenPowered = true;
+		return this;
 	}
 
 	@Override
@@ -43,7 +51,7 @@ public class RedstoneShaftBlock extends AxisBlock {
 
 	@Override
 	public boolean hasShaft(BlockState state, Direction face) {
-		return super.hasShaft(state, face) && (reverser || !state.get(POWERED));
+		return super.hasShaft(state, face) && (reverser || state.get(POWERED) == joinedWhenPowered);
 	}
 
 	@Override

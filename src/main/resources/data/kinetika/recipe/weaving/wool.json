@@ -1,0 +1,16 @@
+{
+  "type": "kinetika:weaving",
+  "inputs": [
+    {
+      "ingredient": "minecraft:string",
+      "count": 3
+    }
+  ],
+  "outputs": [
+    {
+      "id": "minecraft:white_wool",
+      "count": 1
+    }
+  ],
+  "time": 60
+}

@@ -1,0 +1,27 @@
+{
+  "parent": "kinetika:tungsten",
+  "display": {
+    "icon": {
+      "id": "kinetika:tungsten_chestplate"
+    },
+    "title": {
+      "translate": "advancements.kinetika.tungsten_armor.title"
+    },
+    "description": {
+      "translate": "advancements.kinetika.tungsten_armor.description"
+    },
+    "frame": "goal"
+  },
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:tungsten_chestplate"
+          }
+        ]
+      }
+    }
+  }
+}

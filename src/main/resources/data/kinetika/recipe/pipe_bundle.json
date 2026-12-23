@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SS",
+    "SS",
+    "SS"
+  ],
+  "key": {
+    "S": "kinetika:steel_ingot"
+  },
+  "result": {
+    "id": "kinetika:pipe_bundle",
+    "count": 6
+  }
+}

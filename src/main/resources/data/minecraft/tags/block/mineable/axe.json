@@ -1,5 +1,10 @@
 {
   "values": [
-    "kinetika:soda_crate"
+    "kinetika:soda_crate",
+    "kinetika:wooden_crate",
+    "kinetika:pallet",
+    "kinetika:cable_spool",
+    "kinetika:tool_shelf",
+    "kinetika:wooden_encased_shaft"
   ]
 }

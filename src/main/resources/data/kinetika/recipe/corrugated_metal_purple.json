@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    " D ",
+    "###"
+  ],
+  "key": {
+    "D": "minecraft:purple_dye",
+    "#": "kinetika:aluminium_sheet"
+  },
+  "result": {
+    "id": "kinetika:corrugated_metal_purple",
+    "count": 12
+  }
+}

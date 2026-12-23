@@ -1,5 +1,9 @@
 {
   "values": [
+    "kinetika:tungsten_ore",
+    "kinetika:deepslate_tungsten_ore",
+    "kinetika:raw_tungsten_block",
+    "kinetika:tungsten_block",
     "kinetika:steel_block",
     "kinetika:reinforced_concrete",
     "kinetika:reinforced_concrete_stairs",

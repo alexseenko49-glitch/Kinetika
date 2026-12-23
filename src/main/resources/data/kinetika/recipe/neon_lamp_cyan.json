@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "GDG",
+    "RLR",
+    "GDG"
+  ],
+  "key": {
+    "G": "minecraft:glass",
+    "D": "minecraft:cyan_dye",
+    "R": "minecraft:redstone",
+    "L": "minecraft:glowstone"
+  },
+  "result": {
+    "id": "kinetika:neon_lamp_cyan",
+    "count": 4
+  }
+}

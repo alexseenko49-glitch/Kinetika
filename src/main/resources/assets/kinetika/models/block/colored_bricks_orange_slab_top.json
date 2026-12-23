@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "bottom": "kinetika:block/colored_bricks_orange",
+    "top": "kinetika:block/colored_bricks_orange",
+    "side": "kinetika:block/colored_bricks_orange"
+  }
+}

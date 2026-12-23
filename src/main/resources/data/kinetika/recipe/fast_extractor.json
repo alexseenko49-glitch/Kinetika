@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "E",
+    "D"
+  ],
+  "key": {
+    "E": "kinetika:extractor",
+    "D": "kinetika:drive_unit"
+  },
+  "result": {
+    "id": "kinetika:fast_extractor",
+    "count": 1
+  }
+}

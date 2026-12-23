@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "kinetika:clutch",
+    "minecraft:redstone_torch"
+  ],
+  "result": {
+    "id": "kinetika:inverted_clutch",
+    "count": 1
+  }
+}

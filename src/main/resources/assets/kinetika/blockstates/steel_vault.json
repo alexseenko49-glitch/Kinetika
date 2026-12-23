@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "kinetika:block/steel_vault"
+    },
+    "facing=east": {
+      "model": "kinetika:block/steel_vault",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "kinetika:block/steel_vault",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "kinetika:block/steel_vault",
+      "y": 270
+    }
+  }
+}

@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Regenerates every JSON asset of the mod: python3 tools/data/generate.py"""
 from common import *
+import re
+
 import content, content11, models, recipes
 
 BLOCKS, ITEMS = content.BLOCKS, content.ITEMS
@@ -29,9 +31,9 @@ def loot():
                 {"condition": "minecraft:block_state_property", "block": k(name), "properties": {"type": "double"}}]}, decay]
         if name.endswith("_door"):
             entry["conditions"] = [{"condition": "minecraft:block_state_property", "block": k(name), "properties": {"half": "lower"}}]
-        if name.endswith("tin_ore"):
+        if name.endswith(("tin_ore", "tungsten_ore")):
             silk = {"condition": "minecraft:match_tool", "predicate": {"predicates": {"minecraft:enchantments": [{"enchantments": "minecraft:silk_touch", "levels": {"min": 1}}]}}}
-            entry = {"type": "minecraft:alternatives", "children": [entry | {"conditions": [silk]}, {"type": "minecraft:item", "name": "kinetika:raw_tin", "functions": [
+            entry = {"type": "minecraft:alternatives", "children": [entry | {"conditions": [silk]}, {"type": "minecraft:item", "name": "kinetika:raw_" + name.split("_")[-2], "functions": [
                 {"function": "minecraft:apply_bonus", "enchantment": "minecraft:fortune", "formula": "minecraft:ore_drops"}, decay]}]}
         write(DATA / f"loot_table/blocks/{name}.json", {"type": "minecraft:block", "pools": [
             {"rolls": 1, "entries": [entry], "conditions": [] if "functions" in entry or "children" in entry else [{"condition": "minecraft:survives_explosion"}]}]})
@@ -41,14 +43,14 @@ def tags():
     def tag(ns, path, values):
         write(RES / f"data/{ns}/tags/{path}.json", {"values": values})
     ends = lambda *suffixes: [k(n) for n in BLOCKS if n.endswith(suffixes)]
-    shovel, axe, hoe = ["sugar_block", "coal_dust_block"], ["soda_crate"], ["flour_sack"]
+    shovel, axe, hoe = ["sugar_block", "coal_dust_block"], ["soda_crate", "wooden_crate", "pallet", "cable_spool", "tool_shelf", "wooden_encased_shaft"], ["flour_sack"]
     tag("minecraft", "block/mineable/pickaxe", [k(n) for n in BLOCKS if n not in shovel + axe + hoe])
     tag("minecraft", "block/mineable/shovel", list(map(k, shovel)))
     tag("minecraft", "block/mineable/axe", list(map(k, axe)))
     tag("minecraft", "block/mineable/hoe", list(map(k, hoe)))
-    tag("minecraft", "block/climbable", ["kinetika:steel_ladder"])
-    tag("minecraft", "block/needs_stone_tool", ["kinetika:tin_ore", "kinetika:deepslate_tin_ore", "kinetika:raw_tin_block", "kinetika:tin_block", "kinetika:bronze_block"])
-    tag("minecraft", "block/needs_iron_tool", ["kinetika:steel_block", "kinetika:reinforced_concrete", "kinetika:reinforced_concrete_stairs", "kinetika:reinforced_concrete_slab"])
+    tag("minecraft", "block/climbable", ["kinetika:steel_ladder", "kinetika:bronze_ladder"])
+    tag("minecraft", "block/needs_stone_tool", ["kinetika:tin_ore", "kinetika:deepslate_tin_ore", "kinetika:raw_tin_block", "kinetika:tin_block", "kinetika:bronze_block", "kinetika:aluminium_block"])
+    tag("minecraft", "block/needs_iron_tool", ["kinetika:tungsten_ore", "kinetika:deepslate_tungsten_ore", "kinetika:raw_tungsten_block", "kinetika:tungsten_block", "kinetika:steel_block", "kinetika:reinforced_concrete", "kinetika:reinforced_concrete_stairs", "kinetika:reinforced_concrete_slab"])
     tag("kinetika", "block/mineable/clockwork_drill", ["#minecraft:mineable/pickaxe", "#minecraft:mineable/shovel"])
     for kind in ("block", "item"):
         tag("minecraft", kind + "/stairs", ends("_stairs"))
@@ -56,17 +58,24 @@ def tags():
         for group, suffix in (("walls", "_wall"), ("doors", "_door"), ("trapdoors", "_trapdoor"), ("fences", "_railing"), ("lanterns", "_lantern")):
             tag("minecraft", f"{kind}/{group}", ends(suffix))
         tag("c", kind + "/ores/tin", ["kinetika:tin_ore", "kinetika:deepslate_tin_ore"])
-        tag("c", kind + "/ores", ["#c:ores/tin"])
-        for m in ("tin", "bronze", "steel"):
+        tag("c", kind + "/ores/tungsten", ["kinetika:tungsten_ore", "kinetika:deepslate_tungsten_ore"])
+        tag("c", kind + "/ores", ["#c:ores/tin", "#c:ores/tungsten"])
+        for m in ("tin", "bronze", "steel", "tungsten", "aluminium"):
             tag("c", f"{kind}/storage_blocks/{m}", [f"kinetika:{m}_block"])
-    for m in ("tin", "bronze", "steel"):
+    for m in ("tin", "bronze", "steel", "tungsten", "aluminium"):
         tag("c", "item/ingots/" + m, [f"kinetika:{m}_ingot"])
         tag("c", "item/nuggets/" + m, [f"kinetika:{m}_nugget"])
-    for m in ("tin", "bronze", "steel", "iron", "gold", "copper"):
+    for m in ("tin", "bronze", "steel", "iron", "gold", "copper", "tungsten", "aluminium"):
         tag("c", "item/plates/" + m, [f"kinetika:{m}_sheet"])
     tag("c", "item/raw_materials/tin", ["kinetika:raw_tin"])
     tag("c", "item/tools/wrench", ["kinetika:wrench"])
-    tag("minecraft", "item/enchantable/mining", ["kinetika:clockwork_drill"])
+    tag("c", "item/raw_materials/tungsten", ["kinetika:raw_tungsten"])
+    tag("kinetika", "item/tungsten_tool_materials", ["kinetika:tungsten_ingot"])
+    tag("minecraft", "item/enchantable/mining", ["kinetika:clockwork_drill", "kinetika:clockwork_chainsaw"])
+    for tool in ("pickaxe", "axe", "shovel", "sword", "hoe"):
+        tag("minecraft", f"item/{tool}s", [f"kinetika:tungsten_{tool}"])
+    for vanilla, piece in (("head", "helmet"), ("chest", "chestplate"), ("leg", "leggings"), ("foot", "boots")):
+        tag("minecraft", f"item/{vanilla}_armor", [f"kinetika:tungsten_{piece}"])
 
 
 def advancements():
@@ -96,6 +105,17 @@ def world():
     write(DATA / "worldgen/placed_feature/ore_tin.json", {"feature": "kinetika:ore_tin", "placement": [
         {"type": "minecraft:count", "count": 12}, {"type": "minecraft:in_square"},
         {"type": "minecraft:height_range", "height": {"type": "minecraft:trapezoid", "min_inclusive": {"absolute": -8}, "max_inclusive": {"absolute": 72}}}, {"type": "minecraft:biome"}]})
+    rare = [{"state": {"Name": k(block)}, "target": {"predicate_type": "minecraft:tag_match", "tag": f"minecraft:{rock}_ore_replaceables"}}
+            for block, rock in (("tungsten_ore", "stone"), ("deepslate_tungsten_ore", "deepslate"))]
+    write(DATA / "worldgen/configured_feature/ore_tungsten.json", {"type": "minecraft:ore", "config": {"size": 5, "discard_chance_on_air_exposure": 0.3, "targets": rare}})
+    write(DATA / "worldgen/placed_feature/ore_tungsten.json", {"feature": "kinetika:ore_tungsten", "placement": [
+        {"type": "minecraft:count", "count": 5}, {"type": "minecraft:in_square"},
+        {"type": "minecraft:height_range", "height": {"type": "minecraft:trapezoid", "min_inclusive": {"absolute": -72}, "max_inclusive": {"absolute": 16}}}, {"type": "minecraft:biome"}]})
+    write(DATA / "worldgen/configured_feature/ore_bauxite.json", {"type": "minecraft:ore", "config": {"size": 40, "discard_chance_on_air_exposure": 0, "targets": [
+        {"state": {"Name": "kinetika:bauxite"}, "target": {"predicate_type": "minecraft:tag_match", "tag": "minecraft:stone_ore_replaceables"}}]}})
+    write(DATA / "worldgen/placed_feature/ore_bauxite.json", {"feature": "kinetika:ore_bauxite", "placement": [
+        {"type": "minecraft:count", "count": 1}, {"type": "minecraft:in_square"},
+        {"type": "minecraft:height_range", "height": {"type": "minecraft:uniform", "min_inclusive": {"absolute": 8}, "max_inclusive": {"absolute": 96}}}, {"type": "minecraft:biome"}]})
     # little lakes of crude oil: one try in 96 chunks, and only where a cave has a floor
     simple = lambda name, **p: {"type": "minecraft:simple_state_provider", "state": {"Name": name} | ({"Properties": p} if p else {})}
     write(DATA / "worldgen/configured_feature/oil_lake.json", {"type": "minecraft:lake", "config": {"barrier": simple("minecraft:tuff"), "fluid": simple("kinetika:crude_oil", level="0")}})
@@ -189,11 +209,13 @@ def handbook():
 
 def check():
     """Everything except the creative motor must be obtainable starting from vanilla items."""
-    have = {"kinetika:raw_tin", "kinetika:tin_ore", "kinetika:deepslate_tin_ore"}
+    have = {"kinetika:raw_tin", "kinetika:tin_ore", "kinetika:deepslate_tin_ore", "kinetika:tungsten_ore", "kinetika:deepslate_tungsten_ore", "kinetika:raw_tungsten", "kinetika:bauxite"}
     ok = lambda i: not i.startswith("kinetika:") or i in have
     needs = {"pressing": ["mechanical_press", "depot"], "mixing": ["mechanical_mixer", "basin"], "milling": ["millstone", "hand_crank"], "crushing": ["crusher"],
              "alloying": ["alloy_smelter"], "rolling": ["rolling_mill"], "centrifuging": ["centrifuge"], "washing": ["mechanical_fan"], "sawing": ["mechanical_saw"],
-             "blending": ["fluid_mixer"], "carbonating": ["carbonator"], "baking": ["industrial_oven"], "cooking": ["candy_cooker"], "freezing": ["freezer"]}
+             "blending": ["fluid_mixer"], "carbonating": ["carbonator"], "baking": ["industrial_oven"], "cooking": ["candy_cooker"], "freezing": ["freezer"],
+             "turning": ["lathe"], "polishing": ["polisher"], "compacting": ["compactor"], "sifting": ["sifter"], "crystallizing": ["crystallizer"], "molding": ["molding_press"], "weaving": ["mechanical_loom"],
+             "painting": ["painting_machine"], "assembling": ["assembler"], "fermenting": ["fermenter"], "brewing": ["brewing_machine"], "frying": ["deep_fryer"]}
     # liquids: what comes out of the machine once its input can be made
     chain = {"kinetika:refined_oil_bucket": ["kinetika:oil_refinery", "kinetika:crude_oil_bucket"], "kinetika:diesel_bucket": ["kinetika:diesel_machine", "kinetika:refined_oil_bucket"],
              "kinetika:diesel_canister": ["kinetika:diesel_bucket", "kinetika:canister"], "kinetika:mainspring": ["kinetika:spring", "kinetika:winding_station"]}
@@ -214,7 +236,7 @@ def check():
                 grew = True
     missing = {k(n) for n in [*BLOCKS, *ITEMS]} - have - {"kinetika:creative_motor"}
     assert not missing, f"unobtainable: {missing}"
-    assert (len(BLOCKS), len(ITEMS)) == (164, 82), (len(BLOCKS), len(ITEMS))
+    assert (len(BLOCKS), len(ITEMS)) == (388, 142), (len(BLOCKS), len(ITEMS))
     # every referenced texture exists, every texture is used
     used = set()
     for f in (ASSETS / "models").rglob("*.json"):
@@ -224,7 +246,13 @@ def check():
             missing.add(t)
     assert not missing, f"no texture: {sorted(missing)}"
     existing = {k(str(p.relative_to(ASSETS / "textures").with_suffix(""))) for p in (ASSETS / "textures").rglob("*.png")}
-    print("unused textures:", sorted(existing - used))
+    print("unused textures:", sorted(t for t in existing - used if "/equipment/" not in t))
+    # every model that an item or a block state asks for exists
+    for f in [*(ASSETS / "items").glob("*.json"), *(ASSETS / "blockstates").glob("*.json")]:
+        for m in re.findall(r'"model": "kinetika:([^"]+)"', f.read_text()):
+            assert (ASSETS / f"models/{m}.json").exists(), f"{f.name}: no model {m}"
+    for name, recipe in recipes.OUT.items():
+        assert len(recipe.get("outputs", [])) <= 4, f"too many outputs: {name}"
     for n in BLOCKS:
         assert (ASSETS / f"blockstates/{n}.json").exists(), n
 

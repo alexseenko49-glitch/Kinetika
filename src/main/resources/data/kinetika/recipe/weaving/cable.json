@@ -1,0 +1,20 @@
+{
+  "type": "kinetika:weaving",
+  "inputs": [
+    {
+      "ingredient": "kinetika:copper_wire",
+      "count": 1
+    },
+    {
+      "ingredient": "kinetika:rubber",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:cable",
+      "count": 2
+    }
+  ],
+  "time": 60
+}

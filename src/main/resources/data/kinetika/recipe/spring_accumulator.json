@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "MGM",
+    "MCM",
+    "MGM"
+  ],
+  "key": {
+    "M": "kinetika:spring",
+    "G": "kinetika:bronze_gear",
+    "C": "kinetika:bronze_casing"
+  },
+  "result": {
+    "id": "kinetika:spring_accumulator",
+    "count": 1
+  }
+}

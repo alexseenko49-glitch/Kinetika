@@ -1,0 +1,26 @@
+{
+  "type": "kinetika:brewing",
+  "inputs": [
+    {
+      "ingredient": "kinetika:tea_leaves",
+      "count": 1
+    },
+    {
+      "ingredient": "minecraft:sweet_berries",
+      "count": 2
+    },
+    {
+      "ingredient": "minecraft:glass_bottle",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:berry_tea",
+      "count": 1
+    }
+  ],
+  "time": 80,
+  "fluid": "minecraft:water",
+  "fluid_amount": 250
+}

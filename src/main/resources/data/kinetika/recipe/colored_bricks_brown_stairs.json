@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "#  ",
+    "## ",
+    "###"
+  ],
+  "key": {
+    "#": "kinetika:colored_bricks_brown"
+  },
+  "result": {
+    "id": "kinetika:colored_bricks_brown_stairs",
+    "count": 4
+  }
+}

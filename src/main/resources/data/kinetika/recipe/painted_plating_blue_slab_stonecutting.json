@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "kinetika:painted_plating_blue",
+  "result": {
+    "id": "kinetika:painted_plating_blue_slab",
+    "count": 2
+  }
+}

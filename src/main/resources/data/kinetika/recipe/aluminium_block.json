@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": "kinetika:aluminium_ingot"
+  },
+  "result": {
+    "id": "kinetika:aluminium_block",
+    "count": 1
+  }
+}

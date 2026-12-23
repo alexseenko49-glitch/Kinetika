@@ -1,0 +1,30 @@
+{
+  "type": "kinetika:blending",
+  "inputs": [
+    {
+      "ingredient": "kinetika:aluminium_can",
+      "count": 1
+    },
+    {
+      "ingredient": "minecraft:sugar",
+      "count": 1
+    },
+    {
+      "ingredient": "minecraft:glowstone_dust",
+      "count": 1
+    },
+    {
+      "ingredient": "minecraft:redstone",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:energy_drink",
+      "count": 1
+    }
+  ],
+  "time": 100,
+  "fluid": "minecraft:water",
+  "fluid_amount": 250
+}

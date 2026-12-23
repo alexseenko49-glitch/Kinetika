@@ -72,6 +72,12 @@ public class ProcessorEntity extends InventoryMachineEntity {
 		return new ProcessorEntity(MachineType.FREEZING, 4, KBlockEntities.FREEZER, pos, state);
 	}
 
+	/** Any {@link ProcessorBlock}. */
+	public static ProcessorEntity of(BlockPos pos, BlockState state) {
+		ProcessorBlock block = (ProcessorBlock) state.getBlock();
+		return new ProcessorEntity(block.machine, block.inputs, KBlockEntities.PROCESSOR, pos, state);
+	}
+
 	protected MachineRecipe.Contents contents() {
 		return new MachineRecipe.Contents(inputs());
 	}
@@ -145,17 +151,25 @@ public class ProcessorEntity extends InventoryMachineEntity {
 
 	private ParticleEffect vapour() {
 		return switch (machine) {
-			case ALLOYING, BAKING -> ParticleTypes.SMOKE;
-			case COOKING -> ParticleTypes.CLOUD;
+			case ALLOYING, BAKING, FRYING -> ParticleTypes.SMOKE;
+			case COOKING, BREWING -> ParticleTypes.CLOUD;
 			case FREEZING -> ParticleTypes.SNOWFLAKE;
-			case CARBONATING -> ParticleTypes.BUBBLE_POP;
+			case CARBONATING, FERMENTING -> ParticleTypes.BUBBLE_POP;
+			case CRYSTALLIZING -> ParticleTypes.END_ROD;
+			case TURNING, ASSEMBLING -> ParticleTypes.ELECTRIC_SPARK;
 			default -> null;
 		};
 	}
 
 	private SoundEvent workSound() {
 		return switch (machine) {
-			case BLENDING, CARBONATING, COOKING -> SoundEvents.BLOCK_BUBBLE_COLUMN_UPWARDS_AMBIENT;
+			case BLENDING, CARBONATING, COOKING, FERMENTING, BREWING -> SoundEvents.BLOCK_BUBBLE_COLUMN_UPWARDS_AMBIENT;
+			case CRYSTALLIZING -> SoundEvents.BLOCK_AMETHYST_BLOCK_CHIME;
+			case WEAVING -> SoundEvents.UI_LOOM_TAKE_RESULT;
+			case SIFTING -> SoundEvents.BLOCK_SAND_HIT;
+			case PAINTING -> SoundEvents.ITEM_DYE_USE;
+			case MOLDING, COMPACTING -> SoundEvents.BLOCK_PISTON_CONTRACT;
+			case FRYING -> SoundEvents.BLOCK_FIRE_EXTINGUISH;
 			case BAKING -> SoundEvents.BLOCK_SMOKER_SMOKE;
 			case FREEZING -> SoundEvents.BLOCK_POWDER_SNOW_STEP;
 			case ALLOYING -> SoundEvents.BLOCK_BLASTFURNACE_FIRE_CRACKLE;

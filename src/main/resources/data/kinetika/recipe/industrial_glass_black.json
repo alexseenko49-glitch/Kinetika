@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "#D#",
+    "###"
+  ],
+  "key": {
+    "D": "minecraft:black_dye",
+    "#": "kinetika:industrial_glass"
+  },
+  "result": {
+    "id": "kinetika:industrial_glass_black",
+    "count": 8
+  }
+}

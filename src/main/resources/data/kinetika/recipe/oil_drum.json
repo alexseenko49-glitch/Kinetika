@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "S S",
+    "SDS",
+    "SSS"
+  ],
+  "key": {
+    "S": "kinetika:iron_sheet",
+    "D": "minecraft:red_dye"
+  },
+  "result": {
+    "id": "kinetika:oil_drum",
+    "count": 1
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "kinetika:block/painted_plating_yellow",
+    "top": "kinetika:block/painted_plating_yellow",
+    "side": "kinetika:block/painted_plating_yellow"
+  }
+}

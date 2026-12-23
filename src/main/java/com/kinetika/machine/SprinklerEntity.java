@@ -69,16 +69,23 @@ public class SprinklerEntity extends KineticBlockEntity implements FluidHolder {
 				if (state.get(FarmlandBlock.MOISTURE) < FarmlandBlock.MAX_MOISTURE) {
 					world.setBlockState(target, state.with(FarmlandBlock.MOISTURE, FarmlandBlock.MAX_MOISTURE));
 				}
-			} else if (state.hasRandomTicks() && (state.getBlock() instanceof CropBlock || state.isIn(BlockTags.SAPLINGS)
-				|| state.isOf(Blocks.SUGAR_CANE) || state.isOf(Blocks.MELON_STEM) || state.isOf(Blocks.PUMPKIN_STEM) || state.isOf(Blocks.SWEET_BERRY_BUSH))) {
-				state.randomTick(world, target, world.getRandom());
-				world.spawnParticles(ParticleTypes.HAPPY_VILLAGER, target.getX() + 0.5, target.getY() + 0.4, target.getZ() + 0.5, 1, 0.2, 0.2, 0.2, 0);
+			} else {
+				grow(world, target, state);
 			}
 		}
 		if (world.getTime() % 20 == 0) {
 			for (LivingEntity entity : world.getEntitiesByClass(LivingEntity.class, new Box(pos).expand(RADIUS), LivingEntity::isOnFire)) {
 				entity.extinguish();
 			}
+		}
+	}
+
+	/** One extra random tick for a plant; anything else is left alone. */
+	static void grow(ServerWorld world, BlockPos target, BlockState state) {
+		if (state.hasRandomTicks() && (state.getBlock() instanceof CropBlock || state.isIn(BlockTags.SAPLINGS)
+			|| state.isOf(Blocks.SUGAR_CANE) || state.isOf(Blocks.MELON_STEM) || state.isOf(Blocks.PUMPKIN_STEM) || state.isOf(Blocks.SWEET_BERRY_BUSH))) {
+			state.randomTick(world, target, world.getRandom());
+			world.spawnParticles(ParticleTypes.HAPPY_VILLAGER, target.getX() + 0.5, target.getY() + 0.4, target.getZ() + 0.5, 1, 0.2, 0.2, 0.2, 0);
 		}
 	}
 

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#minecraft:logs",
+    "kinetika:tungsten_sheet"
+  ],
+  "result": {
+    "id": "kinetika:tungsten_casing",
+    "count": 1
+  }
+}

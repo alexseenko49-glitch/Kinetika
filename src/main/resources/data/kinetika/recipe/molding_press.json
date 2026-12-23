@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SPS",
+    "GCG"
+  ],
+  "key": {
+    "S": "kinetika:steel_sheet",
+    "P": "minecraft:piston",
+    "G": "kinetika:bronze_gear",
+    "C": "kinetika:steel_casing"
+  },
+  "result": {
+    "id": "kinetika:molding_press",
+    "count": 1
+  }
+}

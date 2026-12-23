@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "TST",
+    "SVS",
+    "TST"
+  ],
+  "key": {
+    "T": "kinetika:tungsten_sheet",
+    "S": "kinetika:steel_sheet",
+    "V": "kinetika:item_vault"
+  },
+  "result": {
+    "id": "kinetika:steel_vault",
+    "count": 1
+  }
+}

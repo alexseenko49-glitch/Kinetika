@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "kinetika:chocolate_block"
+  ],
+  "result": {
+    "id": "kinetika:chocolate_bar",
+    "count": 9
+  }
+}

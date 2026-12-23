@@ -49,7 +49,8 @@ public class GuideScreen extends Screen {
 		Map.entry("milling", "millstone"), Map.entry("crushing", "crusher"), Map.entry("pressing", "mechanical_press"), Map.entry("mixing", "mechanical_mixer"),
 		Map.entry("sawing", "mechanical_saw"), Map.entry("centrifuging", "centrifuge"), Map.entry("washing", "mechanical_fan"), Map.entry("rolling", "rolling_mill"),
 		Map.entry("alloying", "alloy_smelter"), Map.entry("blending", "fluid_mixer"), Map.entry("carbonating", "carbonator"), Map.entry("baking", "industrial_oven"),
-		Map.entry("cooking", "candy_cooker"), Map.entry("freezing", "freezer"));
+		Map.entry("cooking", "candy_cooker"), Map.entry("freezing", "freezer"),
+		Map.entry("turning", "lathe"), Map.entry("polishing", "polisher"), Map.entry("compacting", "compactor"), Map.entry("sifting", "sifter"), Map.entry("crystallizing", "crystallizer"), Map.entry("molding", "molding_press"), Map.entry("weaving", "mechanical_loom"), Map.entry("painting", "painting_machine"), Map.entry("assembling", "assembler"), Map.entry("fermenting", "fermenter"), Map.entry("brewing", "brewing_machine"), Map.entry("frying", "deep_fryer"));
 
 	/** What was open last; the guide opens there again. */
 	private record Place(int chapter, String entry) {

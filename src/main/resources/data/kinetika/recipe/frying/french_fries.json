@@ -1,0 +1,16 @@
+{
+  "type": "kinetika:frying",
+  "inputs": [
+    {
+      "ingredient": "minecraft:potato",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:french_fries",
+      "count": 2
+    }
+  ],
+  "time": 60
+}

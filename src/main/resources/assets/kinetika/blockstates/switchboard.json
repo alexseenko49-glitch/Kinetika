@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "kinetika:block/switchboard"
+    },
+    "facing=east": {
+      "model": "kinetika:block/switchboard",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "kinetika:block/switchboard",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "kinetika:block/switchboard",
+      "y": 270
+    }
+  }
+}

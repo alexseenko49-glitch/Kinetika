@@ -1,0 +1,217 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "kinetika:block/oil_drum_side",
+    "oil_drum_side": "kinetika:block/oil_drum_side",
+    "oil_drum_top": "kinetika:block/oil_drum_top",
+    "gauge_needle": "kinetika:block/gauge_needle"
+  },
+  "elements": [
+    {
+      "from": [
+        1,
+        0,
+        1
+      ],
+      "to": [
+        15,
+        16,
+        15
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#oil_drum_side"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#oil_drum_side"
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#oil_drum_side"
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#oil_drum_side"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#oil_drum_top",
+          "cullface": "up"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#oil_drum_top",
+          "cullface": "down"
+        }
+      }
+    },
+    {
+      "from": [
+        0.5,
+        5,
+        0.5
+      ],
+      "to": [
+        15.5,
+        6,
+        15.5
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0.5,
+            10,
+            15.5,
+            11
+          ],
+          "texture": "#gauge_needle"
+        },
+        "south": {
+          "uv": [
+            0.5,
+            10,
+            15.5,
+            11
+          ],
+          "texture": "#gauge_needle"
+        },
+        "west": {
+          "uv": [
+            0.5,
+            10,
+            15.5,
+            11
+          ],
+          "texture": "#gauge_needle"
+        },
+        "east": {
+          "uv": [
+            0.5,
+            10,
+            15.5,
+            11
+          ],
+          "texture": "#gauge_needle"
+        },
+        "up": {
+          "uv": [
+            0.5,
+            0.5,
+            15.5,
+            15.5
+          ],
+          "texture": "#gauge_needle"
+        },
+        "down": {
+          "uv": [
+            0.5,
+            0.5,
+            15.5,
+            15.5
+          ],
+          "texture": "#gauge_needle"
+        }
+      }
+    },
+    {
+      "from": [
+        0.5,
+        10,
+        0.5
+      ],
+      "to": [
+        15.5,
+        11,
+        15.5
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0.5,
+            5,
+            15.5,
+            6
+          ],
+          "texture": "#gauge_needle"
+        },
+        "south": {
+          "uv": [
+            0.5,
+            5,
+            15.5,
+            6
+          ],
+          "texture": "#gauge_needle"
+        },
+        "west": {
+          "uv": [
+            0.5,
+            5,
+            15.5,
+            6
+          ],
+          "texture": "#gauge_needle"
+        },
+        "east": {
+          "uv": [
+            0.5,
+            5,
+            15.5,
+            6
+          ],
+          "texture": "#gauge_needle"
+        },
+        "up": {
+          "uv": [
+            0.5,
+            0.5,
+            15.5,
+            15.5
+          ],
+          "texture": "#gauge_needle"
+        },
+        "down": {
+          "uv": [
+            0.5,
+            0.5,
+            15.5,
+            15.5
+          ],
+          "texture": "#gauge_needle"
+        }
+      }
+    }
+  ]
+}

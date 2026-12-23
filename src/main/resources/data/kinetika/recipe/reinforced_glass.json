@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "GBG",
+    "BGB",
+    "GBG"
+  ],
+  "key": {
+    "G": "minecraft:glass",
+    "B": "kinetika:steel_bars"
+  },
+  "result": {
+    "id": "kinetika:reinforced_glass",
+    "count": 5
+  }
+}

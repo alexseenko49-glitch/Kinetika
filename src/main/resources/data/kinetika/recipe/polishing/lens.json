@@ -1,0 +1,16 @@
+{
+  "type": "kinetika:polishing",
+  "inputs": [
+    {
+      "ingredient": "minecraft:glass",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:lens",
+      "count": 1
+    }
+  ],
+  "time": 100
+}

@@ -1,0 +1,20 @@
+{
+  "type": "kinetika:frying",
+  "inputs": [
+    {
+      "ingredient": "minecraft:potato",
+      "count": 1
+    },
+    {
+      "ingredient": "kinetika:aluminium_nugget",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:potato_chips",
+      "count": 2
+    }
+  ],
+  "time": 60
+}

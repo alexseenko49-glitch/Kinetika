@@ -1,0 +1,16 @@
+{
+  "type": "kinetika:molding",
+  "inputs": [
+    {
+      "ingredient": "minecraft:clay_ball",
+      "count": 4
+    }
+  ],
+  "outputs": [
+    {
+      "id": "minecraft:brick",
+      "count": 5
+    }
+  ],
+  "time": 100
+}

@@ -27,6 +27,10 @@ import net.minecraft.component.type.PotionContentsComponent;
 import net.minecraft.fluid.Fluid;
 import net.minecraft.fluid.Fluids;
 import net.minecraft.inventory.Inventory;
+import net.minecraft.component.DataComponentTypes;
+import net.minecraft.entity.EntityType;
+import net.minecraft.entity.EquipmentSlot;
+import net.minecraft.entity.SpawnReason;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
 import net.minecraft.item.Items;
@@ -68,7 +72,10 @@ public class KinetikaClientGameTest implements FabricClientGameTest {
 			context.getInput().resizeWindow(1600, 900);
 			game.getClientWorld().waitForChunksRender();
 
-			build(game, 200, this::gallery);
+			build(game, 700, this::gallery);
+			build(game, 400, this::workshop);
+			build(game, 440, this::farm);
+			build(game, 480, this::city);
 			build(game, 160, this::newMachines);
 			build(game, 300, this::cafe);
 			build(game, 40, this::gears);
@@ -76,9 +83,22 @@ public class KinetikaClientGameTest implements FabricClientGameTest {
 			build(game, 100, this::factory);
 			build(game, 130, this::tools);
 
-			for (int i = 0; i < 9; i++) {
-				shot(context, game, 200, new Vec3d(14, 6.5, i * 8 + 10), new Vec3d(14, 1, i * 8 + 1.5), "gallery_" + (i + 1), i == 0 ? 60 : 15);
+			for (int i = 0; i < 20; i++) {
+				shot(context, game, 700, new Vec3d(14, 6.5, i * 8 + 10), new Vec3d(14, 1, i * 8 + 1.5), "gallery_" + (i + 1), i == 0 ? 60 : 15);
 			}
+			shot(context, game, 400, new Vec3d(6.5, 4.6, 5.8), new Vec3d(6.5, 1.9, 0), "workshop", 60);
+			shot(context, game, 400, new Vec3d(3, 3.2, 3), new Vec3d(3, 1.4, 0), "workshop_left", 5);
+			shot(context, game, 400, new Vec3d(10, 3.2, 3), new Vec3d(10, 1.4, 0), "workshop_right", 5);
+			shot(context, game, 400, new Vec3d(20.5, 3.6, 4.6), new Vec3d(20.5, 1.8, 0), "transmission", 10);
+			shot(context, game, 440, new Vec3d(5, 4.5, 7.5), new Vec3d(5, 1.8, 0), "farm", 60);
+			shot(context, game, 440, new Vec3d(17.5, 3.6, 4.6), new Vec3d(17.5, 1.7, 0), "tesla", 10);
+			shot(context, game, 440, new Vec3d(24.5, 3.6, 3.2), new Vec3d(28, 2.2, 0), "borer", 30);
+			shot(context, game, 480, new Vec3d(8, 4.4, 9), new Vec3d(8, 2.6, 0), "city", 40);
+			shot(context, game, 480, new Vec3d(2.5, 3, 6.5), new Vec3d(3, 2.2, 0), "city_left", 5);
+			shot(context, game, 480, new Vec3d(14, 3, 6.5), new Vec3d(13, 2.2, 0), "city_right", 5);
+			game.getServer().runCommand("time set 15500");
+			shot(context, game, 480, new Vec3d(8, 4.4, 9), new Vec3d(8, 2.6, 0), "city_night", 40);
+			game.getServer().runCommand("time set 4000");
 			shot(context, game, 40, new Vec3d(4.5, 4.5, 7), new Vec3d(4.5, 3, 0), "gears", 40);
 			shot(context, game, 40, new Vec3d(1.6, 3.8, 3), new Vec3d(1.6, 3.5, 0), "gears_close", 5);
 			shot(context, game, 40, new Vec3d(15, 2.2, 3.2), new Vec3d(14, 1.5, 0), "gauges", 5);
@@ -100,7 +120,7 @@ public class KinetikaClientGameTest implements FabricClientGameTest {
 			shot(context, game, 300, new Vec3d(6, 3.2, 10.5), new Vec3d(6, 2, 0), "cafe", 40);
 			shot(context, game, 300, new Vec3d(12, 3, 5), new Vec3d(4, 1.6, 0), "cafe_side", 10);
 
-			for (String page : new String[]{"start", "curve", "oil", "soda", "stress", "kinetika:solar_panel", "kinetika:diesel_generator", "kinetika:sweet_soda", "kinetika:painted_plating_red", "kinetika:crusher"}) {
+			for (String page : new String[]{"start", "curve", "oil", "soda", "stress", "kinetika:solar_panel", "kinetika:diesel_generator", "kinetika:sweet_soda", "kinetika:painted_plating_red", "kinetika:crusher", "kinetika:assembler", "kinetika:tungsten_ingot", "kinetika:syrniki", "kinetika:tunnel_borer"}) {
 				context.setScreen(() -> new GuideScreen().show(page));
 				context.waitTicks(3);
 				capture(context, "guide_" + page.replace("kinetika:", ""));
@@ -136,15 +156,14 @@ public class KinetikaClientGameTest implements FabricClientGameTest {
 			context.setScreen(() -> null);
 			context.runOnClient(client -> client.setScreen(new CreativeInventoryScreen(client.player, client.player.networkHandler.getEnabledFeatures(), false)));
 			context.waitTicks(3);
-			context.runOnClient(client -> {
-				CreativeInventoryScreen screen = (CreativeInventoryScreen) client.currentScreen;
-				screen.setSelectedItemGroup(Registries.ITEM_GROUP.get(Identifier.of("kinetika", "main")));
-			});
-			for (int page = 0; page < 6; page++) {
-				context.waitTicks(3);
-				capture(context, "creative_tab_" + (page + 1));
-				context.getInput().setCursorPos(context.computeOnClient(c -> c.getWindow().getWidth() / 2.0), context.computeOnClient(c -> c.getWindow().getHeight() / 2.0));
-				context.getInput().scroll(-5);
+			for (String tab : new String[]{"main", "decor", "items"}) {
+				context.runOnClient(client -> ((CreativeInventoryScreen) client.currentScreen).setSelectedItemGroup(Registries.ITEM_GROUP.get(Identifier.of("kinetika", tab))));
+				for (int page = 0; page < 5; page++) {
+					context.waitTicks(3);
+					capture(context, "creative_" + tab + "_" + (page + 1));
+					context.getInput().setCursorPos(context.computeOnClient(c -> c.getWindow().getWidth() / 2.0), context.computeOnClient(c -> c.getWindow().getHeight() / 2.0));
+					context.getInput().scroll(-5);
+				}
 			}
 			context.setScreen(() -> null);
 			context.waitTicks(5);
@@ -154,7 +173,7 @@ public class KinetikaClientGameTest implements FabricClientGameTest {
 	// ---- scenes; coordinates are relative to the scene, y = 1 stands on the floor
 
 	private void gallery(ServerWorld w) {
-		floor(-2, -2, 31, 68);
+		floor(-2, -2, 31, 160);
 		for (int i = 0; i < KBlocks.ALL.size(); i++) {
 			BlockState state = KBlocks.ALL.get(i).getDefaultState();
 			if (state.contains(Properties.HORIZONTAL_FACING)) {
@@ -171,6 +190,140 @@ public class KinetikaClientGameTest implements FabricClientGameTest {
 				set(i % 10 * 3, 2, i / 10 * 4, state.with(Properties.DOUBLE_BLOCK_HALF, DoubleBlockHalf.UPPER));
 			}
 		}
+	}
+
+	/** All twelve new processing machines on one shaft, and the new transmission parts. */
+	private void workshop(ServerWorld w) {
+		floor(-3, -4, 28, 10);
+		motor(-1, 1, 0, Direction.EAST, 64);
+		Block[] row = {KBlocks.LATHE, KBlocks.POLISHER, KBlocks.COMPACTOR, KBlocks.SIFTER, KBlocks.MOLDING_PRESS, KBlocks.MECHANICAL_LOOM, KBlocks.PAINTING_MACHINE,
+			KBlocks.ASSEMBLER, KBlocks.DEEP_FRYER, KBlocks.CRYSTALLIZER, KBlocks.FERMENTER, KBlocks.BREWING_MACHINE, KBlocks.COBBLE_GENERATOR, KBlocks.XP_COLLECTOR};
+		Object[] first = {KItems.STEEL_INGOT, Items.GLASS, Items.COAL_BLOCK, Items.GRAVEL, KItems.RUBBER, Items.STRING, Items.WHITE_WOOL, null, Items.POTATO, null, null, null, null, null};
+		for (int i = 0; i < row.length; i++) {
+			set(i, 1, 0, horizontal(row[i], Direction.SOUTH));
+			if (first[i] != null) {
+				put(i, 1, 0, 0, (Item) first[i], 64);
+			}
+		}
+		put(6, 1, 0, 1, Items.LIME_DYE, 64);
+		for (int x = -2; x < 15; x++) {
+			for (int y = 1; y < 5; y++) {
+				set(x, y, -3, (y == 1 ? KBlocks.CHIMNEY_BRICKS : y == 4 ? KBlocks.EXHAUST_VENT : x % 5 == 2 ? KBlocks.REINFORCED_GLASS : KBlocks.ALUMINIUM_PLATING).getDefaultState());
+			}
+		}
+		motor(17, 2, 0, Direction.EAST, 32);
+		set(18, 2, 0, axis(KBlocks.GLASS_ENCASED_SHAFT, Axis.X));
+		set(19, 2, 0, axis(KBlocks.LARGE_BRONZE_COGWHEEL, Axis.X));
+		set(20, 2, 0, axis(KBlocks.STEEL_FLYWHEEL, Axis.X));
+		set(21, 2, 0, axis(KBlocks.WOODEN_ENCASED_SHAFT, Axis.X));
+		set(22, 2, 0, facing(KBlocks.QUAD_REDUCER, Direction.EAST));
+		set(23, 2, 0, KBlocks.UNIVERSAL_GEARBOX.getDefaultState());
+		set(23, 3, 0, axis(KBlocks.INVERTED_CLUTCH, Axis.Y));
+		set(24, 2, 0, horizontal(KBlocks.PULSE_GENERATOR, Direction.SOUTH));
+		set(19, 3, 1, axis(KBlocks.BRONZE_COGWHEEL, Axis.X));
+		set(18, 1, 2, KBlocks.BRONZE_FLUID_TANK.getDefaultState());
+		water(18, 1, 2, 20);
+		for (int x = 19; x < 23; x++) {
+			set(x, 1, 2, KBlocks.GLASS_FLUID_PIPE.getDefaultState());
+		}
+		set(23, 1, 2, KBlocks.OIL_DRUM.getDefaultState());
+		for (int x = 19; x < 24; x++) {
+			connect(x, 1, 2, x < 23 ? KBlocks.GLASS_FLUID_PIPE : KBlocks.OIL_DRUM);
+		}
+	}
+
+	/** Animal machines, the growth lamp, the tesla coil and the tunnel borer. */
+	private void farm(ServerWorld w) {
+		floor(-3, -4, 36, 10);
+		motor(0, 1, 0, Direction.EAST, 64);
+		Block[] row = {KBlocks.MILKING_MACHINE, KBlocks.SHEARING_MACHINE, KBlocks.ANIMAL_FEEDER, KBlocks.HEALING_STATION, KBlocks.MUSIC_BOX};
+		for (int i = 0; i < row.length; i++) {
+			set(1 + i, 1, 0, horizontal(row[i], Direction.SOUTH));
+		}
+		put(1, 1, 0, 0, Items.BUCKET, 4);
+		put(3, 1, 0, 0, Items.WHEAT, 32);
+		for (int x = 0; x < 7; x++) {
+			connect(x, 1, 6, KBlocks.ALUMINIUM_RAILING);
+		}
+		EntityType.SHEEP.spawn(w, origin.add(2, 1, 3), SpawnReason.COMMAND);
+		EntityType.COW.spawn(w, origin.add(5, 1, 3), SpawnReason.COMMAND);
+		for (int x = 8; x < 11; x++) {
+			for (int z = 0; z < 3; z++) {
+				set(x, 0, z, Blocks.FARMLAND.getDefaultState());
+				set(x, 1, z, Blocks.WHEAT.getDefaultState());
+			}
+		}
+		set(9, 4, 1, facing(KBlocks.GROWTH_LAMP, Direction.DOWN));
+		motor(9, 5, 1, Direction.DOWN, 64);
+
+		motor(14, 1, 0, Direction.UP, 128);
+		set(14, 2, 0, KBlocks.TESLA_COIL.getDefaultState());
+		set(16, 1, 0, horizontal(KBlocks.TREADMILL, Direction.SOUTH));
+		set(17, 1, 0, horizontal(KBlocks.SPRING_ACCUMULATOR, Direction.SOUTH));
+		set(18, 1, 0, horizontal(KBlocks.BIOFUEL_GENERATOR, Direction.SOUTH));
+		put(18, 1, 0, 0, KItems.BIOMASS, 16);
+		set(20, 1, 0, horizontal(KBlocks.LIGHTNING_DYNAMO, Direction.SOUTH));
+		set(20, 2, 0, Blocks.LIGHTNING_ROD.getDefaultState());
+		set(22, 1, 0, KBlocks.RAIN_COLLECTOR.getDefaultState());
+
+		for (int x = 28; x < 36; x++) {
+			for (int y = 1; y < 5; y++) {
+				for (int z = -3; z < 3; z++) {
+					set(x, y, z, Blocks.STONE.getDefaultState());
+				}
+			}
+		}
+		motor(26, 2, 0, Direction.EAST, 48);
+		set(27, 2, 0, facing(KBlocks.TUNNEL_BORER, Direction.EAST));
+		set(27, 1, 0, KBlocks.WOODEN_CRATE.getDefaultState());
+	}
+
+	/** A street of the new decorative blocks. */
+	private void city(ServerWorld w) {
+		for (int x = -3; x <= 19; x++) {
+			for (int z = -4; z <= 14; z++) {
+				set(x, 0, z, (z > 6 ? KBlocks.ASPHALT : z == 6 ? KBlocks.RED_HAZARD_BLOCK : KBlocks.POLISHED_BAUXITE).getDefaultState());
+			}
+		}
+		for (int x = 0; x < 16; x++) {
+			DyeColor color = DyeColor.byIndex(x);
+			set(x, 1, -2, KBlocks.BAUXITE_BRICKS.getDefaultState());
+			set(x, 2, -2, KBlocks.COLORED_BRICKS.get(color).getDefaultState());
+			set(x, 3, -2, KBlocks.COLORED_GLASS.get(color).getDefaultState());
+			set(x, 4, -2, KBlocks.CORRUGATED_METAL.get(color).getDefaultState());
+			set(x, 5, -2, KBlocks.NEON_LAMPS.get(color).getDefaultState());
+			set(x, 6, -2, KBlocks.METRO_TILES.getDefaultState());
+		}
+		BlockState door = KBlocks.ALUMINIUM_DOOR.getDefaultState().with(Properties.HORIZONTAL_FACING, Direction.SOUTH);
+		set(8, 1, -2, door);
+		set(8, 2, -2, door.with(Properties.DOUBLE_BLOCK_HALF, DoubleBlockHalf.UPPER));
+		Block[] props = {KBlocks.SERVER_RACK, KBlocks.MONITOR_WALL, KBlocks.SWITCHBOARD, KBlocks.TOOL_SHELF, KBlocks.RADIATOR, KBlocks.STEEL_VAULT, KBlocks.SIREN};
+		for (int i = 0; i < props.length; i++) {
+			set(i, 1, 0, props[i].getDefaultState().with(Properties.HORIZONTAL_FACING, Direction.SOUTH));
+		}
+		set(10, 1, 0, KBlocks.PALLET.getDefaultState());
+		set(11, 1, 0, axis2(KBlocks.STEEL_BARREL));
+		set(12, 1, 0, axis2(KBlocks.CABLE_SPOOL));
+		set(13, 1, 0, KBlocks.PIPE_BUNDLE.getDefaultState().with(Properties.AXIS, Axis.Z));
+		set(14, 1, 0, KBlocks.COPPER_PIPE_BUNDLE.getDefaultState().with(Properties.AXIS, Axis.X));
+		set(15, 1, 0, KBlocks.OIL_DRUM.getDefaultState());
+		set(10, 2, 0, KBlocks.ALUMINIUM_LANTERN.getDefaultState());
+		set(11, 2, 0, KBlocks.TUNGSTEN_LAMP.getDefaultState());
+		for (int x = 0; x < 6; x++) {
+			connect(x, 1, 4, KBlocks.BRONZE_RAILING);
+			connect(x + 10, 1, 4, KBlocks.ALUMINIUM_BARS);
+		}
+		set(17, 1, 0, horizontal(KBlocks.ELEVATOR, Direction.SOUTH));
+		set(17, 1, 2, horizontal(KBlocks.LAUNCH_PAD, Direction.SOUTH));
+		motor(18, 1, 0, Direction.WEST, 64);
+		motor(18, 1, 2, Direction.WEST, 64);
+		var husk = EntityType.HUSK.spawn(w, origin.add(8, 1, 1), SpawnReason.COMMAND);
+		husk.setAiDisabled(true);
+		for (Item piece : new Item[]{KItems.TUNGSTEN_HELMET, KItems.TUNGSTEN_CHESTPLATE, KItems.TUNGSTEN_LEGGINGS, KItems.TUNGSTEN_BOOTS}) {
+			ItemStack stack = new ItemStack(piece);
+			husk.equipStack(stack.get(DataComponentTypes.EQUIPPABLE).slot(), stack);
+		}
+		husk.equipStack(EquipmentSlot.MAINHAND, new ItemStack(KItems.TUNGSTEN_PICKAXE));
 	}
 
 	private void gears(ServerWorld w) {

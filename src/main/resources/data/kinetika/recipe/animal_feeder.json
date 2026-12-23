@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "H H",
+    "GCG"
+  ],
+  "key": {
+    "H": "minecraft:hay_block",
+    "G": "kinetika:small_gear",
+    "C": "kinetika:bronze_casing"
+  },
+  "result": {
+    "id": "kinetika:animal_feeder",
+    "count": 1
+  }
+}

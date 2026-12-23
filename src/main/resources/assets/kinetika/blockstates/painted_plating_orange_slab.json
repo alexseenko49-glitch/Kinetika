@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "kinetika:block/painted_plating_orange_slab"
+    },
+    "type=top": {
+      "model": "kinetika:block/painted_plating_orange_slab_top"
+    },
+    "type=double": {
+      "model": "kinetika:block/painted_plating_orange"
+    }
+  }
+}

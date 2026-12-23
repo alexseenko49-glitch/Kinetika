@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "kinetika:block/elevator"
+    },
+    "facing=east": {
+      "model": "kinetika:block/elevator",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "kinetika:block/elevator",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "kinetika:block/elevator",
+      "y": 270
+    }
+  }
+}

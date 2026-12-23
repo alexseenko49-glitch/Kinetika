@@ -1,0 +1,20 @@
+{
+  "type": "kinetika:frying",
+  "inputs": [
+    {
+      "ingredient": "minecraft:chicken",
+      "count": 1
+    },
+    {
+      "ingredient": "kinetika:wheat_flour",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:chicken_nuggets",
+      "count": 3
+    }
+  ],
+  "time": 80
+}

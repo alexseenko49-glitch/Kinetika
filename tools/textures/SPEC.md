@@ -145,3 +145,47 @@ silicon, solar_cell, circuit_board, copper_coil, fuel_injector, rubber (black sl
 carbonated_water (vanilla glass bottle shape, clear with bubbles), sweet_soda (dark cola glass bottle, red label), apple_juice, berry_juice, melon_juice, carrot_juice, berry_soda, honey_soda, energy_drink (bottles with clearly different colours; sodas have bubbles and a crown cap), cocoa (mug), milkshake (tall glass with straw),
 gelatin, jelly (wobbly red jelly on a plate), caramel, cocoa_powder, chocolate_bar, marshmallow, ice_cream, chocolate_ice_cream, berry_ice_cream (cones), donut (pink icing), croissant, pizza (slice), burger, burger_bun, french_fries, pancakes, waffle, cheese, lollipop,
 steel_door, bronze_door (door item icons like vanilla)
+
+# Version 1.2 additions
+Same style, palette logic, sizes and rules as before (16x16, light from the top left, no noise-only surfaces). Two new metals:
+**aluminium** (very light, cool, slightly bluish satin silver; clearly different from tin by brighter highlights and thin brushed lines) and
+**tungsten** (dark, warm grey-violet with pale lilac highlights; darker than steel). Every other 1.0/1.1 texture must stay byte-identical.
+
+## Block textures
+Materials: tungsten_ore, deepslate_tungsten_ore (same stone bases as the tin ores, violet-grey nuggets with lilac glints), raw_tungsten_block, tungsten_block,
+bauxite (rust-orange pebbly rock), polished_bauxite, bauxite_bricks, aluminium_block, aluminium_plating, tungsten_plating (plates as steel_plating but own layouts),
+aluminium_casing, tungsten_casing, aluminium_port, tungsten_port (exactly the layout logic of steel_casing / steel_port).
+
+Machines, each with `<n>_front`, `<n>_front_on` (glowing/working; outer 2 px frame identical), `<n>_side`, `<n>_top`. Frame metal in brackets. The front must tell what the machine does:
+- lathe [steel] (workpiece between two chucks, chips), polisher [aluminium] (round pad on a shiny stone), compactor [tungsten] (two jaws squeezing a cube), sifter [bronze] (mesh with falling grains),
+- crystallizer [aluminium] (glass chamber, purple and white crystals), molding_press [steel] (brick mould), mechanical_loom [bronze] (threads and half a woven cloth), painting_machine [aluminium] (spray nozzle, three colour stripes),
+- assembler [tungsten] (robot arm over a chip), fermenter [bronze] (barrel-like vat with bubbles and a gauge), brewing_machine [copper] (samovar tap, cup, steam), deep_fryer [steel] (basket in golden oil),
+- cobble_generator [steel] (water and lava meeting, cobble between), milking_machine [aluminium] (milk can and hoses, drop), shearing_machine [steel] (big shears over wool), animal_feeder [bronze] (trough with wheat),
+- xp_collector [tungsten] (green orb in a glass eye), healing_station [aluminium] (red cross with heart line), music_box [bronze] (pin drum and note), biofuel_generator [copper] (leaf over a flame),
+- lightning_dynamo [tungsten] (bolt in a glass tube), spring_accumulator [bronze] (coiled spring with a charge bar).
+Other functional blocks:
+- treadmill_belt (belt seen from above, runs along the vertical axis), treadmill_side; tesla_coil_side (copper windings on a dark core), tesla_coil_top (metal ball seen from above), growth_lamp, growth_lamp_on (magenta-pink plant lamp, all sides)
+- elevator_top (round pad with up and down arrows), elevator_side; launch_pad_top (spring plate with chevrons), launch_pad_side; siren_side, siren_side_on (red beacon with horn), siren_top
+- lift_chute_side (like chute_side with an upward arrow, aluminium), steel_vault_front, steel_vault_side, steel_vault_top (vault family in tungsten and steel), fast_extractor_front, fast_extractor_back, fast_extractor_side (extractor family with red-orange accents)
+- bronze_tank_side (translucent window like tank_side in a bronze frame), bronze_tank_top; glass_pipe (translucent tube wall with thin copper rings, tileable; same use as fluid_pipe), glass_pipe_end; rain_collector_top (funnel grate, blue drops), rain_collector_side
+- pulse_generator_front, pulse_generator_front_on (clock face with a redstone hand), pulse_generator_side
+- bronze_cogwheel_face, bronze_cogwheel_teeth, large_bronze_cogwheel_face (the layouts of the steel ones, in bronze); steel_flywheel_face, steel_flywheel_rim (layouts of the existing flywheel textures, tungsten/steel)
+- quad_overdrive_side, quad_overdrive_end, quad_reducer_side, quad_reducer_end (families of the overdrive/reducer textures with "x4" style quadruple chevrons; look at how those are named and laid out), inverted_clutch_side, inverted_clutch_side_on (family of the clutch, inverted redstone lights), wooden_casing, wooden_port (dark oak planks with iron corners)
+- tunnel_borer_front, tunnel_borer_side, tunnel_borer_back; borer_head (rotating cutter head seen from the front, 16x16: ring of teeth, spokes, transparent corners)
+
+Colour families, 16 each, `<family>_<dye>` with the 16 paint colours of palette_v11: colored_bricks (the layout of factory_bricks, brick faces in the colour, light mortar), neon_lamp (very bright tube frame in the colour around a glowing pale centre), industrial_glass (translucent coloured, layout of industrial_glass), corrugated_metal (vertical waves, tileable, no bolts in the middle).
+
+Decoration: aluminium_door_top, aluminium_door_bottom, aluminium_trapdoor, aluminium_grate, aluminium_catwalk, aluminium_bars, aluminium_railing, bronze_railing, bronze_ladder (counterparts of the steel/bronze ones),
+wooden_crate, pallet_top, pallet_side (slats, transparent gaps allowed), steel_barrel_side, steel_barrel_top, oil_drum_side (red with a drop emblem), oil_drum_top, cable_spool_side (black cable), cable_spool_end (wooden disc), radiator_front, radiator_side,
+exhaust_vent, server_rack_front (many tiny lights), monitor_wall_front (green-blue graphs), switchboard_front (levers, fuses), tool_shelf_front (hanging tools), pipe_bundle_side, pipe_bundle_end (steel), copper_pipe_bundle_side, copper_pipe_bundle_end,
+chimney_bricks (sooty big bricks with a metal band), aluminium_lantern, aluminium_lantern_glow (layout and use of bronze_lantern / bronze_lantern_glow), tungsten_lamp (warm filament behind a dark grid), red_hazard_block (hazard_block in red and white), reinforced_glass (translucent with fine wire mesh),
+rubber_block, plastic_block, silicon_block, metro_tiles (white glossy bevelled bricks), chocolate_block.
+
+## Item textures
+raw_tungsten, tungsten_ingot, tungsten_nugget, tungsten_sheet, tungsten_rod, tungsten_gear, crushed_tungsten, alumina (white powder pile), aluminium_ingot, aluminium_nugget, aluminium_sheet, aluminium_can,
+quartz_dust, stone_dust, lens, bearing, processor_chip, heating_element, ceramic_plate, cable, biomass (green pressed lump), drive_unit (small electric motor), aluminium_door,
+tungsten_pickaxe, tungsten_axe, tungsten_shovel, tungsten_sword, tungsten_hoe (vanilla tool silhouettes and diagonal, dark handles), tungsten_helmet, tungsten_chestplate, tungsten_leggings, tungsten_boots, clockwork_chainsaw, item_magnet (red horseshoe magnet with lilac tips),
+tea_leaves, tea, berry_tea, roasted_grain, grain_coffee, latte (cups/mugs, each clearly different), yogurt, kefir (glass bottle), kvass (brown bottle), butter, ketchup, toast, berry_jam, jam_toast, fried_egg, chicken_nuggets, potato_chips (bag), fish_sticks, sausage, hot_dog, sandwich, shawarma, sushi, dumplings, borscht (bowl, beetroot red, sour cream), syrniki, cupcake.
+
+## Worn armour
+textures/entity/equipment/humanoid/tungsten.png and textures/entity/equipment/humanoid_leggings/tungsten.png: 64x32, the vanilla armour UV layout (as iron): plated tungsten with lilac highlights and small bronze rivets; transparent where unused.

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "kinetika:toast",
+    "kinetika:toast",
+    "kinetika:cheese",
+    "minecraft:cooked_chicken"
+  ],
+  "result": {
+    "id": "kinetika:sandwich",
+    "count": 2
+  }
+}

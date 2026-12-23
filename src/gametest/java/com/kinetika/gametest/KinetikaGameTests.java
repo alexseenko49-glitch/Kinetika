@@ -57,37 +57,37 @@ import net.minecraft.world.GameMode;
 public class KinetikaGameTests {
 	// ---- helpers
 
-	private static BlockPos at(int x, int y, int z) {
+	static BlockPos at(int x, int y, int z) {
 		return new BlockPos(x, y, z);
 	}
 
-	private static void motor(TestContext t, BlockPos pos, Direction facing, int rpm) {
+	static void motor(TestContext t, BlockPos pos, Direction facing, int rpm) {
 		t.setBlockState(pos, KBlocks.CREATIVE_MOTOR.getDefaultState().with(FacingBlockBase.FACING, facing));
 		t.getBlockEntity(pos, CreativeMotorEntity.class).setSpeedSetting(rpm);
 	}
 
-	private static BlockState axis(Block block, Axis axis) {
+	static BlockState axis(Block block, Axis axis) {
 		return block.getDefaultState().with(AxisBlock.AXIS, axis);
 	}
 
-	private static BlockState horizontal(Block block, Direction facing) {
+	static BlockState horizontal(Block block, Direction facing) {
 		return block.getDefaultState().with(HorizontalBlockBase.FACING, facing);
 	}
 
-	private static BlockState facing(Block block, Direction facing) {
+	static BlockState facing(Block block, Direction facing) {
 		return block.getDefaultState().with(FacingBlockBase.FACING, facing);
 	}
 
-	private static KineticBlockEntity kinetic(TestContext t, BlockPos pos) {
+	static KineticBlockEntity kinetic(TestContext t, BlockPos pos) {
 		return t.getBlockEntity(pos, KineticBlockEntity.class);
 	}
 
-	private static void speed(TestContext t, BlockPos pos, float expected) {
+	static void speed(TestContext t, BlockPos pos, float expected) {
 		float speed = kinetic(t, pos).getSpeed();
 		t.assertTrue(Math.abs(speed - expected) < 0.01f, "speed at " + pos + " should be " + expected + " but is " + speed);
 	}
 
-	private static int count(TestContext t, BlockPos pos, Item item) {
+	static int count(TestContext t, BlockPos pos, Item item) {
 		int n = 0;
 		BlockEntity be = t.getBlockEntity(pos, BlockEntity.class);
 		for (ItemStack stack : (Inventory) be) {
@@ -96,12 +96,12 @@ public class KinetikaGameTests {
 		return n;
 	}
 
-	private static void has(TestContext t, BlockPos pos, Item item, int min) {
+	static void has(TestContext t, BlockPos pos, Item item, int min) {
 		int n = count(t, pos, item);
 		t.assertTrue(n >= min, "expected at least " + min + " " + item + " at " + pos + ", found " + n);
 	}
 
-	private static void put(TestContext t, BlockPos pos, int slot, Item item, int count) {
+	static void put(TestContext t, BlockPos pos, int slot, Item item, int count) {
 		((Inventory) t.getBlockEntity(pos, BlockEntity.class)).setStack(slot, new ItemStack(item, count));
 	}
 
@@ -109,10 +109,10 @@ public class KinetikaGameTests {
 
 	@GameTest
 	public void registryCounts(TestContext t) {
-		t.assertTrue(KBlocks.ALL.size() == 164, "164 blocks, got " + KBlocks.ALL.size());
-		t.assertTrue(KItems.ALL.size() == 82, "80 items and 2 tools, got " + KItems.ALL.size());
+		t.assertTrue(KBlocks.ALL.size() == 388, "388 blocks, got " + KBlocks.ALL.size());
+		t.assertTrue(KItems.ALL.size() == 142, "142 items with tools, got " + KItems.ALL.size());
 		long recipes = t.getWorld().getRecipeManager().values().stream().filter(e -> e.id().getValue().getNamespace().equals("kinetika")).count();
-		t.assertTrue(recipes > 380, "all recipes load, got " + recipes);
+		t.assertTrue(recipes == 923, "all recipes load, got " + recipes);
 		for (MachineType type : MachineType.values()) {
 			t.assertTrue(t.getWorld().getRecipeManager().values().stream().map(e -> (Recipe<?>) e.value())
 				.anyMatch(r -> r instanceof MachineRecipe m && m.machine() == type), "recipes for " + type);
@@ -723,7 +723,8 @@ public class KinetikaGameTests {
 			t.setBlockState(pos, block);
 			var drops = Block.getDroppedStacks(block.getDefaultState(), t.getWorld(), t.getAbsolutePos(pos), t.getWorld().getBlockEntity(t.getAbsolutePos(pos)),
 				null, new ItemStack(Items.NETHERITE_PICKAXE));
-			Item expected = block == KBlocks.TIN_ORE || block == KBlocks.DEEPSLATE_TIN_ORE ? KItems.RAW_TIN : block.asItem();
+			Item expected = block == KBlocks.TIN_ORE || block == KBlocks.DEEPSLATE_TIN_ORE ? KItems.RAW_TIN
+				: block == KBlocks.TUNGSTEN_ORE || block == KBlocks.DEEPSLATE_TUNGSTEN_ORE ? KItems.RAW_TUNGSTEN : block.asItem();
 			t.assertTrue(drops.size() == 1 && drops.getFirst().isOf(expected), block + " drops " + drops);
 		}
 		t.setBlockState(pos, Blocks.AIR);

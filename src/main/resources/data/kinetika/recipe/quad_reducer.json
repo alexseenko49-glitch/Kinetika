@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "O",
+    "B",
+    "O"
+  ],
+  "key": {
+    "O": "kinetika:reducer",
+    "B": "kinetika:bearing"
+  },
+  "result": {
+    "id": "kinetika:quad_reducer",
+    "count": 1
+  }
+}

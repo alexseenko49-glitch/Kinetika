@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "kinetika:silicon_block"
+  ],
+  "result": {
+    "id": "kinetika:silicon",
+    "count": 9
+  }
+}

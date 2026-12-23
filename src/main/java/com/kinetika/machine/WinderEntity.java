@@ -22,13 +22,13 @@ public class WinderEntity extends InventoryMachineEntity {
 
 	@Override
 	public boolean canProcess(ItemStack stack) {
-		return stack.isOf(KItems.SPRING) || stack.isOf(KItems.CLOCKWORK_DRILL);
+		return stack.isOf(KItems.SPRING) || stack.getItem() instanceof com.kinetika.item.ClockworkDrillItem;
 	}
 
 	@Override
 	protected void serverTick(ServerWorld world) {
 		ItemStack input = getStack(0);
-		boolean drill = input.isOf(KItems.CLOCKWORK_DRILL);
+		boolean drill = input.getItem() instanceof com.kinetika.item.ClockworkDrillItem;
 		if (input.isEmpty() || !isTurning()) {
 			return;
 		}

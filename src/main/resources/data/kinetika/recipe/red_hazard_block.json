@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "YSB",
+    "SSS",
+    "BSY"
+  ],
+  "key": {
+    "Y": "minecraft:red_dye",
+    "B": "minecraft:white_dye",
+    "S": "kinetika:steel_sheet"
+  },
+  "result": {
+    "id": "kinetika:red_hazard_block",
+    "count": 8
+  }
+}

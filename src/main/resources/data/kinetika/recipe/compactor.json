@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PTP",
+    "GCG"
+  ],
+  "key": {
+    "P": "minecraft:piston",
+    "T": "kinetika:tungsten_block",
+    "G": "kinetika:steel_gear",
+    "C": "kinetika:tungsten_casing"
+  },
+  "result": {
+    "id": "kinetika:compactor",
+    "count": 1
+  }
+}

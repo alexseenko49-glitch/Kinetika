@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "O",
+    "B",
+    "O"
+  ],
+  "key": {
+    "O": "kinetika:overdrive",
+    "B": "kinetika:bearing"
+  },
+  "result": {
+    "id": "kinetika:quad_overdrive",
+    "count": 1
+  }
+}

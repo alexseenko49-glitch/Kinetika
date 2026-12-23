@@ -9,10 +9,13 @@ import blocks_base
 import blocks_machines
 import blocks_parts
 import blocks_v11
+import blocks_v12
 import decor_v11
 import icon
 import items
 import items_v11
+import items_v12
+import machines_v12
 
 ASSETS = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'src/main/resources/assets/kinetika')
 # animated strips: name -> frametime
@@ -26,7 +29,7 @@ def main():
     os.makedirs(block, exist_ok=True)
     os.makedirs(item, exist_ok=True)
     n = 0
-    for mod in (blocks_base, blocks_parts, blocks_machines, blocks_v11, decor_v11):
+    for mod in (blocks_base, blocks_parts, blocks_machines, blocks_v11, decor_v11, machines_v12, blocks_v12):
         for name, draw in mod.B.items():
             draw().img().save(os.path.join(block, name + '.png'), optimize=True)
             n += 1
@@ -34,10 +37,15 @@ def main():
         with open(os.path.join(block, name + '.png.mcmeta'), 'w') as f:
             json.dump({'animation': {'frametime': time}}, f)
             f.write('\n')
-    for mod in (items, items_v11):
+    for mod in (items, items_v11, items_v12):
         for name, draw in mod.B.items():
             draw().img().save(os.path.join(item, name + '.png'), optimize=True)
             n += 1
+    for name, draw in items_v12.ARMOUR.items():
+        path = os.path.join(ASSETS, 'textures/entity/equipment', name + '.png')
+        os.makedirs(os.path.dirname(path), exist_ok=True)
+        draw().img().save(path, optimize=True)
+        n += 1
     icon.draw().save(os.path.join(ASSETS, 'icon.png'), optimize=True)
     print(f'{n} textures + icon written')
 

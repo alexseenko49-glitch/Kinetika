@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###"
+  ],
+  "key": {
+    "#": "kinetika:colored_bricks_lime"
+  },
+  "result": {
+    "id": "kinetika:colored_bricks_lime_slab",
+    "count": 6
+  }
+}

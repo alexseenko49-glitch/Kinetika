@@ -1,0 +1,16 @@
+{
+  "type": "kinetika:compacting",
+  "inputs": [
+    {
+      "ingredient": "kinetika:stone_dust",
+      "count": 4
+    }
+  ],
+  "outputs": [
+    {
+      "id": "minecraft:stone",
+      "count": 3
+    }
+  ],
+  "time": 60
+}

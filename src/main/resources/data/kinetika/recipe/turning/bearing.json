@@ -1,0 +1,16 @@
+{
+  "type": "kinetika:turning",
+  "inputs": [
+    {
+      "ingredient": "kinetika:steel_ingot",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:bearing",
+      "count": 2
+    }
+  ],
+  "time": 100
+}

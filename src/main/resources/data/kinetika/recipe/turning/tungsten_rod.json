@@ -1,0 +1,16 @@
+{
+  "type": "kinetika:turning",
+  "inputs": [
+    {
+      "ingredient": "kinetika:tungsten_ingot",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:tungsten_rod",
+      "count": 2
+    }
+  ],
+  "time": 160
+}

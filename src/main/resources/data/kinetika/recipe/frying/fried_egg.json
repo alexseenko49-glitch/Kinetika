@@ -1,0 +1,16 @@
+{
+  "type": "kinetika:frying",
+  "inputs": [
+    {
+      "ingredient": "#minecraft:eggs",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:fried_egg",
+      "count": 1
+    }
+  ],
+  "time": 50
+}

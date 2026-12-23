@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "kinetika:rubber_block"
+  ],
+  "result": {
+    "id": "kinetika:rubber",
+    "count": 9
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "kinetika:cooking",
+  "inputs": [
+    {
+      "ingredient": "minecraft:sweet_berries",
+      "count": 3
+    },
+    {
+      "ingredient": "minecraft:sugar",
+      "count": 2
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:berry_jam",
+      "count": 2
+    }
+  ],
+  "time": 120
+}

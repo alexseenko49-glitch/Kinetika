@@ -1,0 +1,16 @@
+{
+  "type": "kinetika:polishing",
+  "inputs": [
+    {
+      "ingredient": "minecraft:diorite",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "minecraft:polished_diorite",
+      "count": 1
+    }
+  ],
+  "time": 40
+}

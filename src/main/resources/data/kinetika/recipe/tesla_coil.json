@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " T ",
+    "KKK",
+    "KCK"
+  ],
+  "key": {
+    "T": "kinetika:tungsten_block",
+    "K": "kinetika:copper_coil",
+    "C": "kinetika:steel_casing"
+  },
+  "result": {
+    "id": "kinetika:tesla_coil",
+    "count": 1
+  }
+}

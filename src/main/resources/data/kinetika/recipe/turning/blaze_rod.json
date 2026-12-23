@@ -1,0 +1,16 @@
+{
+  "type": "kinetika:turning",
+  "inputs": [
+    {
+      "ingredient": "minecraft:blaze_powder",
+      "count": 5
+    }
+  ],
+  "outputs": [
+    {
+      "id": "minecraft:blaze_rod",
+      "count": 1
+    }
+  ],
+  "time": 120
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "G G",
+    "CHC",
+    " P "
+  ],
+  "key": {
+    "G": "kinetika:copper_sheet",
+    "C": "kinetika:tin_sheet",
+    "H": "minecraft:hopper",
+    "P": "kinetika:fluid_pipe"
+  },
+  "result": {
+    "id": "kinetika:rain_collector",
+    "count": 1
+  }
+}

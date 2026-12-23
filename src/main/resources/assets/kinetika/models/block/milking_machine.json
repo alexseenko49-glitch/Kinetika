@@ -1,0 +1,155 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "kinetika:block/aluminium_casing",
+    "milking_machine_front": "kinetika:block/milking_machine_front",
+    "milking_machine_side": "kinetika:block/milking_machine_side",
+    "aluminium_port": "kinetika:block/aluminium_port",
+    "milking_machine_top": "kinetika:block/milking_machine_top",
+    "aluminium_casing": "kinetika:block/aluminium_casing"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#milking_machine_front",
+          "cullface": "north"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#milking_machine_side",
+          "cullface": "south"
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#aluminium_port",
+          "cullface": "west"
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#aluminium_port",
+          "cullface": "east"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#milking_machine_top",
+          "cullface": "up"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#aluminium_casing",
+          "cullface": "down"
+        }
+      }
+    },
+    {
+      "from": [
+        3,
+        16,
+        5
+      ],
+      "to": [
+        8,
+        20,
+        11
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            8,
+            0,
+            13,
+            4
+          ],
+          "texture": "#aluminium_casing"
+        },
+        "south": {
+          "uv": [
+            3,
+            0,
+            8,
+            4
+          ],
+          "texture": "#aluminium_casing"
+        },
+        "west": {
+          "uv": [
+            5,
+            0,
+            11,
+            4
+          ],
+          "texture": "#aluminium_casing"
+        },
+        "east": {
+          "uv": [
+            5,
+            0,
+            11,
+            4
+          ],
+          "texture": "#aluminium_casing"
+        },
+        "up": {
+          "uv": [
+            3,
+            5,
+            8,
+            11
+          ],
+          "texture": "#aluminium_casing"
+        },
+        "down": {
+          "uv": [
+            3,
+            5,
+            8,
+            11
+          ],
+          "texture": "#aluminium_casing"
+        }
+      }
+    }
+  ]
+}

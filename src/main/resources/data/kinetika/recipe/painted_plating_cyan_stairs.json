@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "#  ",
+    "## ",
+    "###"
+  ],
+  "key": {
+    "#": "kinetika:painted_plating_cyan"
+  },
+  "result": {
+    "id": "kinetika:painted_plating_cyan_stairs",
+    "count": 4
+  }
+}

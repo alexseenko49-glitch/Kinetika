@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "DDD",
+    "TPT",
+    "GCG"
+  ],
+  "key": {
+    "D": "kinetika:drill_head",
+    "T": "kinetika:tungsten_gear",
+    "P": "kinetika:drive_unit",
+    "G": "kinetika:tungsten_sheet",
+    "C": "kinetika:tungsten_casing"
+  },
+  "result": {
+    "id": "kinetika:tunnel_borer",
+    "count": 1
+  }
+}

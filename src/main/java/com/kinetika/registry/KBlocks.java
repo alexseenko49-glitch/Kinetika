@@ -6,6 +6,7 @@ import com.kinetika.block.FacingBlockBase.Placement;
 import com.kinetika.block.FacingBlockBase.Shafts;
 import com.kinetika.fluid.PipeBlock;
 import com.kinetika.fluid.PumpBlock;
+import com.kinetika.fluid.RainCollectorEntity;
 import com.kinetika.fluid.RefinerEntity;
 import com.kinetika.fluid.TankEntity;
 import com.kinetika.generator.*;
@@ -14,6 +15,7 @@ import com.kinetika.kinetic.KineticBlockEntity;
 import com.kinetika.logistics.*;
 import com.kinetika.logistics.VaultBlock;
 import com.kinetika.machine.*;
+import com.kinetika.recipe.MachineType;
 import net.minecraft.block.*;
 import net.minecraft.block.AbstractBlock.Settings;
 import net.minecraft.block.enums.NoteBlockInstrument;
@@ -241,6 +243,143 @@ public final class KBlocks {
 		}
 	}
 
+	// ================================================================ version 1.2
+	// ---- energy and transmission
+	public static final Block TREADMILL = register("treadmill", s -> new HorizontalBlockBase(s, TreadmillEntity::new).capacity(12), machine().velocityMultiplier(0.1f));
+	public static final Block LIGHTNING_DYNAMO = register("lightning_dynamo", s -> new HorizontalBlockBase(s, LightningDynamoEntity::new).capacity(64), lit(machine(), 12));
+	public static final Block BIOFUEL_GENERATOR = register("biofuel_generator", s -> new HorizontalBlockBase(s, BiofuelGeneratorEntity::new).capacity(32), lit(machine(), 11));
+	public static final Block SPRING_ACCUMULATOR = register("spring_accumulator", s -> new HorizontalBlockBase(s, SpringAccumulatorEntity::new).capacity(24).impact(8), lit(machine(), 5));
+	public static final Block STEEL_FLYWHEEL = register("steel_flywheel", s -> new AxisBlock(s, FlywheelEntity::new).disc(8, 4).invisible(), part());
+	public static final Block BRONZE_COGWHEEL = register("bronze_cogwheel", s -> new AxisBlock(s, KineticBlockEntity::new).cog(CogType.SMALL).disc(8, 3).invisible(), part());
+	public static final Block LARGE_BRONZE_COGWHEEL = register("large_bronze_cogwheel", s -> new AxisBlock(s, KineticBlockEntity::new).cog(CogType.LARGE).disc(8, 3).invisible(), part());
+	/** All six shafts turn the same way. */
+	public static final Block UNIVERSAL_GEARBOX = register("universal_gearbox", s -> new FacingBlockBase(s, KineticBlockEntity::new, Shafts.ALL, Placement.CLICKED_FACE), machine());
+	public static final Block QUAD_OVERDRIVE = register("quad_overdrive", s -> new FacingBlockBase(s, KineticBlockEntity::new, Shafts.THROUGH, Placement.AWAY).frontFactor(4), machine());
+	public static final Block QUAD_REDUCER = register("quad_reducer", s -> new FacingBlockBase(s, KineticBlockEntity::new, Shafts.THROUGH, Placement.AWAY).frontFactor(0.25f), machine());
+	public static final Block INVERTED_CLUTCH = register("inverted_clutch", s -> new RedstoneShaftBlock(s, KineticBlockEntity::new, false).inverted(), machine());
+	public static final Block GLASS_ENCASED_SHAFT = register("glass_encased_shaft", s -> new AxisBlock(s, KineticBlockEntity::new), glass());
+	public static final Block WOODEN_ENCASED_SHAFT = register("wooden_encased_shaft", s -> new AxisBlock(s, KineticBlockEntity::new), machine().sounds(BlockSoundGroup.WOOD));
+
+	// ---- machines
+	public static final Block LATHE = register("lathe", s -> new ProcessorBlock(s, MachineType.TURNING, 1, false).impact(6), lit(machine(), 3));
+	public static final Block POLISHER = register("polisher", s -> new ProcessorBlock(s, MachineType.POLISHING, 1, false).impact(3), lit(machine(), 3));
+	public static final Block COMPACTOR = register("compactor", s -> new ProcessorBlock(s, MachineType.COMPACTING, 1, false).impact(8), lit(machine(), 3));
+	public static final Block SIFTER = register("sifter", s -> new ProcessorBlock(s, MachineType.SIFTING, 1, false).impact(3), lit(machine(), 3));
+	public static final Block CRYSTALLIZER = register("crystallizer", s -> new ProcessorBlock(s, MachineType.CRYSTALLIZING, 3, true).impact(6), lit(machine(), 10));
+	public static final Block MOLDING_PRESS = register("molding_press", s -> new ProcessorBlock(s, MachineType.MOLDING, 3, false).impact(6), lit(machine(), 3));
+	public static final Block MECHANICAL_LOOM = register("mechanical_loom", s -> new ProcessorBlock(s, MachineType.WEAVING, 2, false).impact(3), lit(machine(), 3));
+	public static final Block PAINTING_MACHINE = register("painting_machine", s -> new ProcessorBlock(s, MachineType.PAINTING, 2, false).impact(3), lit(machine(), 3));
+	public static final Block ASSEMBLER = register("assembler", s -> new ProcessorBlock(s, MachineType.ASSEMBLING, 9, false).impact(8), lit(machine(), 5));
+	public static final Block FERMENTER = register("fermenter", s -> new ProcessorBlock(s, MachineType.FERMENTING, 4, true).impact(2), lit(machine(), 3));
+	public static final Block BREWING_MACHINE = register("brewing_machine", s -> new ProcessorBlock(s, MachineType.BREWING, 4, true).impact(3), lit(machine(), 6));
+	public static final Block DEEP_FRYER = register("deep_fryer", s -> new ProcessorBlock(s, MachineType.FRYING, 4, false).impact(4), lit(machine(), 8));
+	public static final Block COBBLE_GENERATOR = register("cobble_generator", s -> new HorizontalBlockBase(s, CobbleGeneratorEntity::new).impact(4), lit(machine(), 10));
+	public static final Block TUNNEL_BORER = register("tunnel_borer", s -> new FacingBlockBase(s, TunnelBorerEntity::new, Shafts.BACK, Placement.AWAY).impact(16), machine().nonOpaque());
+	public static final Block MILKING_MACHINE = register("milking_machine", s -> new HorizontalBlockBase(s, MilkingMachineEntity::new).impact(3), lit(machine(), 3));
+	public static final Block SHEARING_MACHINE = register("shearing_machine", s -> new HorizontalBlockBase(s, ShearingMachineEntity::new).impact(3), lit(machine(), 3));
+	public static final Block ANIMAL_FEEDER = register("animal_feeder", s -> new HorizontalBlockBase(s, AnimalFeederEntity::new).impact(2), lit(machine(), 3));
+	public static final Block GROWTH_LAMP = register("growth_lamp", s -> new FacingBlockBase(s, GrowthLampEntity::new, Shafts.ALL, Placement.CLICKED_FACE).impact(3), lit(machine(), 14).sounds(BlockSoundGroup.GLASS));
+	public static final Block XP_COLLECTOR = register("xp_collector", s -> new HorizontalBlockBase(s, XpCollectorEntity::new).impact(3), lit(machine(), 9));
+	public static final Block HEALING_STATION = register("healing_station", s -> new HorizontalBlockBase(s, HealingStationEntity::new).impact(8), lit(machine(), 9));
+	public static final Block TESLA_COIL = register("tesla_coil", s -> new VerticalBlockBase(s, TeslaCoilEntity::new).impact(6), machine().luminance(s -> 7).nonOpaque());
+	public static final Block MUSIC_BOX = register("music_box", s -> new HorizontalBlockBase(s, MusicBoxEntity::new).impact(1), lit(machine(), 5));
+	public static final Block ELEVATOR = register("elevator", s -> new HorizontalBlockBase(s, ElevatorEntity::new).impact(4), lit(machine(), 0));
+	public static final Block LAUNCH_PAD = register("launch_pad", s -> new HorizontalBlockBase(s, LaunchPadEntity::new).shape(0, 0, 0, 16, 8, 16).impact(3), machine().nonOpaque());
+	public static final Block SIREN = register("siren", s -> new HorizontalBlockBase(s, SirenEntity::new).shape(2, 0, 2, 14, 14, 14).impact(1), lit(machine(), 15).nonOpaque());
+
+	// ---- logistics
+	public static final Block LIFT_CHUTE = register("lift_chute", s -> new LiftChuteBlock(s).impact(1), machine().nonOpaque());
+	public static final Block STEEL_VAULT = register("steel_vault", VaultBlock::new, machine().strength(5, 1200));
+	public static final Block WOODEN_CRATE = register("wooden_crate", VaultBlock::new, wood());
+	public static final Block FAST_EXTRACTOR = register("fast_extractor", s -> new FacingEntityBlock(s, ExtractorEntity::new, false).shape(Block.createCuboidShape(2, 2, 2, 14, 14, 14)), machine().nonOpaque());
+	public static final Block BRONZE_FLUID_TANK = register("bronze_fluid_tank", s -> new SimpleEntityBlock(s, TankEntity::new), machine().sounds(BlockSoundGroup.COPPER).nonOpaque());
+	public static final Block OIL_DRUM = register("oil_drum", s -> new SimpleEntityBlock(s, TankEntity::new).shape(Block.createCuboidShape(1, 0, 1, 15, 16, 15)), machine().nonOpaque());
+	public static final Block GLASS_FLUID_PIPE = register("glass_fluid_pipe", PipeBlock::new, part().sounds(BlockSoundGroup.GLASS));
+	public static final Block BRONZE_MECHANICAL_PUMP = register("bronze_mechanical_pump", s -> new PumpBlock(s).impact(8), machine().sounds(BlockSoundGroup.COPPER).nonOpaque());
+	public static final Block RAIN_COLLECTOR = register("rain_collector", s -> new SimpleEntityBlock(s, RainCollectorEntity::new), machine().sounds(BlockSoundGroup.COPPER).nonOpaque());
+	public static final Block PULSE_GENERATOR = register("pulse_generator", s -> new PulseGeneratorBlock(s).impact(1), lit(machine(), 4));
+
+	// ---- tungsten and aluminium
+	public static final Block TUNGSTEN_ORE = register("tungsten_ore", s -> new ExperienceDroppingBlock(ConstantIntProvider.create(0), s), stone(4, 4));
+	public static final Block DEEPSLATE_TUNGSTEN_ORE = register("deepslate_tungsten_ore", s -> new ExperienceDroppingBlock(ConstantIntProvider.create(0), s), stone(5.5f, 4).sounds(BlockSoundGroup.DEEPSLATE));
+	public static final Block RAW_TUNGSTEN_BLOCK = register("raw_tungsten_block", Block::new, stone(6, 8));
+	public static final Block TUNGSTEN_BLOCK = register("tungsten_block", Block::new, metal(9));
+	public static final Block ALUMINIUM_BLOCK = register("aluminium_block", Block::new, metal(3));
+	public static final Block BAUXITE = register("bauxite", Block::new, stone(1.5f, 6).mapColor(MapColor.TERRACOTTA_ORANGE));
+	public static final Block POLISHED_BAUXITE = register("polished_bauxite", Block::new, stone(1.5f, 6).mapColor(MapColor.TERRACOTTA_ORANGE));
+	public static final Block BAUXITE_BRICKS = register("bauxite_bricks", Block::new, stone(1.5f, 6).mapColor(MapColor.TERRACOTTA_ORANGE));
+	public static final Block BAUXITE_BRICK_STAIRS = register("bauxite_brick_stairs", s -> new StairsBlock(BAUXITE_BRICKS.getDefaultState(), s), stone(1.5f, 6).mapColor(MapColor.TERRACOTTA_ORANGE));
+	public static final Block BAUXITE_BRICK_SLAB = register("bauxite_brick_slab", SlabBlock::new, stone(1.5f, 6).mapColor(MapColor.TERRACOTTA_ORANGE));
+	public static final Block BAUXITE_BRICK_WALL = register("bauxite_brick_wall", WallBlock::new, stone(1.5f, 6).mapColor(MapColor.TERRACOTTA_ORANGE));
+	public static final Block ALUMINIUM_PLATING = register("aluminium_plating", Block::new, metal(3));
+	public static final Block ALUMINIUM_PLATING_STAIRS = register("aluminium_plating_stairs", s -> new StairsBlock(ALUMINIUM_PLATING.getDefaultState(), s), metal(3));
+	public static final Block ALUMINIUM_PLATING_SLAB = register("aluminium_plating_slab", SlabBlock::new, metal(3));
+	public static final Block TUNGSTEN_PLATING = register("tungsten_plating", Block::new, metal(7));
+	public static final Block TUNGSTEN_PLATING_STAIRS = register("tungsten_plating_stairs", s -> new StairsBlock(TUNGSTEN_PLATING.getDefaultState(), s), metal(7));
+	public static final Block TUNGSTEN_PLATING_SLAB = register("tungsten_plating_slab", SlabBlock::new, metal(7));
+	public static final Block ALUMINIUM_CASING = register("aluminium_casing", Block::new, machine());
+	public static final Block TUNGSTEN_CASING = register("tungsten_casing", Block::new, machine());
+	public static final Block ALUMINIUM_DOOR = register("aluminium_door", s -> new DoorBlock(BlockSetType.COPPER, s), part().strength(3, 6), TallBlockItem::new);
+	public static final Block ALUMINIUM_TRAPDOOR = register("aluminium_trapdoor", s -> new TrapdoorBlock(BlockSetType.COPPER, s), part().strength(3, 6));
+	public static final Block ALUMINIUM_GRATE = register("aluminium_grate", TransparentBlock::new, part());
+	public static final Block ALUMINIUM_CATWALK = register("aluminium_catwalk", SlabBlock::new, part());
+	public static final Block ALUMINIUM_BARS = register("aluminium_bars", PaneBlock::new, part());
+	public static final Block BRONZE_RAILING = register("bronze_railing", FenceBlock::new, part());
+	public static final Block ALUMINIUM_RAILING = register("aluminium_railing", FenceBlock::new, part());
+	public static final Block BRONZE_LADDER = register("bronze_ladder", LadderBlock::new, part().sounds(BlockSoundGroup.LADDER));
+
+	// ---- decoration, third collection
+	public static final Block PALLET = register("pallet", s -> new ShapedBlock(s, 0, 0, 0, 16, 5, 16), wood().nonOpaque());
+	public static final Block STEEL_BARREL = register("steel_barrel", PillarBlock::new, metal(3));
+	public static final Block CABLE_SPOOL = register("cable_spool", PillarBlock::new, wood());
+	public static final Block RADIATOR = register("radiator", DecorFacingBlock::new, metal(3));
+	public static final Block EXHAUST_VENT = register("exhaust_vent", Block::new, metal(3));
+	public static final Block SERVER_RACK = register("server_rack", DecorFacingBlock::new, metal(3).luminance(s -> 5));
+	public static final Block MONITOR_WALL = register("monitor_wall", DecorFacingBlock::new, metal(3).luminance(s -> 9));
+	public static final Block SWITCHBOARD = register("switchboard", DecorFacingBlock::new, metal(3));
+	public static final Block TOOL_SHELF = register("tool_shelf", DecorFacingBlock::new, wood());
+	public static final Block PIPE_BUNDLE = register("pipe_bundle", PillarBlock::new, metal(3));
+	public static final Block COPPER_PIPE_BUNDLE = register("copper_pipe_bundle", PillarBlock::new, copper());
+	public static final Block CHIMNEY_BRICKS = register("chimney_bricks", Block::new, stone(2, 6));
+	public static final Block ALUMINIUM_LANTERN = register("aluminium_lantern", LanternBlock::new, part().luminance(s -> 15).sounds(BlockSoundGroup.LANTERN));
+	public static final Block TUNGSTEN_LAMP = register("tungsten_lamp", Block::new, machine().luminance(s -> 15).sounds(BlockSoundGroup.GLASS));
+	public static final Block RED_HAZARD_BLOCK = register("red_hazard_block", Block::new, metal(3));
+	public static final Block REINFORCED_GLASS = register("reinforced_glass", TransparentBlock::new, glass().strength(4, 1200));
+	/** Bounces like slime. */
+	public static final Block RUBBER_BLOCK = register("rubber_block", SlimeBlock::new, Settings.create().mapColor(MapColor.BLACK).strength(0.8f).sounds(BlockSoundGroup.WOOL));
+	public static final Block PLASTIC_BLOCK = register("plastic_block", Block::new, Settings.create().mapColor(MapColor.WHITE).strength(0.8f).sounds(BlockSoundGroup.BONE));
+	public static final Block SILICON_BLOCK = register("silicon_block", Block::new, stone(2, 4));
+	public static final Block METRO_TILES = register("metro_tiles", Block::new, stone(1.5f, 4));
+	public static final Block CHOCOLATE_BLOCK = register("chocolate_block", Block::new, Settings.create().mapColor(MapColor.BROWN).strength(0.5f).sounds(BlockSoundGroup.WART_BLOCK));
+	public static final Map<DyeColor, Block> COLORED_BRICKS = new EnumMap<>(DyeColor.class);
+	public static final Map<DyeColor, Block> NEON_LAMPS = new EnumMap<>(DyeColor.class);
+	public static final Map<DyeColor, Block> COLORED_GLASS = new EnumMap<>(DyeColor.class);
+	public static final Map<DyeColor, Block> CORRUGATED_METAL = new EnumMap<>(DyeColor.class);
+
+	static {
+		for (DyeColor color : DyeColor.values()) {
+			String dye = color.asString();
+			Block bricks = register("colored_bricks_" + dye, Block::new, stone(2, 6).mapColor(color));
+			COLORED_BRICKS.put(color, bricks);
+			register("colored_bricks_" + dye + "_stairs", s -> new StairsBlock(bricks.getDefaultState(), s), stone(2, 6).mapColor(color));
+			register("colored_bricks_" + dye + "_slab", SlabBlock::new, stone(2, 6).mapColor(color));
+		}
+		for (DyeColor color : DyeColor.values()) {
+			Block plating = PAINTED_PLATING.get(color);
+			register("painted_plating_" + color.asString() + "_stairs", s -> new StairsBlock(plating.getDefaultState(), s), metal(4).mapColor(color));
+			register("painted_plating_" + color.asString() + "_slab", SlabBlock::new, metal(4).mapColor(color));
+		}
+		for (DyeColor color : DyeColor.values()) {
+			CORRUGATED_METAL.put(color, register("corrugated_metal_" + color.asString(), Block::new, metal(3).mapColor(color)));
+		}
+		for (DyeColor color : DyeColor.values()) {
+			NEON_LAMPS.put(color, register("neon_lamp_" + color.asString(), Block::new, machine().luminance(s -> 15).sounds(BlockSoundGroup.GLASS).mapColor(color)));
+		}
+		for (DyeColor color : DyeColor.values()) {
+			COLORED_GLASS.put(color, register("industrial_glass_" + color.asString(), TransparentBlock::new, glass().mapColor(color)));
+		}
+	}
+
 	private KBlocks() {
 	}
 
@@ -259,6 +398,10 @@ public final class KBlocks {
 	/** Machines come loose with bare hands too, only slower. */
 	private static Settings machine() {
 		return Settings.create().mapColor(MapColor.IRON_GRAY).strength(2.5f, 6).sounds(BlockSoundGroup.METAL);
+	}
+
+	private static Settings wood() {
+		return Settings.create().mapColor(MapColor.OAK_TAN).strength(2).sounds(BlockSoundGroup.WOOD).burnable();
 	}
 
 	private static Settings part() {

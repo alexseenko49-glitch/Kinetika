@@ -1,0 +1,32 @@
+{
+  "type": "kinetika:assembling",
+  "inputs": [
+    {
+      "ingredient": "kinetika:copper_wire",
+      "count": 4
+    },
+    {
+      "ingredient": "kinetika:gold_sheet",
+      "count": 1
+    },
+    {
+      "ingredient": "kinetika:bronze_gear",
+      "count": 1
+    },
+    {
+      "ingredient": "kinetika:spring",
+      "count": 1
+    },
+    {
+      "ingredient": "kinetika:bearing",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:precision_mechanism",
+      "count": 2
+    }
+  ],
+  "time": 300
+}

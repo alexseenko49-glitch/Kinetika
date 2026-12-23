@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "WRW",
+    "CCC"
+  ],
+  "key": {
+    "W": "kinetika:copper_wire",
+    "R": "minecraft:redstone",
+    "C": "kinetika:ceramic_plate"
+  },
+  "result": {
+    "id": "kinetika:heating_element",
+    "count": 2
+  }
+}

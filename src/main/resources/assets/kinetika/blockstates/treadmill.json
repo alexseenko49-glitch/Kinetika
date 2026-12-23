@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "kinetika:block/treadmill"
+    },
+    "facing=east": {
+      "model": "kinetika:block/treadmill",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "kinetika:block/treadmill",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "kinetika:block/treadmill",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "kinetika:rolling",
+  "inputs": [
+    {
+      "ingredient": "kinetika:aluminium_sheet",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:aluminium_can",
+      "count": 4
+    }
+  ],
+  "time": 60
+}

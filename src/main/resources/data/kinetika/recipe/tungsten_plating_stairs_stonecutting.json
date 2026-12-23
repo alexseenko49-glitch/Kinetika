@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "kinetika:tungsten_plating",
+  "result": {
+    "id": "kinetika:tungsten_plating_stairs",
+    "count": 1
+  }
+}

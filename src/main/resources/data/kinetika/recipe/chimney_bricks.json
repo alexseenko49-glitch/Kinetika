@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BNB",
+    "NCN",
+    "BNB"
+  ],
+  "key": {
+    "B": "minecraft:bricks",
+    "N": "kinetika:steel_nugget",
+    "C": "kinetika:coal_dust"
+  },
+  "result": {
+    "id": "kinetika:chimney_bricks",
+    "count": 4
+  }
+}

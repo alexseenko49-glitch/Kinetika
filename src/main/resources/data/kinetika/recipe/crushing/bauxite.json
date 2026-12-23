@@ -1,0 +1,26 @@
+{
+  "type": "kinetika:crushing",
+  "inputs": [
+    {
+      "ingredient": "kinetika:bauxite",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:alumina",
+      "count": 1
+    },
+    {
+      "id": "kinetika:alumina",
+      "count": 1,
+      "chance": 0.5
+    },
+    {
+      "id": "kinetika:crushed_iron",
+      "count": 1,
+      "chance": 0.1
+    }
+  ],
+  "time": 120
+}

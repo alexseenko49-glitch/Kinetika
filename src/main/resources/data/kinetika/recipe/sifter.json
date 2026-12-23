@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BBB",
+    "GCG"
+  ],
+  "key": {
+    "B": "kinetika:bronze_bars",
+    "G": "kinetika:small_gear",
+    "C": "kinetika:bronze_casing"
+  },
+  "result": {
+    "id": "kinetika:sifter",
+    "count": 1
+  }
+}

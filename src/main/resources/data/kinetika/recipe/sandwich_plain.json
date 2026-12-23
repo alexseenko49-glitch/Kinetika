@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "T",
+    "M",
+    "T"
+  ],
+  "key": {
+    "T": "kinetika:toast",
+    "M": "minecraft:cooked_chicken"
+  },
+  "result": {
+    "id": "kinetika:sandwich",
+    "count": 1
+  }
+}

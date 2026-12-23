@@ -1,0 +1,20 @@
+{
+  "type": "kinetika:painting",
+  "inputs": [
+    {
+      "ingredient": "kinetika:steel_plating",
+      "count": 16
+    },
+    {
+      "ingredient": "minecraft:yellow_dye",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:painted_plating_yellow",
+      "count": 16
+    }
+  ],
+  "time": 100
+}

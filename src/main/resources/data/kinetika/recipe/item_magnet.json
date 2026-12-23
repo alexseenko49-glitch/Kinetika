@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "T T",
+    "I I",
+    "KIK"
+  ],
+  "key": {
+    "T": "kinetika:tungsten_nugget",
+    "I": "minecraft:iron_ingot",
+    "K": "kinetika:copper_coil"
+  },
+  "result": {
+    "id": "kinetika:item_magnet",
+    "count": 1
+  }
+}

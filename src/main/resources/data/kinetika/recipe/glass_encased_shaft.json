@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "kinetika:shaft",
+    "kinetika:industrial_glass"
+  ],
+  "result": {
+    "id": "kinetika:glass_encased_shaft",
+    "count": 1
+  }
+}

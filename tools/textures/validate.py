@@ -80,16 +80,58 @@ ice_cream chocolate_ice_cream berry_ice_cream donut croissant pizza burger burge
 cheese lollipop steel_door bronze_door
 """.split()
 
+# ---- version 1.2
+V11_END = set(BLOCKS)
+MACHINES12 = """lathe polisher compactor sifter crystallizer molding_press mechanical_loom painting_machine assembler fermenter
+brewing_machine deep_fryer cobble_generator milking_machine shearing_machine animal_feeder xp_collector healing_station music_box
+biofuel_generator lightning_dynamo spring_accumulator""".split()
+FAMILIES12 = ('colored_bricks', 'neon_lamp', 'industrial_glass', 'corrugated_metal')
+BLOCKS += """
+tungsten_ore deepslate_tungsten_ore raw_tungsten_block tungsten_block bauxite polished_bauxite bauxite_bricks
+aluminium_block aluminium_plating tungsten_plating aluminium_casing tungsten_casing aluminium_port tungsten_port
+treadmill_belt treadmill_side tesla_coil_side tesla_coil_top growth_lamp growth_lamp_on elevator_top elevator_side
+launch_pad_top launch_pad_side siren_side siren_side_on siren_top lift_chute_side
+steel_vault_front steel_vault_side steel_vault_top fast_extractor_front fast_extractor_back fast_extractor_side
+bronze_tank_side bronze_tank_top glass_pipe glass_pipe_end rain_collector_top rain_collector_side
+pulse_generator_front pulse_generator_front_on pulse_generator_side
+bronze_cogwheel_face bronze_cogwheel_teeth large_bronze_cogwheel_face steel_flywheel_face steel_flywheel_rim
+quad_overdrive_side quad_overdrive_end quad_reducer_side quad_reducer_end inverted_clutch_side inverted_clutch_side_on
+wooden_casing wooden_port tunnel_borer_front tunnel_borer_side tunnel_borer_back borer_head
+aluminium_door_top aluminium_door_bottom aluminium_trapdoor aluminium_grate aluminium_catwalk aluminium_bars aluminium_railing
+bronze_railing bronze_ladder wooden_crate pallet_top pallet_side steel_barrel_side steel_barrel_top oil_drum_side oil_drum_top
+cable_spool_side cable_spool_end radiator_front radiator_side exhaust_vent server_rack_front monitor_wall_front switchboard_front
+tool_shelf_front pipe_bundle_side pipe_bundle_end copper_pipe_bundle_side copper_pipe_bundle_end chimney_bricks
+aluminium_lantern aluminium_lantern_glow tungsten_lamp red_hazard_block reinforced_glass
+rubber_block plastic_block silicon_block metro_tiles chocolate_block
+""".split()
+BLOCKS += [m + s for m in MACHINES12 for s in ('_front', '_front_on', '_side', '_top')]
+BLOCKS += [f + '_' + c for f in FAMILIES12 for c in COLORS]
+ITEMS += """
+raw_tungsten tungsten_ingot tungsten_nugget tungsten_sheet tungsten_rod tungsten_gear crushed_tungsten alumina aluminium_ingot
+aluminium_nugget aluminium_sheet aluminium_can quartz_dust stone_dust lens bearing processor_chip heating_element ceramic_plate
+cable biomass drive_unit aluminium_door tungsten_pickaxe tungsten_axe tungsten_shovel tungsten_sword tungsten_hoe tungsten_helmet
+tungsten_chestplate tungsten_leggings tungsten_boots clockwork_chainsaw item_magnet
+tea_leaves tea berry_tea roasted_grain grain_coffee latte yogurt kefir kvass butter ketchup toast berry_jam jam_toast fried_egg
+chicken_nuggets potato_chips fish_sticks sausage hot_dog sandwich shawarma sushi dumplings borscht syrniki cupcake
+""".split()
+ARMOUR = {'humanoid/tungsten': {(8, 0, 16, 8), (16, 20, 40, 28), (0, 26, 16, 32), (40, 20, 56, 24)},     # must be painted
+          'humanoid_leggings/tungsten': {(0, 20, 16, 28), (16, 27, 40, 32)}}
+
 FLUIDS = ('crude_oil', 'refined_oil', 'diesel')
 SIZES = {'large_cogwheel_face': (32, 32), 'flywheel_face': (32, 32),
          'conveyor_belt_moving': (16, 256), 'fast_conveyor_belt_moving': (16, 128),
+         'large_bronze_cogwheel_face': (32, 32), 'steel_flywheel_face': (32, 32),
          'large_steel_cogwheel_face': (32, 32), 'express_conveyor_belt_moving': (16, 64),
          **{f + '_still': (16, 256) for f in FLUIDS}, **{f + '_flow': (32, 512) for f in FLUIDS}}
-TRANSLUCENT = {'industrial_glass', 'framed_bronze_glass', 'tank_side', 'steel_tank_side', 'steel_framed_glass', 'jelly_block'}
+TRANSLUCENT = {'industrial_glass', 'framed_bronze_glass', 'tank_side', 'steel_tank_side', 'steel_framed_glass', 'jelly_block', 'bronze_tank_side', 'glass_pipe',
+               'glass_pipe_end', 'reinforced_glass', *('industrial_glass_' + c for c in COLORS)}
 FIXED_ALPHA = {'diesel_still': 200, 'diesel_flow': 200}
 CUTOUT = {'chain', 'saw_blade', 'fan_grate', 'fan_blades', 'steel_grate', 'steel_catwalk', 'steel_bars',
           'bronze_grate', 'bronze_catwalk', 'bronze_bars', 'steel_ladder', 'steel_truss',
-          'steel_door_top', 'bronze_door_top', 'steel_trapdoor', 'bronze_trapdoor'}
+          'steel_door_top', 'bronze_door_top', 'steel_trapdoor', 'bronze_trapdoor',
+          'borer_head', 'aluminium_door_top', 'aluminium_trapdoor', 'aluminium_grate', 'aluminium_catwalk', 'aluminium_bars',
+          'bronze_ladder'}
+CUTOUT_OK = {'pallet_top', 'pallet_side'}                   # gaps are allowed, not required
 STRIPS = {'conveyor_belt_moving': ('conveyor_belt', 16, 1), 'fast_conveyor_belt_moving': ('fast_conveyor_belt', 8, 2),
           'express_conveyor_belt_moving': ('express_conveyor_belt', 4, 4)}
 MCMETA = {**{n: 1 for n in STRIPS}, **{f + '_still': 4 for f in FLUIDS}, **{f + '_flow': 3 for f in FLUIDS}}
@@ -104,6 +146,10 @@ def main():
     # the lists above must not drift from the spec text
     spec = open(os.path.join(HERE, 'SPEC.md')).read()
     for n in BLOCKS + ITEMS:
+        base = re.sub(r'_(front_on|front|side|top)$', '', n)
+        if base in MACHINES12: n = base
+        fam = [f for f in FAMILIES12 if n.startswith(f + '_')]
+        if fam: n = fam[0]
         if not re.search(r'\b%s\b' % n, spec):
             err(f'{n}: not mentioned in SPEC.md')
 
@@ -132,6 +178,8 @@ def main():
             if a == {255}: err(f'block/{n}: should be see-through')
         elif n in CUTOUT:
             if a != {0, 255}: err(f'block/{n}: cutout needs alpha 0 and 255 only, has {sorted(a)[:5]}')
+        elif n in CUTOUT_OK:
+            if not a <= {0, 255}: err(f'block/{n}: alpha must be 0 or 255')
         elif a != {255}:
             err(f'block/{n}: must be fully opaque')
     for n in ITEMS:
@@ -187,6 +235,17 @@ def main():
             diff = [(x, y) for y in range(16) for x in range(16) if p.getpixel((x, y)) != q.getpixel((x, y))]
             if len(diff) > 170 or any(min(x, y) < 2 or max(x, y) > 13 for x, y in diff):
                 err(f'block/{n}: on state changes more than the lit part')
+
+    for n, areas in ARMOUR.items():
+        im = load('entity/equipment', n)
+        if im is None: continue
+        if im.size != (64, 32): err(f'{n}: size {im.size}'); continue
+        if set(im.getchannel('A').tobytes()) != {0, 255}: err(f'{n}: alpha must be exactly 0/255')
+        for box in areas:
+            part = im.getchannel('A').crop(box).tobytes()
+            if part.count(255) < len(part) * .6: err(f'{n}: area {box} is mostly empty')
+        for box in ((32, 0, 64, 16), (56, 16, 64, 32), (0, 0, 8, 8), (24, 0, 32, 8)):
+            if any(im.getchannel('A').crop(box).tobytes()): err(f'{n}: paint outside of the armour layout in {box}')
 
     icon = os.path.join(ASSETS, 'icon.png')
     if not os.path.exists(icon): err('icon.png missing')

@@ -1,0 +1,20 @@
+{
+  "type": "kinetika:painting",
+  "inputs": [
+    {
+      "ingredient": "minecraft:terracotta",
+      "count": 16
+    },
+    {
+      "ingredient": "minecraft:light_gray_dye",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "minecraft:light_gray_terracotta",
+      "count": 16
+    }
+  ],
+  "time": 100
+}

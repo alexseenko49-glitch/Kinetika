@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CCC",
+    "GGG",
+    "CCC"
+  ],
+  "key": {
+    "C": "kinetika:copper_wire",
+    "G": "minecraft:glass"
+  },
+  "result": {
+    "id": "kinetika:glass_fluid_pipe",
+    "count": 8
+  }
+}
