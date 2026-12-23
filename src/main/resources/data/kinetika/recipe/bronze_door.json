@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SS",
+    "SS",
+    "SS"
+  ],
+  "key": {
+    "S": "kinetika:bronze_sheet"
+  },
+  "result": {
+    "id": "kinetika:bronze_door",
+    "count": 3
+  }
+}

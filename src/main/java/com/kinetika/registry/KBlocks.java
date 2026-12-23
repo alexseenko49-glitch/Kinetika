@@ -6,6 +6,7 @@ import com.kinetika.block.FacingBlockBase.Placement;
 import com.kinetika.block.FacingBlockBase.Shafts;
 import com.kinetika.fluid.PipeBlock;
 import com.kinetika.fluid.PumpBlock;
+import com.kinetika.fluid.RefinerEntity;
 import com.kinetika.fluid.TankEntity;
 import com.kinetika.generator.*;
 import com.kinetika.kinetic.CogType;
@@ -18,18 +19,23 @@ import net.minecraft.block.AbstractBlock.Settings;
 import net.minecraft.block.enums.NoteBlockInstrument;
 import net.minecraft.item.BlockItem;
 import net.minecraft.item.Item;
+import net.minecraft.item.TallBlockItem;
 import net.minecraft.registry.Registries;
 import net.minecraft.registry.Registry;
 import net.minecraft.registry.RegistryKey;
 import net.minecraft.registry.RegistryKeys;
 import net.minecraft.sound.BlockSoundGroup;
 import net.minecraft.state.property.Properties;
+import net.minecraft.util.DyeColor;
 import net.minecraft.util.Identifier;
 import net.minecraft.util.math.intprovider.ConstantIntProvider;
 import net.minecraft.util.shape.VoxelShapes;
 
 import java.util.ArrayList;
+import java.util.EnumMap;
 import java.util.List;
+import java.util.Map;
+import java.util.function.BiFunction;
 import java.util.function.Function;
 
 public final class KBlocks {
@@ -54,11 +60,17 @@ public final class KBlocks {
 	public static final Block SHAFT = register("shaft", s -> new AxisBlock(s, KineticBlockEntity::new).disc(3, 8).invisible(), part());
 	public static final Block COGWHEEL = register("cogwheel", s -> new AxisBlock(s, KineticBlockEntity::new).cog(CogType.SMALL).disc(8, 3).invisible(), part());
 	public static final Block LARGE_COGWHEEL = register("large_cogwheel", s -> new AxisBlock(s, KineticBlockEntity::new).cog(CogType.LARGE).disc(8, 3).invisible(), part());
+	public static final Block STEEL_COGWHEEL = register("steel_cogwheel", s -> new AxisBlock(s, KineticBlockEntity::new).cog(CogType.SMALL).disc(8, 3).invisible(), part());
+	public static final Block LARGE_STEEL_COGWHEEL = register("large_steel_cogwheel", s -> new AxisBlock(s, KineticBlockEntity::new).cog(CogType.LARGE).disc(8, 3).invisible(), part());
+	public static final Block CURVED_SHAFT = register("curved_shaft", CurvedShaftBlock::new, part());
+	public static final Block BRONZE_CURVED_SHAFT = register("bronze_curved_shaft", CurvedShaftBlock::new, part());
 	public static final Block GEARBOX = register("gearbox", s -> new GearboxBlock(s, KineticBlockEntity::new), machine());
 	public static final Block CLUTCH = register("clutch", s -> new RedstoneShaftBlock(s, KineticBlockEntity::new, false), machine());
 	public static final Block REVERSER = register("reverser", s -> new RedstoneShaftBlock(s, KineticBlockEntity::new, true), machine());
 	public static final Block ENCASED_SHAFT = register("encased_shaft", s -> new AxisBlock(s, KineticBlockEntity::new), machine());
 	public static final Block BRONZE_ENCASED_SHAFT = register("bronze_encased_shaft", s -> new AxisBlock(s, KineticBlockEntity::new), machine());
+	public static final Block COPPER_ENCASED_SHAFT = register("copper_encased_shaft", s -> new AxisBlock(s, KineticBlockEntity::new), machine());
+	public static final Block STEEL_ENCASED_SHAFT = register("steel_encased_shaft", s -> new AxisBlock(s, KineticBlockEntity::new), machine());
 	public static final Block OVERDRIVE = register("overdrive",
 		s -> new FacingBlockBase(s, KineticBlockEntity::new, Shafts.THROUGH, Placement.AWAY).frontFactor(2), machine());
 	public static final Block REDUCER = register("reducer",
@@ -80,6 +92,12 @@ public final class KBlocks {
 	public static final Block THERMAL_ENGINE = register("thermal_engine", s -> new HorizontalBlockBase(s, ThermalEngineEntity::new).capacity(20), lit(machine(), 7));
 	public static final Block SPRING_MOTOR = register("spring_motor",
 		s -> new FacingBlockBase(s, SpringMotorEntity::new, Shafts.FRONT, Placement.TOWARDS).capacity(16), machine());
+	public static final Block SOLAR_PANEL = register("solar_panel", s -> new SolarPanelBlock(s, 16).capacity(16), machine().nonOpaque());
+	public static final Block BRONZE_SOLAR_PANEL = register("bronze_solar_panel", s -> new SolarPanelBlock(s, 32).capacity(24), machine().nonOpaque());
+	public static final Block STEEL_SOLAR_PANEL = register("steel_solar_panel", s -> new SolarPanelBlock(s, 64).capacity(32), machine().nonOpaque());
+	public static final Block OIL_REFINERY = register("oil_refinery", s -> new HorizontalBlockBase(s, RefinerEntity::new).impact(8), lit(machine(), 10));
+	public static final Block DIESEL_MACHINE = register("diesel_machine", s -> new HorizontalBlockBase(s, RefinerEntity::new).impact(6), lit(machine(), 10));
+	public static final Block DIESEL_GENERATOR = register("diesel_generator", s -> new HorizontalBlockBase(s, DieselGeneratorEntity::new).capacity(96), lit(machine(), 9));
 	public static final Block CREATIVE_MOTOR = register("creative_motor",
 		s -> new FacingBlockBase(s, CreativeMotorEntity::new, Shafts.FRONT, Placement.TOWARDS).capacity(16384), machine());
 
@@ -115,9 +133,17 @@ public final class KBlocks {
 	public static final Block AUTO_FISHER = register("auto_fisher", s -> new HorizontalBlockBase(s, FisherEntity::new).away().impact(2), machine());
 	public static final Block WINDING_STATION = register("winding_station", s -> new VerticalBlockBase(s, WinderEntity::new).impact(4), machine().nonOpaque());
 
+	// ---- kitchen
+	public static final Block FLUID_MIXER = register("fluid_mixer", s -> new HorizontalBlockBase(s, FluidMixerEntity::new).impact(4), lit(machine(), 7).nonOpaque());
+	public static final Block CARBONATOR = register("carbonator", s -> new HorizontalBlockBase(s, ProcessorEntity::carbonator).impact(3), lit(machine(), 7));
+	public static final Block INDUSTRIAL_OVEN = register("industrial_oven", s -> new HorizontalBlockBase(s, ProcessorEntity::oven).impact(4), lit(machine(), 13));
+	public static final Block CANDY_COOKER = register("candy_cooker", s -> new HorizontalBlockBase(s, ProcessorEntity::candyCooker).impact(4), lit(machine(), 10));
+	public static final Block FREEZER = register("freezer", s -> new HorizontalBlockBase(s, ProcessorEntity::freezer).impact(4), lit(machine(), 7));
+
 	// ---- logistics
 	public static final Block CONVEYOR = register("conveyor", s -> new ConveyorBlock(s, 1).impact(0.25f), part().nonOpaque());
 	public static final Block FAST_CONVEYOR = register("fast_conveyor", s -> new ConveyorBlock(s, 2).impact(0.5f), part().nonOpaque());
+	public static final Block EXPRESS_CONVEYOR = register("express_conveyor", s -> new ConveyorBlock(s, 4).impact(1), part().nonOpaque());
 	public static final Block SPLITTER = register("splitter", s -> new FacingEntityBlock(s, SplitterEntity::new, true), machine());
 	public static final Block CHUTE = register("chute",
 		s -> new SimpleEntityBlock(s, ChuteEntity::new).shape(Block.createCuboidShape(2, 0, 2, 14, 16, 14)), machine().nonOpaque());
@@ -126,12 +152,14 @@ public final class KBlocks {
 	public static final Block EXTRACTOR = register("extractor",
 		s -> new FacingEntityBlock(s, ExtractorEntity::new, false).shape(Block.createCuboidShape(2, 2, 2, 14, 14, 14)), machine().nonOpaque());
 	public static final Block ITEM_VAULT = register("item_vault", VaultBlock::new, machine());
+	public static final Block INCINERATOR = register("incinerator", s -> new SimpleEntityBlock(s, IncineratorEntity::new), machine().luminance(s -> 5));
 	public static final Block EJECTOR = register("ejector",
 		s -> new HorizontalBlockBase(s, EjectorEntity::new).away().shape(0, 0, 0, 16, 14, 16).impact(2), machine().nonOpaque());
 
 	// ---- fluids
 	public static final Block FLUID_PIPE = register("fluid_pipe", PipeBlock::new, part().sounds(BlockSoundGroup.COPPER));
 	public static final Block FLUID_TANK = register("fluid_tank", s -> new SimpleEntityBlock(s, TankEntity::new), machine().sounds(BlockSoundGroup.COPPER).nonOpaque());
+	public static final Block STEEL_FLUID_TANK = register("steel_fluid_tank", s -> new SimpleEntityBlock(s, TankEntity::new), machine().nonOpaque());
 	public static final Block MECHANICAL_PUMP = register("mechanical_pump", s -> new PumpBlock(s).impact(4), machine().sounds(BlockSoundGroup.COPPER).nonOpaque());
 
 	// ---- decoration
@@ -153,11 +181,75 @@ public final class KBlocks {
 	public static final Block INDUSTRIAL_GLASS = register("industrial_glass", TransparentBlock::new, glass());
 	public static final Block FRAMED_BRONZE_GLASS = register("framed_bronze_glass", TransparentBlock::new, glass());
 
+	// ---- decoration, second collection
+	public static final Block COPPER_PLATING = register("copper_plating", Block::new, copper());
+	public static final Block COPPER_PLATING_STAIRS = register("copper_plating_stairs", s -> new StairsBlock(COPPER_PLATING.getDefaultState(), s), copper());
+	public static final Block COPPER_PLATING_SLAB = register("copper_plating_slab", SlabBlock::new, copper());
+	public static final Block TIN_TILES = register("tin_tiles", Block::new, metal(3));
+	public static final Block TIN_TILE_STAIRS = register("tin_tile_stairs", s -> new StairsBlock(TIN_TILES.getDefaultState(), s), metal(3));
+	public static final Block TIN_TILE_SLAB = register("tin_tile_slab", SlabBlock::new, metal(3));
+	public static final Block HAZARD_STAIRS = register("hazard_stairs", s -> new StairsBlock(HAZARD_BLOCK.getDefaultState(), s), metal(3));
+	public static final Block HAZARD_SLAB = register("hazard_slab", SlabBlock::new, metal(3));
+	public static final Block FACTORY_BRICK_STAIRS = register("factory_brick_stairs", s -> new StairsBlock(FACTORY_BRICKS.getDefaultState(), s), stone(2, 6));
+	public static final Block FACTORY_BRICK_SLAB = register("factory_brick_slab", SlabBlock::new, stone(2, 6));
+	public static final Block FACTORY_BRICK_WALL = register("factory_brick_wall", WallBlock::new, stone(2, 6));
+	public static final Block DARK_FACTORY_BRICKS = register("dark_factory_bricks", Block::new, stone(2, 6));
+	public static final Block DARK_FACTORY_BRICK_STAIRS = register("dark_factory_brick_stairs", s -> new StairsBlock(DARK_FACTORY_BRICKS.getDefaultState(), s), stone(2, 6));
+	public static final Block DARK_FACTORY_BRICK_SLAB = register("dark_factory_brick_slab", SlabBlock::new, stone(2, 6));
+	public static final Block DARK_FACTORY_BRICK_WALL = register("dark_factory_brick_wall", WallBlock::new, stone(2, 6));
+	public static final Block KITCHEN_TILES = register("kitchen_tiles", Block::new, stone(1.5f, 4));
+	public static final Block KITCHEN_TILE_STAIRS = register("kitchen_tile_stairs", s -> new StairsBlock(KITCHEN_TILES.getDefaultState(), s), stone(1.5f, 4));
+	public static final Block KITCHEN_TILE_SLAB = register("kitchen_tile_slab", SlabBlock::new, stone(1.5f, 4));
+	public static final Block CHECKERED_TILES = register("checkered_tiles", Block::new, stone(1.5f, 4));
+	public static final Block REINFORCED_CONCRETE = register("reinforced_concrete", Block::new, stone(6, 1200));
+	public static final Block REINFORCED_CONCRETE_STAIRS = register("reinforced_concrete_stairs", s -> new StairsBlock(REINFORCED_CONCRETE.getDefaultState(), s), stone(6, 1200));
+	public static final Block REINFORCED_CONCRETE_SLAB = register("reinforced_concrete_slab", SlabBlock::new, stone(6, 1200));
+	/** Walking on asphalt is a little faster. */
+	public static final Block ASPHALT = register("asphalt", Block::new, stone(1.5f, 6).velocityMultiplier(1.15f));
+	public static final Block ASPHALT_SLAB = register("asphalt_slab", SlabBlock::new, stone(1.5f, 6).velocityMultiplier(1.15f));
+	public static final Block STEEL_BEAM = register("steel_beam", PillarBlock::new, metal(4));
+	public static final Block STEEL_TRUSS = register("steel_truss", TransparentBlock::new, part());
+	public static final Block BRONZE_PILLAR = register("bronze_pillar", PillarBlock::new, metal(3));
+	public static final Block VENT_BLOCK = register("vent_block", Block::new, metal(3));
+	public static final Block CONTROL_PANEL = register("control_panel", DecorFacingBlock::new, metal(3).luminance(s -> 4));
+	public static final Block STEEL_FRAMED_GLASS = register("steel_framed_glass", TransparentBlock::new, glass());
+	public static final Block INDUSTRIAL_GLASS_PANE = register("industrial_glass_pane", PaneBlock::new, glass());
+	public static final Block FRAMED_BRONZE_GLASS_PANE = register("framed_bronze_glass_pane", PaneBlock::new, glass());
+	public static final Block BRONZE_GRATE = register("bronze_grate", TransparentBlock::new, part());
+	public static final Block BRONZE_CATWALK = register("bronze_catwalk", SlabBlock::new, part());
+	public static final Block BRONZE_BARS = register("bronze_bars", PaneBlock::new, part());
+	public static final Block STEEL_LADDER = register("steel_ladder", LadderBlock::new, part().sounds(BlockSoundGroup.LADDER));
+	public static final Block STEEL_RAILING = register("steel_railing", FenceBlock::new, part());
+	public static final Block STEEL_DOOR = register("steel_door", s -> new DoorBlock(BlockSetType.COPPER, s), part().strength(4, 8), TallBlockItem::new);
+	public static final Block STEEL_TRAPDOOR = register("steel_trapdoor", s -> new TrapdoorBlock(BlockSetType.COPPER, s), part().strength(4, 8));
+	public static final Block BRONZE_DOOR = register("bronze_door", s -> new DoorBlock(BlockSetType.COPPER, s), part().strength(3, 6), TallBlockItem::new);
+	public static final Block BRONZE_TRAPDOOR = register("bronze_trapdoor", s -> new TrapdoorBlock(BlockSetType.COPPER, s), part().strength(3, 6));
+	public static final Block WARNING_LAMP = register("warning_lamp", Block::new, machine().luminance(s -> 12).sounds(BlockSoundGroup.GLASS));
+	public static final Block COOL_LAMP = register("cool_lamp", Block::new, machine().luminance(s -> 15).sounds(BlockSoundGroup.GLASS));
+	public static final Block BRONZE_LANTERN = register("bronze_lantern", LanternBlock::new, part().luminance(s -> 15).sounds(BlockSoundGroup.LANTERN));
+	public static final Block JELLY_BLOCK = register("jelly_block", SlimeBlock::new, Settings.create().mapColor(MapColor.RED).slipperiness(0.8f).strength(0.2f).sounds(BlockSoundGroup.SLIME).nonOpaque());
+	public static final Block SUGAR_BLOCK = register("sugar_block", Block::new, Settings.create().mapColor(MapColor.WHITE).strength(0.5f).sounds(BlockSoundGroup.SAND));
+	public static final Block FLOUR_SACK = register("flour_sack", Block::new, Settings.create().mapColor(MapColor.OAK_TAN).strength(0.6f).sounds(BlockSoundGroup.WOOL));
+	public static final Block SODA_CRATE = register("soda_crate", Block::new, Settings.create().mapColor(MapColor.OAK_TAN).strength(1.5f).sounds(BlockSoundGroup.WOOD).burnable());
+	public static final Block COAL_DUST_BLOCK = register("coal_dust_block", Block::new, Settings.create().mapColor(MapColor.BLACK).strength(0.6f).sounds(BlockSoundGroup.SAND));
+	/** One painted plate for each dye. */
+	public static final Map<DyeColor, Block> PAINTED_PLATING = new EnumMap<>(DyeColor.class);
+
+	static {
+		for (DyeColor color : DyeColor.values()) {
+			PAINTED_PLATING.put(color, register("painted_plating_" + color.asString(), Block::new, metal(4).mapColor(color)));
+		}
+	}
+
 	private KBlocks() {
 	}
 
 	private static Settings stone(float hardness, float resistance) {
 		return Settings.create().mapColor(MapColor.STONE_GRAY).instrument(NoteBlockInstrument.BASEDRUM).requiresTool().strength(hardness, resistance);
+	}
+
+	private static Settings copper() {
+		return metal(3).mapColor(MapColor.ORANGE).sounds(BlockSoundGroup.COPPER);
 	}
 
 	private static Settings metal(float hardness) {
@@ -183,10 +275,14 @@ public final class KBlocks {
 	}
 
 	private static Block register(String name, Function<Settings, Block> factory, Settings settings) {
+		return register(name, factory, settings, BlockItem::new);
+	}
+
+	private static Block register(String name, Function<Settings, Block> factory, Settings settings, BiFunction<Block, Item.Settings, Item> item) {
 		Identifier id = Kinetika.id(name);
 		Block block = Registry.register(Registries.BLOCK, id, factory.apply(settings.registryKey(RegistryKey.of(RegistryKeys.BLOCK, id))));
 		Registry.register(Registries.ITEM, id,
-			new BlockItem(block, new Item.Settings().registryKey(RegistryKey.of(RegistryKeys.ITEM, id)).useBlockPrefixedTranslationKey()));
+			item.apply(block, new Item.Settings().registryKey(RegistryKey.of(RegistryKeys.ITEM, id)).useBlockPrefixedTranslationKey()));
 		ALL.add(block);
 		return block;
 	}

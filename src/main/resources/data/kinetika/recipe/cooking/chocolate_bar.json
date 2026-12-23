@@ -1,0 +1,28 @@
+{
+  "type": "kinetika:cooking",
+  "inputs": [
+    {
+      "ingredient": "kinetika:cocoa_powder",
+      "count": 2
+    },
+    {
+      "ingredient": "minecraft:sugar",
+      "count": 1
+    },
+    {
+      "ingredient": "minecraft:milk_bucket",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:chocolate_bar",
+      "count": 4
+    },
+    {
+      "id": "minecraft:bucket",
+      "count": 1
+    }
+  ],
+  "time": 160
+}

@@ -1,0 +1,27 @@
+{
+  "parent": "kinetika:millstone",
+  "display": {
+    "icon": {
+      "id": "kinetika:sweet_soda"
+    },
+    "title": {
+      "translate": "advancements.kinetika.soda.title"
+    },
+    "description": {
+      "translate": "advancements.kinetika.soda.description"
+    },
+    "frame": "task"
+  },
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:sweet_soda"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "parent": "kinetika:crude_oil",
+  "display": {
+    "icon": {
+      "id": "kinetika:diesel_canister"
+    },
+    "title": {
+      "translate": "advancements.kinetika.diesel.title"
+    },
+    "description": {
+      "translate": "advancements.kinetika.diesel.description"
+    },
+    "frame": "goal"
+  },
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:diesel_canister"
+          }
+        ]
+      }
+    }
+  }
+}

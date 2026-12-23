@@ -1,6 +1,7 @@
 package com.kinetika.item;
 
 import com.kinetika.Kinetika;
+import com.kinetika.block.CurvedShaftBlock;
 import com.kinetika.kinetic.KineticBlockEntity;
 import net.minecraft.block.Block;
 import net.minecraft.block.BlockState;
@@ -61,6 +62,9 @@ public class WrenchItem extends Item {
 	}
 
 	private static BlockState turn(BlockState state, Direction side) {
+		if (state.contains(CurvedShaftBlock.BEND)) {
+			return state.cycle(CurvedShaftBlock.BEND);
+		}
 		if (state.contains(Properties.HORIZONTAL_FACING)) {
 			return state.with(Properties.HORIZONTAL_FACING, state.get(Properties.HORIZONTAL_FACING).rotateYClockwise());
 		}

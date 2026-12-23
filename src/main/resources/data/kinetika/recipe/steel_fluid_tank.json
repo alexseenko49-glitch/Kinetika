@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SGS",
+    "GTG",
+    "SGS"
+  ],
+  "key": {
+    "S": "kinetika:steel_sheet",
+    "G": "minecraft:glass",
+    "T": "kinetika:fluid_tank"
+  },
+  "result": {
+    "id": "kinetika:steel_fluid_tank",
+    "count": 1
+  }
+}

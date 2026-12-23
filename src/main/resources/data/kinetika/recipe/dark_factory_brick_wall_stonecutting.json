@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "kinetika:dark_factory_bricks",
+  "result": {
+    "id": "kinetika:dark_factory_brick_wall",
+    "count": 1
+  }
+}

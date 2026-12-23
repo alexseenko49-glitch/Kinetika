@@ -1,0 +1,24 @@
+{
+  "type": "kinetika:baking",
+  "inputs": [
+    {
+      "ingredient": "kinetika:dough",
+      "count": 1
+    },
+    {
+      "ingredient": "kinetika:cheese",
+      "count": 1
+    },
+    {
+      "ingredient": "minecraft:beetroot",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:pizza",
+      "count": 3
+    }
+  ],
+  "time": 140
+}

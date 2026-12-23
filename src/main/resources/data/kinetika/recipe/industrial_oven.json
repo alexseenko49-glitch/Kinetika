@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SBS",
+    "KCK"
+  ],
+  "key": {
+    "S": "kinetika:iron_sheet",
+    "B": "minecraft:smoker",
+    "K": "kinetika:copper_coil",
+    "C": "kinetika:steel_casing"
+  },
+  "result": {
+    "id": "kinetika:industrial_oven",
+    "count": 1
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "type": "kinetika:baking",
+  "inputs": [
+    {
+      "ingredient": "kinetika:wheat_flour",
+      "count": 3
+    },
+    {
+      "ingredient": "#minecraft:eggs",
+      "count": 1
+    },
+    {
+      "ingredient": "minecraft:milk_bucket",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:pancakes",
+      "count": 3
+    },
+    {
+      "id": "minecraft:bucket",
+      "count": 1
+    }
+  ],
+  "time": 120
+}

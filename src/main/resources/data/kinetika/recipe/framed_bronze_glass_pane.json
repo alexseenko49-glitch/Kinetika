@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": "kinetika:framed_bronze_glass"
+  },
+  "result": {
+    "id": "kinetika:framed_bronze_glass_pane",
+    "count": 16
+  }
+}

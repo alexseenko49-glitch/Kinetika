@@ -1,0 +1,28 @@
+{
+  "type": "kinetika:blending",
+  "inputs": [
+    {
+      "ingredient": "kinetika:carbonated_water",
+      "count": 1
+    },
+    {
+      "ingredient": "minecraft:sugar",
+      "count": 1
+    },
+    {
+      "ingredient": "minecraft:black_dye",
+      "count": 2
+    },
+    {
+      "ingredient": "kinetika:jelly",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:sweet_soda",
+      "count": 1
+    }
+  ],
+  "time": 100
+}

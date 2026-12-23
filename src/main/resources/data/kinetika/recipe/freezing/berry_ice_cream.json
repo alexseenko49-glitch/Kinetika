@@ -1,0 +1,32 @@
+{
+  "type": "kinetika:freezing",
+  "inputs": [
+    {
+      "ingredient": "minecraft:milk_bucket",
+      "count": 1
+    },
+    {
+      "ingredient": "minecraft:sugar",
+      "count": 1
+    },
+    {
+      "ingredient": "minecraft:snowball",
+      "count": 2
+    },
+    {
+      "ingredient": "minecraft:sweet_berries",
+      "count": 2
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:berry_ice_cream",
+      "count": 3
+    },
+    {
+      "id": "minecraft:bucket",
+      "count": 1
+    }
+  ],
+  "time": 160
+}

@@ -45,12 +45,56 @@ small_gear bronze_gear steel_gear spring mainspring propeller saw_blade drill_he
 engine_piston item_filter bronze_blend machine_oil wrench clockwork_drill
 """.split()
 
+# ---- version 1.1
+V10 = set(BLOCKS)
+COLORS = """white orange magenta light_blue yellow lime pink gray light_gray cyan purple blue brown green red black""".split()
+
+BLOCKS += """
+solar_panel_top bronze_solar_panel_top steel_solar_panel_top
+diesel_generator_front diesel_generator_front_on diesel_generator_side diesel_generator_top
+oil_refinery_front oil_refinery_front_on oil_refinery_side oil_refinery_top
+diesel_machine_front diesel_machine_front_on diesel_machine_side diesel_machine_top steel_tank_side steel_tank_top
+curved_shaft_sleeve bronze_curved_shaft_sleeve steel_cogwheel_face steel_cogwheel_teeth large_steel_cogwheel_face
+fluid_mixer_front fluid_mixer_front_on fluid_mixer_side fluid_mixer_top
+carbonator_front carbonator_front_on carbonator_side carbonator_top
+industrial_oven_front industrial_oven_front_on industrial_oven_side industrial_oven_top
+candy_cooker_front candy_cooker_front_on candy_cooker_side candy_cooker_top
+freezer_front freezer_front_on freezer_side freezer_top incinerator_side incinerator_top
+express_conveyor_belt express_conveyor_belt_moving express_conveyor_side
+copper_plating tin_tiles dark_factory_bricks kitchen_tiles checkered_tiles asphalt reinforced_concrete
+steel_framed_glass industrial_glass_pane_top framed_bronze_glass_pane_top
+warning_lamp cool_lamp bronze_lantern bronze_lantern_glow
+steel_door_top steel_door_bottom bronze_door_top bronze_door_bottom steel_trapdoor bronze_trapdoor
+bronze_grate bronze_catwalk bronze_bars steel_ladder steel_railing steel_beam_side steel_beam_end steel_truss
+bronze_pillar_side bronze_pillar_end control_panel_front vent_block
+jelly_block sugar_block flour_sack_side flour_sack_top coal_dust_block soda_crate_side soda_crate_top
+crude_oil_still refined_oil_still diesel_still crude_oil_flow refined_oil_flow diesel_flow
+""".split() + ['painted_plating_' + c for c in COLORS]
+
+ITEMS += """
+crude_oil_bucket refined_oil_bucket diesel_bucket canister diesel_canister blueprint_guide
+silicon solar_cell circuit_board copper_coil fuel_injector rubber plastic
+carbonated_water sweet_soda apple_juice berry_juice melon_juice carrot_juice berry_soda honey_soda energy_drink
+cocoa milkshake gelatin jelly caramel cocoa_powder chocolate_bar marshmallow
+ice_cream chocolate_ice_cream berry_ice_cream donut croissant pizza burger burger_bun french_fries pancakes waffle
+cheese lollipop steel_door bronze_door
+""".split()
+
+FLUIDS = ('crude_oil', 'refined_oil', 'diesel')
 SIZES = {'large_cogwheel_face': (32, 32), 'flywheel_face': (32, 32),
-         'conveyor_belt_moving': (16, 256), 'fast_conveyor_belt_moving': (16, 128)}
-TRANSLUCENT = {'industrial_glass', 'framed_bronze_glass', 'tank_side'}
-CUTOUT = {'chain', 'saw_blade', 'fan_grate', 'fan_blades', 'steel_grate', 'steel_catwalk', 'steel_bars'}
-STRIPS = {'conveyor_belt_moving': ('conveyor_belt', 16, 1), 'fast_conveyor_belt_moving': ('fast_conveyor_belt', 8, 2)}
+         'conveyor_belt_moving': (16, 256), 'fast_conveyor_belt_moving': (16, 128),
+         'large_steel_cogwheel_face': (32, 32), 'express_conveyor_belt_moving': (16, 64),
+         **{f + '_still': (16, 256) for f in FLUIDS}, **{f + '_flow': (32, 512) for f in FLUIDS}}
+TRANSLUCENT = {'industrial_glass', 'framed_bronze_glass', 'tank_side', 'steel_tank_side', 'steel_framed_glass', 'jelly_block'}
+FIXED_ALPHA = {'diesel_still': 200, 'diesel_flow': 200}
+CUTOUT = {'chain', 'saw_blade', 'fan_grate', 'fan_blades', 'steel_grate', 'steel_catwalk', 'steel_bars',
+          'bronze_grate', 'bronze_catwalk', 'bronze_bars', 'steel_ladder', 'steel_truss',
+          'steel_door_top', 'bronze_door_top', 'steel_trapdoor', 'bronze_trapdoor'}
+STRIPS = {'conveyor_belt_moving': ('conveyor_belt', 16, 1), 'fast_conveyor_belt_moving': ('fast_conveyor_belt', 8, 2),
+          'express_conveyor_belt_moving': ('express_conveyor_belt', 4, 4)}
+MCMETA = {**{n: 1 for n in STRIPS}, **{f + '_still': 4 for f in FLUIDS}, **{f + '_flow': 3 for f in FLUIDS}}
 ON_PAIRS = [n for n in BLOCKS if n + '_on' in BLOCKS]
+V11 = set(BLOCKS) - V10
 
 
 def main():
@@ -82,7 +126,9 @@ def main():
         if im.size != SIZES.get(n, (16, 16)):
             err(f'block/{n}: size {im.size}')
         a = set(im.getchannel('A').tobytes())
-        if n in TRANSLUCENT:
+        if n in FIXED_ALPHA:
+            if a != {FIXED_ALPHA[n]}: err(f'block/{n}: alpha must be {FIXED_ALPHA[n]} everywhere')
+        elif n in TRANSLUCENT:
             if a == {255}: err(f'block/{n}: should be see-through')
         elif n in CUTOUT:
             if a != {0, 255}: err(f'block/{n}: cutout needs alpha 0 and 255 only, has {sorted(a)[:5]}')
@@ -104,12 +150,43 @@ def main():
                             b.crop((0, (y + f * step) % 16, 16, (y + f * step) % 16 + 1)).tobytes():
                         err(f'block/{n}: frame {f} is not the base scrolled up by {f * step}px')
                         break
+    for n, t in MCMETA.items():
         meta = os.path.join(ASSETS, 'textures', 'block', n + '.png.mcmeta')
         if not os.path.exists(meta): err(f'{n}.png.mcmeta missing')
-        elif json.load(open(meta)) != {'animation': {'frametime': 1}}: err(f'{n}.png.mcmeta: unexpected content')
+        elif json.load(open(meta)) != {'animation': {'frametime': t}}: err(f'{n}.png.mcmeta: unexpected content')
+
+    def change(p, q):
+        """Mean absolute difference of the colour channels of two equally sized images."""
+        p, q = p.convert('RGB').tobytes(), q.convert('RGB').tobytes()
+        return sum(abs(u - v) for u, v in zip(p, q)) / len(p)
+
+    # fluid strips: 16 different frames, no jump at the loop point, no seam at the tile borders
+    for f in FLUIDS:
+        for n, w in ((f + '_still', 16), (f + '_flow', 32)):
+            if n not in imgs or imgs[n].size != SIZES[n]:
+                continue
+            fr = [imgs[n].crop((0, k * w, w, k * w + w)) for k in range(16)]
+            if len({x.tobytes() for x in fr}) != 16: err(f'block/{n}: repeated frames')
+            step = [change(fr[k], fr[(k + 1) % 16]) for k in range(16)]
+            if step[15] > max(step[:15]) * 1.25: err(f'block/{n}: visible jump at the loop point')
+            for k, x in enumerate(fr):
+                cols = [change(x.crop((i, 0, i + 1, w)), x.crop(((i + 1) % w, 0, (i + 1) % w + 1, w))) for i in range(w)]
+                rows = [change(x.crop((0, i, w, i + 1)), x.crop((0, (i + 1) % w, w, (i + 1) % w + 1))) for i in range(w)]
+                if cols[-1] > max(cols[:-1]) * 1.6 or rows[-1] > max(rows[:-1]) * 1.6:
+                    err(f'block/{n}: frame {k} does not tile')
+            if n.endswith('_flow'):                      # frame k+1 must be frame k moved DOWN by one pixel
+                down = Image.new('RGBA', (w, w))
+                down.paste(fr[0], (0, 1)); down.paste(fr[0].crop((0, w - 1, w, w)), (0, 0))
+                if change(down, fr[1]) >= step[0]: err(f'block/{n}: does not flow down')
     for n in ON_PAIRS:
         if n in imgs and n + '_on' in imgs and imgs[n].tobytes() == imgs[n + '_on'].tobytes():
             err(f'block/{n}: on state is identical to off state')
+        # "differs only in the lit part": the frame (outer 2px) and at least a third of the face stay untouched
+        if n in imgs and n + '_on' in imgs and n in V11:
+            p, q = imgs[n], imgs[n + '_on']
+            diff = [(x, y) for y in range(16) for x in range(16) if p.getpixel((x, y)) != q.getpixel((x, y))]
+            if len(diff) > 170 or any(min(x, y) < 2 or max(x, y) > 13 for x, y in diff):
+                err(f'block/{n}: on state changes more than the lit part')
 
     icon = os.path.join(ASSETS, 'icon.png')
     if not os.path.exists(icon): err('icon.png missing')

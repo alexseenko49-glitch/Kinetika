@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "kinetika:block/control_panel"
+    },
+    "facing=east": {
+      "model": "kinetika:block/control_panel",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "kinetika:block/control_panel",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "kinetika:block/control_panel",
+      "y": 270
+    }
+  }
+}

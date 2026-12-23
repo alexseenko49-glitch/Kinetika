@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "WRW",
+    "SGS"
+  ],
+  "key": {
+    "W": "kinetika:copper_wire",
+    "R": "minecraft:redstone",
+    "S": "kinetika:silicon",
+    "G": "kinetika:gold_sheet"
+  },
+  "result": {
+    "id": "kinetika:circuit_board",
+    "count": 1
+  }
+}

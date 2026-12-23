@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PTP",
+    "ICI",
+    "GFG"
+  ],
+  "key": {
+    "P": "kinetika:fluid_pipe",
+    "T": "kinetika:fluid_tank",
+    "I": "kinetika:fuel_injector",
+    "C": "kinetika:copper_casing",
+    "G": "kinetika:bronze_gear",
+    "F": "minecraft:furnace"
+  },
+  "result": {
+    "id": "kinetika:oil_refinery",
+    "count": 1
+  }
+}

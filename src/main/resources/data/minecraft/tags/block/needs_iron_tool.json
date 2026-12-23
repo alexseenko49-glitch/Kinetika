@@ -1,5 +1,8 @@
 {
   "values": [
-    "kinetika:steel_block"
+    "kinetika:steel_block",
+    "kinetika:reinforced_concrete",
+    "kinetika:reinforced_concrete_stairs",
+    "kinetika:reinforced_concrete_slab"
   ]
 }

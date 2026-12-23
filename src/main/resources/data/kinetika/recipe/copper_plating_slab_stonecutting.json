@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "kinetika:copper_plating",
+  "result": {
+    "id": "kinetika:copper_plating_slab",
+    "count": 2
+  }
+}

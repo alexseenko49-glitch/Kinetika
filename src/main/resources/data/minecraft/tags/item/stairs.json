@@ -1,6 +1,13 @@
 {
   "values": [
     "kinetika:steel_plating_stairs",
-    "kinetika:bronze_tile_stairs"
+    "kinetika:bronze_tile_stairs",
+    "kinetika:copper_plating_stairs",
+    "kinetika:tin_tile_stairs",
+    "kinetika:hazard_stairs",
+    "kinetika:factory_brick_stairs",
+    "kinetika:dark_factory_brick_stairs",
+    "kinetika:kitchen_tile_stairs",
+    "kinetika:reinforced_concrete_stairs"
   ]
 }

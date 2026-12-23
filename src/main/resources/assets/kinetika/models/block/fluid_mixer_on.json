@@ -1,0 +1,330 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "kinetika:block/copper_casing",
+    "fluid_mixer_front_on": "kinetika:block/fluid_mixer_front_on",
+    "fluid_mixer_side": "kinetika:block/fluid_mixer_side",
+    "copper_port": "kinetika:block/copper_port",
+    "fluid_mixer_top": "kinetika:block/fluid_mixer_top",
+    "copper_casing": "kinetika:block/copper_casing"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        14,
+        16
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#fluid_mixer_front_on",
+          "cullface": "north"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#fluid_mixer_side",
+          "cullface": "south"
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#copper_port",
+          "cullface": "west"
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#copper_port",
+          "cullface": "east"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#fluid_mixer_top"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#copper_casing",
+          "cullface": "down"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        14,
+        0
+      ],
+      "to": [
+        16,
+        15.5,
+        2
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0.5,
+            16,
+            2
+          ],
+          "texture": "#copper_casing",
+          "cullface": "north"
+        },
+        "south": {
+          "uv": [
+            0,
+            0.5,
+            16,
+            2
+          ],
+          "texture": "#copper_casing"
+        },
+        "west": {
+          "uv": [
+            0,
+            0.5,
+            2,
+            2
+          ],
+          "texture": "#copper_casing",
+          "cullface": "west"
+        },
+        "east": {
+          "uv": [
+            14,
+            0.5,
+            16,
+            2
+          ],
+          "texture": "#copper_casing",
+          "cullface": "east"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            2
+          ],
+          "texture": "#copper_casing"
+        },
+        "down": {
+          "uv": [
+            0,
+            14,
+            16,
+            16
+          ],
+          "texture": "#copper_casing"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        14,
+        14
+      ],
+      "to": [
+        16,
+        15.5,
+        16
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0.5,
+            16,
+            2
+          ],
+          "texture": "#copper_casing"
+        },
+        "south": {
+          "uv": [
+            0,
+            0.5,
+            16,
+            2
+          ],
+          "texture": "#copper_casing",
+          "cullface": "south"
+        },
+        "west": {
+          "uv": [
+            14,
+            0.5,
+            16,
+            2
+          ],
+          "texture": "#copper_casing",
+          "cullface": "west"
+        },
+        "east": {
+          "uv": [
+            0,
+            0.5,
+            2,
+            2
+          ],
+          "texture": "#copper_casing",
+          "cullface": "east"
+        },
+        "up": {
+          "uv": [
+            0,
+            14,
+            16,
+            16
+          ],
+          "texture": "#copper_casing"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            2
+          ],
+          "texture": "#copper_casing"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        14,
+        2
+      ],
+      "to": [
+        2,
+        15.5,
+        14
+      ],
+      "faces": {
+        "west": {
+          "uv": [
+            2,
+            0.5,
+            14,
+            2
+          ],
+          "texture": "#copper_casing",
+          "cullface": "west"
+        },
+        "east": {
+          "uv": [
+            2,
+            0.5,
+            14,
+            2
+          ],
+          "texture": "#copper_casing"
+        },
+        "up": {
+          "uv": [
+            0,
+            2,
+            2,
+            14
+          ],
+          "texture": "#copper_casing"
+        },
+        "down": {
+          "uv": [
+            0,
+            2,
+            2,
+            14
+          ],
+          "texture": "#copper_casing"
+        }
+      }
+    },
+    {
+      "from": [
+        14,
+        14,
+        2
+      ],
+      "to": [
+        16,
+        15.5,
+        14
+      ],
+      "faces": {
+        "west": {
+          "uv": [
+            2,
+            0.5,
+            14,
+            2
+          ],
+          "texture": "#copper_casing"
+        },
+        "east": {
+          "uv": [
+            2,
+            0.5,
+            14,
+            2
+          ],
+          "texture": "#copper_casing",
+          "cullface": "east"
+        },
+        "up": {
+          "uv": [
+            14,
+            2,
+            16,
+            14
+          ],
+          "texture": "#copper_casing"
+        },
+        "down": {
+          "uv": [
+            14,
+            2,
+            16,
+            14
+          ],
+          "texture": "#copper_casing"
+        }
+      }
+    }
+  ]
+}

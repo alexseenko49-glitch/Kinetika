@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SPS",
+    "RCR",
+    "SPS"
+  ],
+  "key": {
+    "S": "kinetika:steel_sheet",
+    "P": "kinetika:plastic",
+    "R": "minecraft:redstone",
+    "C": "kinetika:circuit_board"
+  },
+  "result": {
+    "id": "kinetika:control_panel",
+    "count": 4
+  }
+}

@@ -5,6 +5,7 @@ import com.kinetika.block.KineticLampEntity;
 import com.kinetika.block.KineticSensorEntity;
 import com.kinetika.fluid.FluidHolder;
 import com.kinetika.fluid.PumpEntity;
+import com.kinetika.fluid.RefinerEntity;
 import com.kinetika.fluid.TankEntity;
 import com.kinetika.generator.*;
 import com.kinetika.kinetic.KineticBlockEntity;
@@ -28,7 +29,8 @@ public final class KBlockEntities {
 	public static final List<BlockEntityType<? extends KineticBlockEntity>> KINETIC_TYPES = new ArrayList<>();
 
 	public static final BlockEntityType<KineticBlockEntity> KINETIC = kinetic("kinetic", KineticBlockEntity::new,
-		SHAFT, COGWHEEL, LARGE_COGWHEEL, GEARBOX, CLUTCH, REVERSER, ENCASED_SHAFT, BRONZE_ENCASED_SHAFT, OVERDRIVE, REDUCER, CHAIN_DRIVE, SPEED_GAUGE, STRESS_GAUGE);
+		SHAFT, COGWHEEL, LARGE_COGWHEEL, GEARBOX, CLUTCH, REVERSER, ENCASED_SHAFT, BRONZE_ENCASED_SHAFT, OVERDRIVE, REDUCER, CHAIN_DRIVE, SPEED_GAUGE, STRESS_GAUGE,
+		STEEL_COGWHEEL, LARGE_STEEL_COGWHEEL, COPPER_ENCASED_SHAFT, STEEL_ENCASED_SHAFT, CURVED_SHAFT, BRONZE_CURVED_SHAFT);
 	public static final BlockEntityType<FlywheelEntity> FLYWHEEL = kinetic("flywheel", FlywheelEntity::new, KBlocks.FLYWHEEL);
 	public static final BlockEntityType<KineticSensorEntity> KINETIC_SENSOR = kinetic("kinetic_sensor", KineticSensorEntity::new, KBlocks.KINETIC_SENSOR);
 	public static final BlockEntityType<KineticLampEntity> KINETIC_LAMP = kinetic("kinetic_lamp", KineticLampEntity::new, KBlocks.KINETIC_LAMP);
@@ -39,6 +41,10 @@ public final class KBlockEntities {
 	public static final BlockEntityType<SteamEngineEntity> STEAM_ENGINE = kinetic("steam_engine", SteamEngineEntity::new, KBlocks.STEAM_ENGINE);
 	public static final BlockEntityType<ThermalEngineEntity> THERMAL_ENGINE = kinetic("thermal_engine", ThermalEngineEntity::new, KBlocks.THERMAL_ENGINE);
 	public static final BlockEntityType<SpringMotorEntity> SPRING_MOTOR = kinetic("spring_motor", SpringMotorEntity::new, KBlocks.SPRING_MOTOR);
+	public static final BlockEntityType<SolarPanelEntity> SOLAR_PANEL = kinetic("solar_panel", SolarPanelEntity::new,
+		KBlocks.SOLAR_PANEL, BRONZE_SOLAR_PANEL, STEEL_SOLAR_PANEL);
+	public static final BlockEntityType<DieselGeneratorEntity> DIESEL_GENERATOR = kinetic("diesel_generator", DieselGeneratorEntity::new, KBlocks.DIESEL_GENERATOR);
+	public static final BlockEntityType<RefinerEntity> REFINER = kinetic("refiner", RefinerEntity::new, OIL_REFINERY, DIESEL_MACHINE);
 	public static final BlockEntityType<CreativeMotorEntity> CREATIVE_MOTOR = kinetic("creative_motor", CreativeMotorEntity::new, KBlocks.CREATIVE_MOTOR);
 
 	public static final BlockEntityType<ProcessorEntity> MILLSTONE = kinetic("millstone", ProcessorEntity::millstone, KBlocks.MILLSTONE);
@@ -46,6 +52,11 @@ public final class KBlockEntities {
 	public static final BlockEntityType<ProcessorEntity> CENTRIFUGE = kinetic("centrifuge", ProcessorEntity::centrifuge, KBlocks.CENTRIFUGE);
 	public static final BlockEntityType<ProcessorEntity> ROLLING_MILL = kinetic("rolling_mill", ProcessorEntity::rollingMill, KBlocks.ROLLING_MILL);
 	public static final BlockEntityType<ProcessorEntity> ALLOY_SMELTER = kinetic("alloy_smelter", ProcessorEntity::alloySmelter, KBlocks.ALLOY_SMELTER);
+	public static final BlockEntityType<FluidMixerEntity> FLUID_MIXER = kinetic("fluid_mixer", FluidMixerEntity::new, KBlocks.FLUID_MIXER);
+	public static final BlockEntityType<ProcessorEntity> CARBONATOR = kinetic("carbonator", ProcessorEntity::carbonator, KBlocks.CARBONATOR);
+	public static final BlockEntityType<ProcessorEntity> INDUSTRIAL_OVEN = kinetic("industrial_oven", ProcessorEntity::oven, KBlocks.INDUSTRIAL_OVEN);
+	public static final BlockEntityType<ProcessorEntity> CANDY_COOKER = kinetic("candy_cooker", ProcessorEntity::candyCooker, KBlocks.CANDY_COOKER);
+	public static final BlockEntityType<ProcessorEntity> FREEZER = kinetic("freezer", ProcessorEntity::freezer, KBlocks.FREEZER);
 	public static final BlockEntityType<PressEntity> PRESS = kinetic("mechanical_press", PressEntity::new, MECHANICAL_PRESS);
 	public static final BlockEntityType<MixerEntity> MIXER = kinetic("mechanical_mixer", MixerEntity::new, MECHANICAL_MIXER);
 	public static final BlockEntityType<SawEntity> SAW = kinetic("mechanical_saw", SawEntity::new, MECHANICAL_SAW);
@@ -58,7 +69,7 @@ public final class KBlockEntities {
 	public static final BlockEntityType<SprinklerEntity> SPRINKLER = kinetic("sprinkler", SprinklerEntity::new, KBlocks.SPRINKLER);
 	public static final BlockEntityType<FisherEntity> FISHER = kinetic("auto_fisher", FisherEntity::new, AUTO_FISHER);
 	public static final BlockEntityType<WinderEntity> WINDER = kinetic("winding_station", WinderEntity::new, WINDING_STATION);
-	public static final BlockEntityType<ConveyorEntity> CONVEYOR = kinetic("conveyor", ConveyorEntity::new, KBlocks.CONVEYOR, FAST_CONVEYOR);
+	public static final BlockEntityType<ConveyorEntity> CONVEYOR = kinetic("conveyor", ConveyorEntity::new, KBlocks.CONVEYOR, FAST_CONVEYOR, EXPRESS_CONVEYOR);
 	public static final BlockEntityType<EjectorEntity> EJECTOR = kinetic("ejector", EjectorEntity::new, KBlocks.EJECTOR);
 	public static final BlockEntityType<PumpEntity> PUMP = kinetic("mechanical_pump", PumpEntity::new, MECHANICAL_PUMP);
 
@@ -68,7 +79,8 @@ public final class KBlockEntities {
 	public static final BlockEntityType<ExtractorEntity> EXTRACTOR = register("extractor", ExtractorEntity::new, KBlocks.EXTRACTOR);
 	public static final BlockEntityType<SplitterEntity> SPLITTER = register("splitter", SplitterEntity::new, KBlocks.SPLITTER);
 	public static final BlockEntityType<VaultEntity> VAULT = register("item_vault", VaultEntity::new, ITEM_VAULT);
-	public static final BlockEntityType<TankEntity> TANK = register("fluid_tank", TankEntity::new, FLUID_TANK);
+	public static final BlockEntityType<TankEntity> TANK = register("fluid_tank", TankEntity::new, FLUID_TANK, STEEL_FLUID_TANK);
+	public static final BlockEntityType<IncineratorEntity> INCINERATOR = register("incinerator", IncineratorEntity::new, KBlocks.INCINERATOR);
 
 	private KBlockEntities() {
 	}
@@ -84,6 +96,7 @@ public final class KBlockEntities {
 	}
 
 	public static void init() {
-		FluidStorage.SIDED.registerForBlockEntities((be, side) -> ((FluidHolder) be).tank(), TANK, BASIN, STEAM_ENGINE, SPRINKLER);
+		FluidStorage.SIDED.registerForBlockEntities((be, side) -> ((FluidHolder) be).tank(), TANK, BASIN, STEAM_ENGINE, SPRINKLER, DIESEL_GENERATOR, FLUID_MIXER);
+		FluidStorage.SIDED.registerForBlockEntity((be, side) -> be.storage(), REFINER);
 	}
 }

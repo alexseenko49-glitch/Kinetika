@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "kinetika:shaft",
+    "kinetika:steel_nugget",
+    "kinetika:steel_nugget",
+    "kinetika:steel_nugget"
+  ],
+  "result": {
+    "id": "kinetika:steel_cogwheel",
+    "count": 1
+  }
+}

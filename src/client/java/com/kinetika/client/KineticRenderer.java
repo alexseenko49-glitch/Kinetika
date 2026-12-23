@@ -1,5 +1,6 @@
 package com.kinetika.client;
 
+import com.kinetika.block.CurvedShaftBlock;
 import com.kinetika.block.HorizontalBlockBase;
 import com.kinetika.kinetic.CogType;
 import com.kinetika.kinetic.KineticBlock;
@@ -107,7 +108,11 @@ public class KineticRenderer<T extends KineticBlockEntity> implements BlockEntit
 			if (block.hasShaft(state, face)) {
 				BlockPos neighbor = be.getPos().offset(face);
 				if (!be.getWorld().getBlockState(neighbor).isOpaqueFullCube()) {
-					out.add(PartModels.SHAFT_STUB, spin(face, degrees * block.faceFactor(state, face)));
+					Matrix4f at = spin(face, degrees * block.faceFactor(state, face));
+					if (block instanceof CurvedShaftBlock) {
+						at.translate(0, 1, 0).scale(1, 0.4f, 1).translate(0, -1, 0); // only the ends look out of the sleeve
+					}
+					out.add(PartModels.SHAFT_STUB, at);
 				}
 			}
 		}
@@ -118,10 +123,12 @@ public class KineticRenderer<T extends KineticBlockEntity> implements BlockEntit
 		Direction dir = kinetic.getPartDirection(state);
 		if (block == KBlocks.SHAFT) {
 			out.add(PartModels.SHAFT, spin(dir, degrees));
-		} else if (block == KBlocks.COGWHEEL || block == KBlocks.LARGE_COGWHEEL) {
+		} else if (kinetic.getCog(state) != CogType.NONE && state.getRenderType() == BlockRenderType.INVISIBLE) {
 			out.add(PartModels.SHAFT, spin(dir, degrees));
-			boolean small = block == KBlocks.COGWHEEL;
-			out.add(small ? PartModels.COGWHEEL : PartModels.LARGE_COGWHEEL, spin(dir, degrees + meshOffset(be.getPos(), dir.getAxis(), kinetic.getCog(state))));
+			boolean steel = block == KBlocks.STEEL_COGWHEEL || block == KBlocks.LARGE_STEEL_COGWHEEL;
+			var wheel = kinetic.getCog(state) == CogType.SMALL ? steel ? PartModels.STEEL_COGWHEEL : PartModels.COGWHEEL
+				: steel ? PartModels.LARGE_STEEL_COGWHEEL : PartModels.LARGE_COGWHEEL;
+			out.add(wheel, spin(dir, degrees + meshOffset(be.getPos(), dir.getAxis(), kinetic.getCog(state))));
 		} else if (block == KBlocks.MECHANICAL_PUMP) {
 			out.add(PartModels.PUMP_GEAR, spin(dir, degrees + dir.getDirection().offset() * meshOffset(be.getPos(), dir.getAxis(), CogType.SMALL)));
 		} else if (block == KBlocks.FLYWHEEL) {
@@ -144,6 +151,8 @@ public class KineticRenderer<T extends KineticBlockEntity> implements BlockEntit
 			out.add(PartModels.PISTON, new Matrix4f().translate(0, (float) Math.sin(degrees * DEG) * 0.09f, 0));
 		} else if (block == KBlocks.MILLSTONE) {
 			out.add(PartModels.MILLSTONE, spin(Direction.UP, degrees));
+		} else if (block == KBlocks.FLUID_MIXER) {
+			out.add(PartModels.BLENDER, spin(Direction.UP, degrees * 2));
 		} else if (block == KBlocks.CENTRIFUGE) {
 			out.add(PartModels.DRUM, spin(Direction.UP, degrees * 3));
 		} else if (block == KBlocks.SPRINKLER) {

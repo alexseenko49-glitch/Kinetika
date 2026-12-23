@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SA",
+    " S"
+  ],
+  "key": {
+    "S": "kinetika:shaft",
+    "A": "kinetika:bronze_nugget"
+  },
+  "result": {
+    "id": "kinetika:bronze_curved_shaft",
+    "count": 2
+  }
+}

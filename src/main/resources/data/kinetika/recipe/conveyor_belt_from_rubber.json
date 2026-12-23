@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "RRR"
+  ],
+  "key": {
+    "R": "kinetika:rubber"
+  },
+  "result": {
+    "id": "kinetika:conveyor_belt",
+    "count": 3
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "kinetika:coal_dust_block"
+  ],
+  "result": {
+    "id": "kinetika:coal_dust",
+    "count": 9
+  }
+}

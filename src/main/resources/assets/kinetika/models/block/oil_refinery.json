@@ -1,0 +1,291 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "kinetika:block/copper_casing",
+    "oil_refinery_front": "kinetika:block/oil_refinery_front",
+    "oil_refinery_side": "kinetika:block/oil_refinery_side",
+    "copper_port": "kinetika:block/copper_port",
+    "oil_refinery_top": "kinetika:block/oil_refinery_top",
+    "copper_casing": "kinetika:block/copper_casing"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#oil_refinery_front",
+          "cullface": "north"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#oil_refinery_side",
+          "cullface": "south"
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#copper_port",
+          "cullface": "west"
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#copper_port",
+          "cullface": "east"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#oil_refinery_top",
+          "cullface": "up"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#copper_casing",
+          "cullface": "down"
+        }
+      }
+    },
+    {
+      "from": [
+        2,
+        16,
+        9
+      ],
+      "to": [
+        6,
+        23,
+        13
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            10,
+            0,
+            14,
+            7
+          ],
+          "texture": "#oil_refinery_side"
+        },
+        "south": {
+          "uv": [
+            2,
+            0,
+            6,
+            7
+          ],
+          "texture": "#oil_refinery_side"
+        },
+        "west": {
+          "uv": [
+            9,
+            0,
+            13,
+            7
+          ],
+          "texture": "#oil_refinery_side"
+        },
+        "east": {
+          "uv": [
+            3,
+            0,
+            7,
+            7
+          ],
+          "texture": "#oil_refinery_side"
+        },
+        "up": {
+          "uv": [
+            2,
+            9,
+            6,
+            13
+          ],
+          "texture": "#oil_refinery_side"
+        },
+        "down": {
+          "uv": [
+            2,
+            3,
+            6,
+            7
+          ],
+          "texture": "#oil_refinery_side"
+        }
+      }
+    },
+    {
+      "from": [
+        1.5,
+        21,
+        8.5
+      ],
+      "to": [
+        6.5,
+        22.5,
+        13.5
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            9.5,
+            0,
+            14.5,
+            1.5
+          ],
+          "texture": "#copper_casing"
+        },
+        "south": {
+          "uv": [
+            1.5,
+            0,
+            6.5,
+            1.5
+          ],
+          "texture": "#copper_casing"
+        },
+        "west": {
+          "uv": [
+            8.5,
+            0,
+            13.5,
+            1.5
+          ],
+          "texture": "#copper_casing"
+        },
+        "east": {
+          "uv": [
+            2.5,
+            0,
+            7.5,
+            1.5
+          ],
+          "texture": "#copper_casing"
+        },
+        "up": {
+          "uv": [
+            1.5,
+            8.5,
+            6.5,
+            13.5
+          ],
+          "texture": "#copper_casing"
+        },
+        "down": {
+          "uv": [
+            1.5,
+            2.5,
+            6.5,
+            7.5
+          ],
+          "texture": "#copper_casing"
+        }
+      }
+    },
+    {
+      "from": [
+        9,
+        16,
+        3
+      ],
+      "to": [
+        14,
+        19,
+        8
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            2,
+            0,
+            7,
+            3
+          ],
+          "texture": "#copper_casing"
+        },
+        "south": {
+          "uv": [
+            9,
+            0,
+            14,
+            3
+          ],
+          "texture": "#copper_casing"
+        },
+        "west": {
+          "uv": [
+            3,
+            0,
+            8,
+            3
+          ],
+          "texture": "#copper_casing"
+        },
+        "east": {
+          "uv": [
+            8,
+            0,
+            13,
+            3
+          ],
+          "texture": "#copper_casing"
+        },
+        "up": {
+          "uv": [
+            9,
+            3,
+            14,
+            8
+          ],
+          "texture": "#copper_casing"
+        },
+        "down": {
+          "uv": [
+            9,
+            8,
+            14,
+            13
+          ],
+          "texture": "#copper_casing"
+        }
+      }
+    }
+  ]
+}

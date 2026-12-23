@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "TBT",
+    "GCG"
+  ],
+  "key": {
+    "T": "kinetika:tin_sheet",
+    "B": "minecraft:bucket",
+    "G": "kinetika:small_gear",
+    "C": "kinetika:copper_casing"
+  },
+  "result": {
+    "id": "kinetika:carbonator",
+    "count": 1
+  }
+}

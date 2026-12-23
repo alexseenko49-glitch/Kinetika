@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "kinetika:block/asphalt_slab"
+    },
+    "type=top": {
+      "model": "kinetika:block/asphalt_slab_top"
+    },
+    "type=double": {
+      "model": "kinetika:block/asphalt"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": "kinetika:bronze_ingot"
+  },
+  "result": {
+    "id": "kinetika:bronze_bars",
+    "count": 16
+  }
+}

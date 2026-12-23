@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "kinetika:block/factory_brick_slab"
+    },
+    "type=top": {
+      "model": "kinetika:block/factory_brick_slab_top"
+    },
+    "type=double": {
+      "model": "kinetika:block/factory_bricks"
+    }
+  }
+}

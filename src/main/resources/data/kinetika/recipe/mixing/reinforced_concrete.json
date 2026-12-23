@@ -1,0 +1,26 @@
+{
+  "type": "kinetika:mixing",
+  "inputs": [
+    {
+      "ingredient": "minecraft:gravel",
+      "count": 4
+    },
+    {
+      "ingredient": "minecraft:sand",
+      "count": 4
+    },
+    {
+      "ingredient": "kinetika:steel_rod",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:reinforced_concrete",
+      "count": 8
+    }
+  ],
+  "time": 160,
+  "fluid": "minecraft:water",
+  "fluid_amount": 1000
+}

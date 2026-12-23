@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "kinetika:reinforced_concrete",
+  "result": {
+    "id": "kinetika:reinforced_concrete_stairs",
+    "count": 1
+  }
+}

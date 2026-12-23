@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "STS",
+    "TLT",
+    "STS"
+  ],
+  "key": {
+    "S": "kinetika:steel_nugget",
+    "T": "kinetika:tin_nugget",
+    "L": "kinetika:industrial_lamp"
+  },
+  "result": {
+    "id": "kinetika:cool_lamp",
+    "count": 2
+  }
+}

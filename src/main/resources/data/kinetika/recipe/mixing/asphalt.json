@@ -1,0 +1,18 @@
+{
+  "type": "kinetika:mixing",
+  "inputs": [
+    {
+      "ingredient": "minecraft:gravel",
+      "count": 8
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:asphalt",
+      "count": 8
+    }
+  ],
+  "time": 120,
+  "fluid": "kinetika:crude_oil",
+  "fluid_amount": 250
+}

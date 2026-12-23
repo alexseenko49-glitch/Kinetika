@@ -1,6 +1,7 @@
 package com.kinetika.fluid;
 
 import com.kinetika.registry.KBlockEntities;
+import com.kinetika.registry.KBlocks;
 import com.kinetika.util.SyncedBlockEntity;
 import net.fabricmc.fabric.api.transfer.v1.storage.StorageUtil;
 import net.minecraft.block.BlockState;
@@ -8,12 +9,13 @@ import net.minecraft.storage.ReadView;
 import net.minecraft.storage.WriteView;
 import net.minecraft.util.math.BlockPos;
 
-/** Sixteen buckets; stacked tanks drain into the lowest one. */
+/** Sixteen buckets, or 64 in steel; stacked tanks drain into the lowest one. */
 public class TankEntity extends SyncedBlockEntity implements FluidHolder {
-	private final MachineTank tank = new MachineTank(16, this::sync, v -> true);
+	private final MachineTank tank;
 
 	public TankEntity(BlockPos pos, BlockState state) {
 		super(KBlockEntities.TANK, pos, state);
+		tank = new MachineTank(state.isOf(KBlocks.STEEL_FLUID_TANK) ? 64 : 16, this::sync, v -> true);
 	}
 
 	@Override

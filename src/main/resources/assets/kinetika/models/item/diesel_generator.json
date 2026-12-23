@@ -1,0 +1,297 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "kinetika:block/diesel_generator_front",
+    "diesel_generator_front": "kinetika:block/diesel_generator_front",
+    "diesel_generator_side": "kinetika:block/diesel_generator_side",
+    "steel_port": "kinetika:block/steel_port",
+    "diesel_generator_top": "kinetika:block/diesel_generator_top",
+    "steel_casing": "kinetika:block/steel_casing",
+    "steel_block": "kinetika:block/steel_block"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#diesel_generator_front"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#diesel_generator_side"
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#steel_port"
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#steel_port"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#diesel_generator_top"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#steel_casing"
+        }
+      }
+    },
+    {
+      "from": [
+        11,
+        16,
+        10
+      ],
+      "to": [
+        14,
+        22,
+        13
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            2,
+            0,
+            5,
+            6
+          ],
+          "texture": "#steel_block"
+        },
+        "south": {
+          "uv": [
+            11,
+            0,
+            14,
+            6
+          ],
+          "texture": "#steel_block"
+        },
+        "west": {
+          "uv": [
+            10,
+            0,
+            13,
+            6
+          ],
+          "texture": "#steel_block"
+        },
+        "east": {
+          "uv": [
+            3,
+            0,
+            6,
+            6
+          ],
+          "texture": "#steel_block"
+        },
+        "up": {
+          "uv": [
+            11,
+            10,
+            14,
+            13
+          ],
+          "texture": "#steel_block"
+        },
+        "down": {
+          "uv": [
+            11,
+            3,
+            14,
+            6
+          ],
+          "texture": "#steel_block"
+        }
+      }
+    },
+    {
+      "from": [
+        10.5,
+        21,
+        9.5
+      ],
+      "to": [
+        14.5,
+        22.5,
+        13.5
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            1.5,
+            0,
+            5.5,
+            1.5
+          ],
+          "texture": "#steel_casing"
+        },
+        "south": {
+          "uv": [
+            10.5,
+            0,
+            14.5,
+            1.5
+          ],
+          "texture": "#steel_casing"
+        },
+        "west": {
+          "uv": [
+            9.5,
+            0,
+            13.5,
+            1.5
+          ],
+          "texture": "#steel_casing"
+        },
+        "east": {
+          "uv": [
+            2.5,
+            0,
+            6.5,
+            1.5
+          ],
+          "texture": "#steel_casing"
+        },
+        "up": {
+          "uv": [
+            10.5,
+            9.5,
+            14.5,
+            13.5
+          ],
+          "texture": "#steel_casing"
+        },
+        "down": {
+          "uv": [
+            10.5,
+            2.5,
+            14.5,
+            6.5
+          ],
+          "texture": "#steel_casing"
+        }
+      }
+    }
+  ],
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.56,
+        0.56,
+        0.56
+      ]
+    },
+    "ground": {
+      "translation": [
+        0,
+        3,
+        0
+      ],
+      "scale": [
+        0.22400000000000003,
+        0.22400000000000003,
+        0.22400000000000003
+      ]
+    },
+    "fixed": {
+      "scale": [
+        0.44800000000000006,
+        0.44800000000000006,
+        0.44800000000000006
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        75,
+        45,
+        0
+      ],
+      "translation": [
+        0,
+        2.5,
+        0
+      ],
+      "scale": [
+        0.336,
+        0.336,
+        0.336
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        45,
+        0
+      ],
+      "scale": [
+        0.36400000000000005,
+        0.36400000000000005,
+        0.36400000000000005
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        225,
+        0
+      ],
+      "scale": [
+        0.36400000000000005,
+        0.36400000000000005,
+        0.36400000000000005
+      ]
+    }
+  }
+}

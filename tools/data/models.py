@@ -1,6 +1,7 @@
 """Block states, block models, moving part models and item models."""
 import math
 from common import *
+import content11 as v11
 
 SIDES = ("north", "south", "west", "east", "up", "down")
 
@@ -348,6 +349,82 @@ b("steel_catwalk", [box((0, 7, 0), (16, 8, 16), "steel_catwalk")], "steel_catwal
 b("steel_catwalk_top", [box((0, 15, 0), (16, 16, 16), "steel_catwalk")], "steel_catwalk")
 b("steel_catwalk_double", [box((0, 7, 0), (16, 8, 16), "steel_catwalk"), box((0, 15, 0), (16, 16, 16), "steel_catwalk")], "steel_catwalk")
 
+# ---------------------------------------------------------------- version 1.1
+def curved_shaft(sleeve, casing, port):
+    """Hose from the top to the north side: boxes along a quarter circle around the edge between the two."""
+    out = []
+    for i in range(6):
+        t = math.radians(15 + 12 * i)
+        y, z = 16 - 8 * math.sin(t), 8 * math.cos(t)
+        w = 2.9 + 0.02 * (i % 2)
+        out.append(box((8 - w, y - 1.4, z - w), (8 + w, y + 1.4, z + w), sleeve, ("x", math.degrees(t), (8, y, z))))
+    out.append(box((4, 12.2, 4), (12, 14.6, 12), {"up": port, "*": casing}, uv={"up": [0, 0, 16, 16]}))
+    out.append(box((4, 4, 1.4), (12, 12, 3.8), {"north": port, "*": casing}, uv={"north": [0, 0, 16, 16]}))
+    return out
+
+
+for n in ("copper_plating", "tin_tiles", "dark_factory_bricks", "kitchen_tiles", "checkered_tiles", "reinforced_concrete", "asphalt", "steel_truss", "vent_block",
+          "steel_framed_glass", "bronze_grate", "warning_lamp", "cool_lamp", "sugar_block", "coal_dust_block", *(f"painted_plating_{c}" for c in v11.COLORS)):
+    b(n, cube(all=n), n)
+    CUBES.append(n)
+b("flour_sack", cube(side="flour_sack_side", up="flour_sack_top", down="flour_sack_side"), "flour_sack_side")
+b("soda_crate", cube(side="soda_crate_side", up="soda_crate_top", down="soda_crate_side"), "soda_crate_side")
+b("incinerator", cube(side="incinerator_side", up="incinerator_top", down="steel_casing"), "incinerator_side")
+b("steel_fluid_tank", cube(side="steel_tank_side", up="steel_tank_top", down="steel_tank_top"), "steel_tank_top")
+b("jelly_block", cube(all="jelly_block") + [box((3, 3, 3), (13, 13, 13), "jelly_block")], "jelly_block")
+for c, p in (("solar_panel", "tuff"), ("bronze_solar_panel", "bronze"), ("steel_solar_panel", "steel")):
+    b(c, [box((0, 9, 0), (16, 12, 16), {"up": c + "_top", "*": p + "_casing"}), box((3, 0, 3), (13, 2, 13), {"down": p + "_port", "*": p + "_casing"}, uv={"down": [0, 0, 16, 16]}),
+          box((4.5, 2, 4.5), (11.5, 9, 11.5), p + "_casing"), box((2, 7.5, 2), (14, 9, 14), p + "_casing")], p + "_casing")
+b("curved_shaft", curved_shaft("curved_shaft_sleeve", "tuff_casing", "tuff_port"), "tuff_casing")
+b("bronze_curved_shaft", curved_shaft("bronze_curved_shaft_sleeve", "bronze_casing", "bronze_port"), "bronze_casing")
+for n in ("curved_shaft", "bronze_curved_shaft"):
+    b(n + "_flat", along_x(BLOCKS[n][0]), BLOCKS[n][1])
+b("copper_encased_shaft", cube(side="copper_casing", up="copper_port", down="copper_port"), "copper_casing")
+b("steel_encased_shaft", cube(side="steel_casing", up="steel_port", down="steel_port"), "steel_casing")
+b("steel_beam", cube(side="steel_beam_side", up="steel_beam_end", down="steel_beam_end"), "steel_beam_side")
+b("bronze_pillar", cube(side="bronze_pillar_side", up="bronze_pillar_end", down="bronze_pillar_end"), "bronze_pillar_side")
+b("control_panel", cube(side="steel_casing", north="control_panel_front"), "steel_casing")
+_top = lambda a, b_, tex: [box(a, b_, tex)]
+MACHINES11 = {
+    "oil_refinery": ("copper", _top((2, 16, 9), (6, 23, 13), "oil_refinery_side") + _top((1.5, 21, 8.5), (6.5, 22.5, 13.5), "copper_casing") + _top((9, 16, 3), (14, 19, 8), "copper_casing")),
+    "diesel_machine": ("bronze", _top((4, 16, 4), (12, 19, 12), "diesel_machine_side") + _top((6.5, 19, 6.5), (9.5, 20.5, 9.5), "copper_casing")),
+    "diesel_generator": ("steel", _top((11, 16, 10), (14, 22, 13), "steel_block") + _top((10.5, 21, 9.5), (14.5, 22.5, 13.5), "steel_casing")),
+    "carbonator": ("copper", _top((3, 16, 5), (7, 21, 11), "carbonator_side") + _top((9, 16, 6.5), (12, 18.5, 9.5), "bronze_casing")),
+    "industrial_oven": ("steel", _top((11, 16, 11), (14, 19, 14), "steel_casing")),
+    "candy_cooker": ("bronze", frame_walls("bronze_casing", 16, 17.5, 2)),
+    "freezer": ("copper", _top((3, 16, 3), (13, 17.5, 13), "freezer_side")),
+}
+for n, (port, extra) in MACHINES11.items():
+    for s in ("", "_on"):
+        b(n + s, cube(side=n + "_side", north=n + "_front" + s, up=n + "_top", down=port + "_casing", **ports(port + "_port")) + extra, port + "_casing")
+for s in ("", "_on"):
+    b("fluid_mixer" + s, [box((0, 0, 0), (16, 14, 16), {"north": "fluid_mixer_front" + s, "up": "fluid_mixer_top", "down": "copper_casing", "south": "fluid_mixer_side", **ports("copper_port")}, uv=F4)]
+      + frame_walls("copper_casing", 14, 15.5, 2), "copper_casing")
+    b("express_conveyor" + s, conveyor("express_", bool(s)), "express_conveyor_side")
+LIT_HORIZONTAL = [*MACHINES11, "fluid_mixer", "express_conveyor"]
+_steel = {"cogwheel_face": "steel_cogwheel_face", "large_cogwheel_face": "large_steel_cogwheel_face", "cogwheel_teeth": "steel_cogwheel_teeth"}
+for n in ("cogwheel", "large_cogwheel"):
+    elements = json.loads(json.dumps(PARTS[n][0]))
+    for e in elements:
+        for f in e["faces"].values():
+            f["tex"] = _steel.get(f["tex"], f["tex"])
+    PARTS[n.replace("cogwheel", "steel_cogwheel")] = (elements, "steel_cogwheel_teeth")
+PARTS["blender_head"] = ([box((7, 12, 7), (9, 19, 9), "shaft"), box((6, 18.5, 6), (10, 20, 10), "bronze_casing")]
+                         + [box((7.2, 14.4, 3), (8.8, 15.2, 13), "mixer_whisk", ("y", 90 * i)) for i in range(2)], "mixer_whisk")
+b("bronze_catwalk", [box((0, 7, 0), (16, 8, 16), "bronze_catwalk")], "bronze_catwalk")
+b("bronze_catwalk_top", [box((0, 15, 0), (16, 16, 16), "bronze_catwalk")], "bronze_catwalk")
+b("bronze_catwalk_double", BLOCKS["bronze_catwalk"][0] + BLOCKS["bronze_catwalk_top"][0], "bronze_catwalk")
+
+
+def lantern(y):
+    return [box((5, y, 5), (11, y + 1, 11), "bronze_lantern"), box((5.5, y + 1, 5.5), (10.5, y + 6, 10.5), "bronze_lantern_glow"),
+            *[box((x, y + 1, z), (x + 1, y + 6, z + 1), "bronze_lantern") for x in (5, 10) for z in (5, 10)],
+            box((4.5, y + 6, 4.5), (11.5, y + 7, 11.5), "bronze_lantern"), box((6.5, y + 7, 6.5), (9.5, y + 8.5, 9.5), "bronze_lantern")]
+
+
+b("bronze_lantern", lantern(0), "bronze_lantern")
+b("bronze_lantern_hanging", lantern(2) + [box((7.3, 10.5, 7.3), (8.7, 16, 8.7), "bronze_lantern")], "bronze_lantern")
+
 # item icons of blocks whose moving parts belong to the picture: name -> (elements, scale, y offset)
 P = lambda n: moved(PARTS[n][0])
 M = lambda n: moved(BLOCKS[n][0])
@@ -367,18 +444,22 @@ ITEM_MODELS = {
     "mechanical_pump": (M("mechanical_pump") + P("pump_gear"), 0.58), "ejector": (M("ejector") + P("ejector_plate"), 0.625),
     "speed_gauge": (M("speed_gauge") + P("gauge_needle"), 0.625), "stress_gauge": (M("stress_gauge") + P("gauge_needle"), 0.625),
     "auto_fisher": (M("auto_fisher"), 0.45),
+    "steel_cogwheel": (P("shaft") + P("steel_cogwheel"), 0.62), "large_steel_cogwheel": (P("shaft") + P("large_steel_cogwheel"), 0.42),
+    "curved_shaft": (M("curved_shaft"), 0.8), "bronze_curved_shaft": (M("bronze_curved_shaft"), 0.8),
+    "fluid_mixer": (M("fluid_mixer") + P("blender_head"), 0.58), "diesel_generator": (moved(BLOCKS["diesel_generator"][0]), 0.56),
+    "oil_refinery": (moved(BLOCKS["oil_refinery"][0], 0, -2), 0.54), "bronze_lantern": (moved(BLOCKS["bronze_lantern"][0], 0, 3), 1.0),
 }
 
 AXIS = {"y": {}, "x": {"x": 90, "y": 90}, "z": {"x": 90}}
 FACE_UP = {"up": {}, "down": {"x": 180}, "north": {"x": 90}, "south": {"x": 90, "y": 180}, "east": {"x": 90, "y": 90}, "west": {"x": 90, "y": 270}}
 HORIZONTAL = {"north": {}, "east": {"y": 90}, "south": {"y": 180}, "west": {"y": 270}}
-AXIS_BLOCKS = ["gearbox", "encased_shaft", "bronze_encased_shaft", "chain_drive"]
+AXIS_BLOCKS = ["copper_encased_shaft", "steel_encased_shaft", "steel_beam", "bronze_pillar", "gearbox", "encased_shaft", "bronze_encased_shaft", "chain_drive"]
 FACE_BLOCKS = ["overdrive", "reducer", "creative_motor", "mechanical_placer", "mechanical_saw", "mechanical_drill", "mechanical_fan", "mechanical_magnet",
                "blade_rotor", "mechanical_pump", "extractor"]
-HORIZONTAL_BLOCKS = ["speed_gauge", "stress_gauge", "crusher", "mechanical_press", "mechanical_mixer", "mechanical_harvester", "rolling_mill", "auto_fisher",
+HORIZONTAL_BLOCKS = ["control_panel", "speed_gauge", "stress_gauge", "crusher", "mechanical_press", "mechanical_mixer", "mechanical_harvester", "rolling_mill", "auto_fisher",
                      "item_vault", "ejector", "splitter"]
-SIMPLE = CUBES + ["millstone", "centrifuge", "sprinkler", "winding_station", "basin", "depot", "chute", "filter_chute", "fluid_tank"]
-INVISIBLE = {"shaft": "shaft", "cogwheel": "cogwheel_teeth", "large_cogwheel": "cogwheel_teeth", "flywheel": "flywheel_rim", "hand_crank": "crank_handle",
+SIMPLE = CUBES + ["flour_sack", "soda_crate", "incinerator", "steel_fluid_tank", "jelly_block", "solar_panel", "bronze_solar_panel", "steel_solar_panel", "millstone", "centrifuge", "sprinkler", "winding_station", "basin", "depot", "chute", "filter_chute", "fluid_tank"]
+INVISIBLE = {"steel_cogwheel": "steel_cogwheel_teeth", "large_steel_cogwheel": "steel_cogwheel_teeth", "shaft": "shaft", "cogwheel": "cogwheel_teeth", "large_cogwheel": "cogwheel_teeth", "flywheel": "flywheel_rim", "hand_crank": "crank_handle",
              "water_wheel": "water_wheel_planks", "windmill": "crank_handle"}
 
 
@@ -390,11 +471,15 @@ def ref(name, rot=None):
     return {"model": k("block/" + name), **(rot or {})}
 
 
-def stairs_and_slab(base, prefix):
+def stairs_and_slab(base, prefix, stairs=True):
     tex = k("block/" + base)
     for suffix, parent in (("_stairs", "stairs"), ("_stairs_inner", "inner_stairs"), ("_stairs_outer", "outer_stairs"), ("_slab", "slab"), ("_slab_top", "slab_top")):
+        if not stairs and "stairs" in suffix:
+            continue
         write(ASSETS / f"models/block/{prefix}{suffix}.json", {"parent": "minecraft:block/" + parent, "textures": {"bottom": tex, "top": tex, "side": tex}})
     state(prefix + "_slab", {"type=bottom": ref(prefix + "_slab"), "type=top": ref(prefix + "_slab_top"), "type=double": ref(base)})
+    if not stairs:
+        return
     yaw = {"east": 0, "south": 90, "west": 180, "north": 270}
     variants = {}
     for facing, y0 in yaw.items():
@@ -441,15 +526,20 @@ def generate(items):
         if name == "splitter":
             variants |= {"facing=up": ref(name), "facing=down": ref(name)}
         state(name, variants)
-    for name in ("steam_engine", "thermal_engine", "alloy_smelter", "conveyor", "fast_conveyor"):
+    for name in ("steam_engine", "thermal_engine", "alloy_smelter", "conveyor", "fast_conveyor", *LIT_HORIZONTAL):
         state(name, {f"facing={f},lit={l}": ref(name + ("_on" if l == "true" else ""), r) for f, r in HORIZONTAL.items() for l in ("false", "true")})
-    state("steel_catwalk", {"type=bottom": ref("steel_catwalk"), "type=top": ref("steel_catwalk_top"), "type=double": ref("steel_catwalk_double")})
+    for n in ("steel_catwalk", "bronze_catwalk"):
+        state(n, {"type=bottom": ref(n), "type=top": ref(n + "_top"), "type=double": ref(n + "_double")})
     stairs_and_slab("steel_plating", "steel_plating")
     stairs_and_slab("bronze_tiles", "bronze_tile")
     write(ASSETS / "blockstates/fluid_pipe.json", {"multipart": [{"apply": ref("fluid_pipe_core")}] + [
         {"when": {d: "true"}, "apply": ref("fluid_pipe_arm", r)}
         for d, r in {**HORIZONTAL, "up": {"x": 270}, "down": {"x": 90}}.items()]})
-    bars(items)
+    for metal in ("steel", "bronze"):
+        bars(metal + "_bars", metal + "_bars", metal + "_bars")
+    for glass in ("industrial_glass", "framed_bronze_glass"):
+        panes(glass)
+    version11()
 
     for name, (elements, scale) in ITEM_MODELS.items():
         s = [scale] * 3
@@ -460,24 +550,118 @@ def generate(items):
             "firstperson_righthand": {"rotation": [0, 45, 0], "scale": [scale * 0.65] * 3},
             "firstperson_lefthand": {"rotation": [0, 225, 0], "scale": [scale * 0.65] * 3}})
     for name in items["blocks"]:
-        where = "item" if name in ITEM_MODELS or name == "steel_bars" else "block"
-        write(ASSETS / f"items/{name}.json", {"model": {"type": "minecraft:model", "model": k(f"{where}/{name}")}})
-    write(ASSETS / "models/item/steel_bars.json", {"parent": "minecraft:item/generated", "textures": {"layer0": "kinetika:block/steel_bars"}})
+        where = "item" if name in ITEM_MODELS or name in FLAT_ICONS else "block"
+        write(ASSETS / f"items/{name}.json", {"model": {"type": "minecraft:model", "model": k(f"{where}/{BLOCK_ICONS.get(name, name)}")}})
+    for name, texture in FLAT_ICONS.items():
+        write(ASSETS / f"models/item/{name}.json", {"parent": "minecraft:item/generated", "textures": {"layer0": k(texture)}})
     for name in items["items"]:
         parent = "handheld" if name in ("wrench", "clockwork_drill") else "generated"
         write(ASSETS / f"models/item/{name}.json", {"parent": "minecraft:item/" + parent, "textures": {"layer0": k("item/" + name)}})
         write(ASSETS / f"items/{name}.json", {"model": {"type": "minecraft:model", "model": k("item/" + name)}})
 
 
-def bars(items):
-    t = {"bars": "kinetika:block/steel_bars", "edge": "kinetika:block/steel_bars"}
+FLAT_ICONS = {"steel_bars": "block/steel_bars", "bronze_bars": "block/bronze_bars", "industrial_glass_pane": "block/industrial_glass",
+              "framed_bronze_glass_pane": "block/framed_bronze_glass", "steel_ladder": "block/steel_ladder", "steel_door": "item/steel_door", "bronze_door": "item/bronze_door"}
+DIRS = ("east", "north", "south", "west")
+
+
+def bars(name, side, edge):
+    t = {"bars": k("block/" + side), "edge": k("block/" + edge)}
     for part in ("post_ends", "post", "cap", "cap_alt", "side", "side_alt"):
-        write(ASSETS / f"models/block/steel_bars_{part}.json", {"parent": "minecraft:block/template_bars_" + part, "textures": t})
-    dirs = ("east", "north", "south", "west")
-    only = lambda *on: {d: "true" if d in on else "false" for d in dirs}
-    parts = [{"apply": ref("steel_bars_post_ends")}, {"apply": ref("steel_bars_post"), "when": only()},
-             {"apply": ref("steel_bars_cap"), "when": only("north")}, {"apply": ref("steel_bars_cap", {"y": 90}), "when": only("east")},
-             {"apply": ref("steel_bars_cap_alt"), "when": only("south")}, {"apply": ref("steel_bars_cap_alt", {"y": 90}), "when": only("west")},
-             {"apply": ref("steel_bars_side"), "when": {"north": "true"}}, {"apply": ref("steel_bars_side", {"y": 90}), "when": {"east": "true"}},
-             {"apply": ref("steel_bars_side_alt"), "when": {"south": "true"}}, {"apply": ref("steel_bars_side_alt", {"y": 90}), "when": {"west": "true"}}]
-    write(ASSETS / "blockstates/steel_bars.json", {"multipart": parts})
+        write(ASSETS / f"models/block/{name}_{part}.json", {"parent": "minecraft:block/template_bars_" + part, "textures": t})
+    only = lambda *on: {d: "true" if d in on else "false" for d in DIRS}
+    p = lambda part, rot=None: ref(f"{name}_{part}", rot)
+    parts = [{"apply": p("post_ends")}, {"apply": p("post"), "when": only()},
+             {"apply": p("cap"), "when": only("north")}, {"apply": p("cap", {"y": 90}), "when": only("east")},
+             {"apply": p("cap_alt"), "when": only("south")}, {"apply": p("cap_alt", {"y": 90}), "when": only("west")},
+             {"apply": p("side"), "when": {"north": "true"}}, {"apply": p("side", {"y": 90}), "when": {"east": "true"}},
+             {"apply": p("side_alt"), "when": {"south": "true"}}, {"apply": p("side_alt", {"y": 90}), "when": {"west": "true"}}]
+    write(ASSETS / f"blockstates/{name}.json", {"multipart": parts})
+
+
+def panes(glass):
+    name = glass + "_pane"
+    t = {"pane": k("block/" + glass), "edge": k(f"block/{name}_top")}
+    for part in ("post", "side", "side_alt", "noside", "noside_alt"):
+        write(ASSETS / f"models/block/{name}_{part}.json", {"parent": "minecraft:block/template_glass_pane_" + part, "textures": t})
+    p = lambda part, rot=None: ref(f"{name}_{part}", rot)
+    yes = {"north": p("side"), "east": p("side", {"y": 90}), "south": p("side_alt"), "west": p("side_alt", {"y": 90})}
+    no = {"north": p("noside"), "east": p("noside_alt"), "south": p("noside_alt", {"y": 90}), "west": p("noside", {"y": 270})}
+    write(ASSETS / f"blockstates/{name}.json", {"multipart": [{"apply": p("post")}] + [{"apply": m, "when": {d: "true"}} for d, m in yes.items()]
+                                                + [{"apply": m, "when": {d: "false"}} for d, m in no.items()]})
+
+
+def derived(name, parent, **textures):
+    write(ASSETS / f"models/block/{name}.json", {"parent": "minecraft:block/" + parent, "textures": {t: k("block/" + v) for t, v in textures.items()}})
+
+
+def door(name):
+    variants = {}
+    for half in ("bottom", "top"):
+        for shape in ("left", "left_open", "right", "right_open"):
+            derived(f"{name}_{half}_{shape}", f"door_{half}_{shape}", bottom=name + "_bottom", top=name + "_top")
+    for facing, y in (("east", 0), ("south", 90), ("west", 180), ("north", 270)):
+        for half in ("lower", "upper"):
+            for hinge in ("left", "right"):
+                for is_open in (False, True):
+                    turn = (y + (0 if not is_open else 90 if hinge == "left" else 270)) % 360
+                    variants[f"facing={facing},half={half},hinge={hinge},open={str(is_open).lower()}"] = ref(
+                        f"{name}_{'bottom' if half == 'lower' else 'top'}_{hinge}{'_open' if is_open else ''}", {"y": turn} if turn else None)
+    state(name, variants)
+
+
+def trapdoor(name):
+    for part in ("bottom", "top", "open"):
+        derived(f"{name}_{part}", f"template_orientable_trapdoor_{part}", texture=name)
+    variants = {}
+    for facing, y in (("north", 0), ("east", 90), ("south", 180), ("west", 270)):
+        for half in ("bottom", "top"):
+            variants[f"facing={facing},half={half},open=false"] = ref(f"{name}_{half}", {"y": y} if y else None)
+            rot = ({"x": 180, "y": (y + 180) % 360} if half == "top" else {"y": y})
+            variants[f"facing={facing},half={half},open=true"] = ref(f"{name}_open", {a: v for a, v in rot.items() if v})
+    state(name, variants)
+
+
+def wall(name, texture):
+    for part, parent in (("post", "template_wall_post"), ("side", "template_wall_side"), ("side_tall", "template_wall_side_tall"), ("inventory", "wall_inventory")):
+        derived(f"{name}_{part}", parent, wall=texture)
+    parts = [{"apply": ref(name + "_post"), "when": {"up": "true"}}]
+    for d, r in HORIZONTAL.items():
+        for height, part in (("low", "side"), ("tall", "side_tall")):
+            parts.append({"apply": ref(f"{name}_{part}", {**r, "uvlock": True}), "when": {d: height}})
+    write(ASSETS / f"blockstates/{name}.json", {"multipart": parts})
+
+
+def fence(name, texture):
+    for part in ("post", "side", "inventory"):
+        derived(f"{name}_{part}", "fence_" + part, texture=texture)
+    write(ASSETS / f"blockstates/{name}.json", {"multipart": [{"apply": ref(name + "_post")}] + [
+        {"apply": ref(name + "_side", {**r, "uvlock": True}), "when": {d: "true"}} for d, r in HORIZONTAL.items()]})
+
+
+BLOCK_ICONS = {"factory_brick_wall": "factory_brick_wall_inventory", "dark_factory_brick_wall": "dark_factory_brick_wall_inventory", "steel_railing": "steel_railing_inventory",
+               "steel_trapdoor": "steel_trapdoor_bottom", "bronze_trapdoor": "bronze_trapdoor_bottom"}
+FLUIDS = ("crude_oil", "refined_oil", "diesel")
+
+
+def version11():
+    bends = {"up_north": {}, "up_east": {"y": 90}, "up_south": {"y": 180}, "up_west": {"y": 270}, "down_north": {"x": 90}, "down_east": {"x": 90, "y": 90},
+             "down_south": {"x": 90, "y": 180}, "down_west": {"x": 90, "y": 270}}
+    flat = {"north_east": {}, "south_east": {"y": 90}, "south_west": {"y": 180}, "north_west": {"y": 270}}
+    for n in ("curved_shaft", "bronze_curved_shaft"):
+        state(n, {f"bend={b_}": ref(n, r) for b_, r in bends.items()} | {f"bend={b_}": ref(n + "_flat", r) for b_, r in flat.items()})
+    for base, prefix in (("copper_plating", "copper_plating"), ("tin_tiles", "tin_tile"), ("hazard_block", "hazard"), ("factory_bricks", "factory_brick"), ("dark_factory_bricks", "dark_factory_brick"),
+                         ("kitchen_tiles", "kitchen_tile"), ("reinforced_concrete", "reinforced_concrete"), ("asphalt", "asphalt")):
+        stairs_and_slab(base, prefix, base != "asphalt")
+    wall("factory_brick_wall", "factory_bricks")
+    wall("dark_factory_brick_wall", "dark_factory_bricks")
+    fence("steel_railing", "steel_railing")
+    for metal in ("steel", "bronze"):
+        door(metal + "_door")
+        trapdoor(metal + "_trapdoor")
+    derived("steel_ladder", "ladder", texture="steel_ladder", particle="steel_ladder")
+    state("steel_ladder", {f"facing={f}": ref("steel_ladder", r) for f, r in HORIZONTAL.items()})
+    state("bronze_lantern", {"hanging=false": ref("bronze_lantern"), "hanging=true": ref("bronze_lantern_hanging")})
+    for f in FLUIDS:
+        write(ASSETS / f"models/block/{f}.json", {"textures": {"particle": k(f"block/{f}_still")}})
+        state(f, {"": ref(f)})

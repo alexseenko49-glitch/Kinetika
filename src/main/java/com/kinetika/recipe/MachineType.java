@@ -15,7 +15,7 @@ import java.util.Locale;
 
 /** Every kind of machine recipe. JSON recipes use {@code "type": "kinetika:<name>"}. */
 public enum MachineType {
-	MILLING, CRUSHING, PRESSING, MIXING, SAWING, CENTRIFUGING, WASHING, ROLLING, ALLOYING;
+	MILLING, CRUSHING, PRESSING, MIXING, SAWING, CENTRIFUGING, WASHING, ROLLING, ALLOYING, BLENDING, CARBONATING, BAKING, COOKING, FREEZING;
 
 	public final RecipeType<MachineRecipe> recipeType = new RecipeType<>() {
 		@Override

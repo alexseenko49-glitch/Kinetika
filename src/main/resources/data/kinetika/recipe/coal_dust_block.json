@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": "kinetika:coal_dust"
+  },
+  "result": {
+    "id": "kinetika:coal_dust_block",
+    "count": 1
+  }
+}

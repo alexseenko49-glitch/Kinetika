@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "kinetika:block/tin_tile_slab"
+    },
+    "type=top": {
+      "model": "kinetika:block/tin_tile_slab_top"
+    },
+    "type=double": {
+      "model": "kinetika:block/tin_tiles"
+    }
+  }
+}

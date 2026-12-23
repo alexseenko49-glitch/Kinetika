@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "kinetika:block/tin_tiles",
+    "top": "kinetika:block/tin_tiles",
+    "side": "kinetika:block/tin_tiles"
+  }
+}

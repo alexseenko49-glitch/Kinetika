@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "kinetika:jelly_block"
+  ],
+  "result": {
+    "id": "kinetika:jelly",
+    "count": 9
+  }
+}

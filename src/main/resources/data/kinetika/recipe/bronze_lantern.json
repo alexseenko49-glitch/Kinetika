@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "NNN",
+    "NTN",
+    "NNN"
+  ],
+  "key": {
+    "N": "kinetika:bronze_nugget",
+    "T": "minecraft:torch"
+  },
+  "result": {
+    "id": "kinetika:bronze_lantern",
+    "count": 1
+  }
+}

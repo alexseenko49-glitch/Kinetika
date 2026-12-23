@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "kinetika:factory_bricks",
+  "result": {
+    "id": "kinetika:factory_brick_slab",
+    "count": 2
+  }
+}

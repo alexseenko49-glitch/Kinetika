@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "#  ",
+    "## ",
+    "###"
+  ],
+  "key": {
+    "#": "kinetika:tin_tiles"
+  },
+  "result": {
+    "id": "kinetika:tin_tile_stairs",
+    "count": 4
+  }
+}

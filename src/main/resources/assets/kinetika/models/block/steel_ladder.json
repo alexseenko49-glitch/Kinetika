@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/ladder",
+  "textures": {
+    "texture": "kinetika:block/steel_ladder",
+    "particle": "kinetika:block/steel_ladder"
+  }
+}

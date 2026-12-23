@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "kinetika:block/copper_plating_slab"
+    },
+    "type=top": {
+      "model": "kinetika:block/copper_plating_slab_top"
+    },
+    "type=double": {
+      "model": "kinetika:block/copper_plating"
+    }
+  }
+}

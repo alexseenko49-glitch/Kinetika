@@ -1,0 +1,18 @@
+{
+  "type": "kinetika:mixing",
+  "inputs": [
+    {
+      "ingredient": "kinetika:coal_dust",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:plastic",
+      "count": 2
+    }
+  ],
+  "time": 100,
+  "fluid": "kinetika:refined_oil",
+  "fluid_amount": 250
+}

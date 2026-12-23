@@ -1,0 +1,27 @@
+{
+  "parent": "kinetika:hand_crank",
+  "display": {
+    "icon": {
+      "id": "kinetika:solar_panel"
+    },
+    "title": {
+      "translate": "advancements.kinetika.solar.title"
+    },
+    "description": {
+      "translate": "advancements.kinetika.solar.description"
+    },
+    "frame": "task"
+  },
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:solar_panel"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "B",
+    "M",
+    "K"
+  ],
+  "key": {
+    "B": "kinetika:burger_bun",
+    "M": "minecraft:cooked_beef",
+    "K": "kinetika:cheese"
+  },
+  "result": {
+    "id": "kinetika:burger",
+    "count": 1
+  }
+}

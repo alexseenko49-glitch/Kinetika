@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###"
+  ],
+  "key": {
+    "#": "kinetika:asphalt"
+  },
+  "result": {
+    "id": "kinetika:asphalt_slab",
+    "count": 6
+  }
+}

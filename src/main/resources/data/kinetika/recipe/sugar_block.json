@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": "minecraft:sugar"
+  },
+  "result": {
+    "id": "kinetika:sugar_block",
+    "count": 1
+  }
+}

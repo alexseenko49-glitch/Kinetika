@@ -1,0 +1,16 @@
+{
+  "type": "kinetika:cooking",
+  "inputs": [
+    {
+      "ingredient": "minecraft:sugar",
+      "count": 4
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:caramel",
+      "count": 4
+    }
+  ],
+  "time": 120
+}

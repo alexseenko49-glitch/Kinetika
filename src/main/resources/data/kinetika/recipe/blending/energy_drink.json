@@ -1,0 +1,32 @@
+{
+  "type": "kinetika:blending",
+  "inputs": [
+    {
+      "ingredient": "kinetika:carbonated_water",
+      "count": 1
+    },
+    {
+      "ingredient": "minecraft:sugar",
+      "count": 2
+    },
+    {
+      "ingredient": "minecraft:glowstone_dust",
+      "count": 1
+    },
+    {
+      "ingredient": "minecraft:redstone",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:energy_drink",
+      "count": 1
+    },
+    {
+      "id": "minecraft:glass_bottle",
+      "count": 1
+    }
+  ],
+  "time": 120
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "kinetika:block/dark_factory_bricks",
+    "top": "kinetika:block/dark_factory_bricks",
+    "side": "kinetika:block/dark_factory_bricks"
+  }
+}

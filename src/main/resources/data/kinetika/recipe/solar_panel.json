@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CCC",
+    "WTW",
+    " S "
+  ],
+  "key": {
+    "C": "kinetika:solar_cell",
+    "W": "kinetika:copper_wire",
+    "T": "kinetika:tuff_casing",
+    "S": "kinetika:shaft"
+  },
+  "result": {
+    "id": "kinetika:solar_panel",
+    "count": 1
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "kinetika:alloying",
+  "inputs": [
+    {
+      "ingredient": "minecraft:sand",
+      "count": 2
+    },
+    {
+      "ingredient": "kinetika:coal_dust",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:silicon",
+      "count": 1
+    }
+  ],
+  "time": 160
+}

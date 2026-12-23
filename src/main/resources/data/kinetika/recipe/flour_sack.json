@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": "kinetika:wheat_flour"
+  },
+  "result": {
+    "id": "kinetika:flour_sack",
+    "count": 1
+  }
+}

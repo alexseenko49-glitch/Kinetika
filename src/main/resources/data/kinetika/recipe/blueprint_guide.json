@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:paper",
+    "minecraft:paper",
+    "minecraft:blue_dye",
+    "kinetika:tuff_alloy"
+  ],
+  "result": {
+    "id": "kinetika:blueprint_guide",
+    "count": 1
+  }
+}

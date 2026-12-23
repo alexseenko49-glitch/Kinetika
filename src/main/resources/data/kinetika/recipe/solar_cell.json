@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "GGG",
+    "SSS",
+    "WWW"
+  ],
+  "key": {
+    "G": "minecraft:glass",
+    "S": "kinetika:silicon",
+    "W": "kinetika:copper_wire"
+  },
+  "result": {
+    "id": "kinetika:solar_cell",
+    "count": 2
+  }
+}

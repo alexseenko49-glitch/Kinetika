@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BUB",
+    "GCG"
+  ],
+  "key": {
+    "B": "kinetika:bronze_sheet",
+    "U": "minecraft:cauldron",
+    "G": "kinetika:small_gear",
+    "C": "kinetika:bronze_casing"
+  },
+  "result": {
+    "id": "kinetika:candy_cooker",
+    "count": 1
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CBC",
+    "CPC",
+    " S "
+  ],
+  "key": {
+    "C": "kinetika:solar_cell",
+    "B": "kinetika:circuit_board",
+    "P": "kinetika:bronze_solar_panel",
+    "S": "kinetika:steel_casing"
+  },
+  "result": {
+    "id": "kinetika:steel_solar_panel",
+    "count": 1
+  }
+}

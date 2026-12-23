@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "TQT",
+    "QTQ",
+    "TQT"
+  ],
+  "key": {
+    "T": "minecraft:white_terracotta",
+    "Q": "minecraft:quartz"
+  },
+  "result": {
+    "id": "kinetika:kitchen_tiles",
+    "count": 8
+  }
+}

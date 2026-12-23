@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "#  ",
+    "## ",
+    "###"
+  ],
+  "key": {
+    "#": "kinetika:factory_bricks"
+  },
+  "result": {
+    "id": "kinetika:factory_brick_stairs",
+    "count": 4
+  }
+}

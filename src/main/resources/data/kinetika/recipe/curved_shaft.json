@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SA",
+    " S"
+  ],
+  "key": {
+    "S": "kinetika:shaft",
+    "A": "kinetika:tuff_alloy"
+  },
+  "result": {
+    "id": "kinetika:curved_shaft",
+    "count": 2
+  }
+}

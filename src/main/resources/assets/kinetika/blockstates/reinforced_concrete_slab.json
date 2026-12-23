@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "kinetika:block/reinforced_concrete_slab"
+    },
+    "type=top": {
+      "model": "kinetika:block/reinforced_concrete_slab_top"
+    },
+    "type=double": {
+      "model": "kinetika:block/reinforced_concrete"
+    }
+  }
+}

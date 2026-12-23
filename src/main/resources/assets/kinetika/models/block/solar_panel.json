@@ -1,0 +1,288 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "kinetika:block/tuff_casing",
+    "tuff_casing": "kinetika:block/tuff_casing",
+    "solar_panel_top": "kinetika:block/solar_panel_top",
+    "tuff_port": "kinetika:block/tuff_port"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        9,
+        0
+      ],
+      "to": [
+        16,
+        12,
+        16
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            4,
+            16,
+            7
+          ],
+          "texture": "#tuff_casing",
+          "cullface": "north"
+        },
+        "south": {
+          "uv": [
+            0,
+            4,
+            16,
+            7
+          ],
+          "texture": "#tuff_casing",
+          "cullface": "south"
+        },
+        "west": {
+          "uv": [
+            0,
+            4,
+            16,
+            7
+          ],
+          "texture": "#tuff_casing",
+          "cullface": "west"
+        },
+        "east": {
+          "uv": [
+            0,
+            4,
+            16,
+            7
+          ],
+          "texture": "#tuff_casing",
+          "cullface": "east"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#solar_panel_top"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#tuff_casing"
+        }
+      }
+    },
+    {
+      "from": [
+        3,
+        0,
+        3
+      ],
+      "to": [
+        13,
+        2,
+        13
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            3,
+            14,
+            13,
+            16
+          ],
+          "texture": "#tuff_casing"
+        },
+        "south": {
+          "uv": [
+            3,
+            14,
+            13,
+            16
+          ],
+          "texture": "#tuff_casing"
+        },
+        "west": {
+          "uv": [
+            3,
+            14,
+            13,
+            16
+          ],
+          "texture": "#tuff_casing"
+        },
+        "east": {
+          "uv": [
+            3,
+            14,
+            13,
+            16
+          ],
+          "texture": "#tuff_casing"
+        },
+        "up": {
+          "uv": [
+            3,
+            3,
+            13,
+            13
+          ],
+          "texture": "#tuff_casing"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#tuff_port",
+          "cullface": "down"
+        }
+      }
+    },
+    {
+      "from": [
+        4.5,
+        2,
+        4.5
+      ],
+      "to": [
+        11.5,
+        9,
+        11.5
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            4.5,
+            7,
+            11.5,
+            14
+          ],
+          "texture": "#tuff_casing"
+        },
+        "south": {
+          "uv": [
+            4.5,
+            7,
+            11.5,
+            14
+          ],
+          "texture": "#tuff_casing"
+        },
+        "west": {
+          "uv": [
+            4.5,
+            7,
+            11.5,
+            14
+          ],
+          "texture": "#tuff_casing"
+        },
+        "east": {
+          "uv": [
+            4.5,
+            7,
+            11.5,
+            14
+          ],
+          "texture": "#tuff_casing"
+        },
+        "up": {
+          "uv": [
+            4.5,
+            4.5,
+            11.5,
+            11.5
+          ],
+          "texture": "#tuff_casing"
+        },
+        "down": {
+          "uv": [
+            4.5,
+            4.5,
+            11.5,
+            11.5
+          ],
+          "texture": "#tuff_casing"
+        }
+      }
+    },
+    {
+      "from": [
+        2,
+        7.5,
+        2
+      ],
+      "to": [
+        14,
+        9,
+        14
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            2,
+            7,
+            14,
+            8.5
+          ],
+          "texture": "#tuff_casing"
+        },
+        "south": {
+          "uv": [
+            2,
+            7,
+            14,
+            8.5
+          ],
+          "texture": "#tuff_casing"
+        },
+        "west": {
+          "uv": [
+            2,
+            7,
+            14,
+            8.5
+          ],
+          "texture": "#tuff_casing"
+        },
+        "east": {
+          "uv": [
+            2,
+            7,
+            14,
+            8.5
+          ],
+          "texture": "#tuff_casing"
+        },
+        "up": {
+          "uv": [
+            2,
+            2,
+            14,
+            14
+          ],
+          "texture": "#tuff_casing"
+        },
+        "down": {
+          "uv": [
+            2,
+            2,
+            14,
+            14
+          ],
+          "texture": "#tuff_casing"
+        }
+      }
+    }
+  ]
+}

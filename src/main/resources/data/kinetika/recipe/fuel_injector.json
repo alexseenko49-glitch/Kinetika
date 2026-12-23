@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " N ",
+    "SBS",
+    " N "
+  ],
+  "key": {
+    "N": "kinetika:bronze_nugget",
+    "S": "kinetika:steel_nugget",
+    "B": "kinetika:bronze_sheet"
+  },
+  "result": {
+    "id": "kinetika:fuel_injector",
+    "count": 2
+  }
+}

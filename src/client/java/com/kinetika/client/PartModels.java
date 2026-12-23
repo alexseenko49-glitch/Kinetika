@@ -18,6 +18,9 @@ public final class PartModels {
 	public static final ExtraModelKey<BlockStateModel> SHAFT_STUB = part("shaft_stub");
 	public static final ExtraModelKey<BlockStateModel> COGWHEEL = part("cogwheel");
 	public static final ExtraModelKey<BlockStateModel> LARGE_COGWHEEL = part("large_cogwheel");
+	public static final ExtraModelKey<BlockStateModel> STEEL_COGWHEEL = part("steel_cogwheel");
+	public static final ExtraModelKey<BlockStateModel> LARGE_STEEL_COGWHEEL = part("large_steel_cogwheel");
+	public static final ExtraModelKey<BlockStateModel> BLENDER = part("blender_head");
 	public static final ExtraModelKey<BlockStateModel> FLYWHEEL = part("flywheel");
 	public static final ExtraModelKey<BlockStateModel> NEEDLE = part("gauge_needle");
 	public static final ExtraModelKey<BlockStateModel> CRANK = part("hand_crank");

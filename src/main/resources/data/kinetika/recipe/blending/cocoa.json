@@ -1,0 +1,28 @@
+{
+  "type": "kinetika:blending",
+  "inputs": [
+    {
+      "ingredient": "minecraft:milk_bucket",
+      "count": 1
+    },
+    {
+      "ingredient": "minecraft:cocoa_beans",
+      "count": 2
+    },
+    {
+      "ingredient": "minecraft:glass_bottle",
+      "count": 3
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:cocoa",
+      "count": 3
+    },
+    {
+      "id": "minecraft:bucket",
+      "count": 1
+    }
+  ],
+  "time": 120
+}

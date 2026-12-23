@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PIP",
+    "KCK",
+    "GFG"
+  ],
+  "key": {
+    "P": "kinetika:engine_piston",
+    "I": "kinetika:fuel_injector",
+    "K": "kinetika:copper_coil",
+    "C": "kinetika:steel_casing",
+    "G": "kinetika:steel_gear",
+    "F": "kinetika:flywheel"
+  },
+  "result": {
+    "id": "kinetika:diesel_generator",
+    "count": 1
+  }
+}

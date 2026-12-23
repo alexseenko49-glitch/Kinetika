@@ -1,0 +1,16 @@
+{
+  "type": "kinetika:cooking",
+  "inputs": [
+    {
+      "ingredient": "minecraft:bone",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:gelatin",
+      "count": 2
+    }
+  ],
+  "time": 100
+}

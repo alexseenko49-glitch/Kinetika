@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "kinetika:block/bronze_catwalk"
+    },
+    "type=top": {
+      "model": "kinetika:block/bronze_catwalk_top"
+    },
+    "type=double": {
+      "model": "kinetika:block/bronze_catwalk_double"
+    }
+  }
+}

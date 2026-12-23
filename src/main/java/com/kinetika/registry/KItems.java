@@ -1,19 +1,28 @@
 package com.kinetika.registry;
 
 import com.kinetika.Kinetika;
+import com.kinetika.item.BlueprintGuideItem;
 import com.kinetika.item.ClockworkDrillItem;
 import com.kinetika.item.ItemFilterItem;
 import com.kinetika.item.WrenchItem;
 import net.fabricmc.fabric.api.registry.FuelRegistryEvents;
 import net.minecraft.block.Block;
 import net.minecraft.component.DataComponentTypes;
+import net.minecraft.component.type.ConsumableComponents;
 import net.minecraft.component.type.FoodComponent;
 import net.minecraft.component.type.ToolComponent;
+import net.minecraft.entity.effect.StatusEffect;
+import net.minecraft.entity.effect.StatusEffectInstance;
+import net.minecraft.entity.effect.StatusEffects;
+import net.minecraft.item.BucketItem;
 import net.minecraft.item.Item;
+import net.minecraft.item.Items;
+import net.minecraft.item.consume.ApplyEffectsConsumeEffect;
 import net.minecraft.registry.Registries;
 import net.minecraft.registry.Registry;
 import net.minecraft.registry.RegistryKey;
 import net.minecraft.registry.RegistryKeys;
+import net.minecraft.registry.entry.RegistryEntry;
 import net.minecraft.registry.tag.BlockTags;
 import net.minecraft.registry.tag.TagKey;
 import net.minecraft.util.Identifier;
@@ -79,7 +88,86 @@ public final class KItems {
 	public static final Item ITEM_FILTER = register("item_filter", ItemFilterItem::new, new Item.Settings().maxCount(16).component(KComponents.FILTER_ITEMS, List.of()));
 	public static final Item MACHINE_OIL = register("machine_oil", Item::new, new Item.Settings().maxCount(16));
 
+	// ---- oil
+	public static final Item CRUDE_OIL_BUCKET = register("crude_oil_bucket", s -> new BucketItem(KFluids.CRUDE_OIL.still, s), bucket());
+	public static final Item REFINED_OIL_BUCKET = register("refined_oil_bucket", s -> new BucketItem(KFluids.REFINED_OIL.still, s), bucket());
+	public static final Item DIESEL_BUCKET = register("diesel_bucket", s -> new BucketItem(KFluids.DIESEL.still, s), bucket());
+	public static final Item CANISTER = register("canister", Item::new, new Item.Settings().maxCount(16));
+	public static final Item DIESEL_CANISTER = register("diesel_canister", Item::new, new Item.Settings().maxCount(16));
+
+	// ---- guide and parts
+	public static final Item BLUEPRINT_GUIDE = register("blueprint_guide", BlueprintGuideItem::new, new Item.Settings().maxCount(1));
+	public static final Item SILICON = register("silicon");
+	public static final Item SOLAR_CELL = register("solar_cell");
+	public static final Item CIRCUIT_BOARD = register("circuit_board");
+	public static final Item COPPER_COIL = register("copper_coil");
+	public static final Item FUEL_INJECTOR = register("fuel_injector");
+	public static final Item RUBBER = register("rubber");
+	public static final Item PLASTIC = register("plastic");
+
+	// ---- drinks; the glass comes back
+	public static final Item CARBONATED_WATER = drink("carbonated_water", 0, 0);
+	public static final Item SWEET_SODA = drink("sweet_soda", 4, 0.3f, effect(StatusEffects.SPEED, 60, 0));
+	public static final Item APPLE_JUICE = drink("apple_juice", 5, 0.4f);
+	public static final Item BERRY_JUICE = drink("berry_juice", 4, 0.4f);
+	public static final Item MELON_JUICE = drink("melon_juice", 4, 0.4f);
+	public static final Item CARROT_JUICE = drink("carrot_juice", 4, 0.6f, effect(StatusEffects.NIGHT_VISION, 30, 0));
+	public static final Item BERRY_SODA = drink("berry_soda", 4, 0.3f, effect(StatusEffects.JUMP_BOOST, 60, 0));
+	public static final Item HONEY_SODA = drink("honey_soda", 5, 0.3f, effect(StatusEffects.REGENERATION, 6, 0));
+	public static final Item ENERGY_DRINK = register("energy_drink", Item::new, drinkable(2, 0.1f, effect(StatusEffects.SPEED, 90, 1), effect(StatusEffects.HASTE, 90, 0)));
+	public static final Item COCOA = drink("cocoa", 6, 0.6f, effect(StatusEffects.RESISTANCE, 30, 0));
+	public static final Item MILKSHAKE = drink("milkshake", 6, 0.6f);
+
+	// ---- sweets and dishes
+	public static final Item GELATIN = register("gelatin");
+	public static final Item JELLY = food("jelly", 3, 0.4f);
+	public static final Item CARAMEL = food("caramel", 2, 0.3f);
+	public static final Item COCOA_POWDER = register("cocoa_powder");
+	public static final Item CHOCOLATE_BAR = food("chocolate_bar", 5, 0.6f);
+	public static final Item MARSHMALLOW = food("marshmallow", 2, 0.3f);
+	public static final Item LOLLIPOP = food("lollipop", 3, 0.2f);
+	public static final Item ICE_CREAM = food("ice_cream", 5, 0.4f);
+	public static final Item CHOCOLATE_ICE_CREAM = food("chocolate_ice_cream", 7, 0.5f);
+	public static final Item BERRY_ICE_CREAM = food("berry_ice_cream", 7, 0.4f);
+	public static final Item CHEESE = food("cheese", 4, 0.8f);
+	public static final Item DONUT = food("donut", 6, 0.5f);
+	public static final Item CROISSANT = food("croissant", 6, 0.7f);
+	public static final Item WAFFLE = food("waffle", 6, 0.6f);
+	public static final Item PANCAKES = food("pancakes", 8, 0.6f);
+	public static final Item BURGER_BUN = food("burger_bun", 4, 0.6f);
+	public static final Item BURGER = food("burger", 14, 0.9f);
+	public static final Item FRENCH_FRIES = food("french_fries", 6, 0.6f);
+	public static final Item PIZZA = food("pizza", 9, 0.8f);
+
 	private KItems() {
+	}
+
+	private static Item.Settings bucket() {
+		return new Item.Settings().maxCount(1).recipeRemainder(Items.BUCKET);
+	}
+
+	private static StatusEffectInstance effect(RegistryEntry<StatusEffect> effect, int seconds, int amplifier) {
+		return new StatusEffectInstance(effect, seconds * 20, amplifier);
+	}
+
+	private static FoodComponent.Builder nutrition(int nutrition, float saturation) {
+		return new FoodComponent.Builder().nutrition(nutrition).saturationModifier(saturation);
+	}
+
+	private static Item food(String name, int nutrition, float saturation) {
+		return register(name, Item::new, new Item.Settings().food(nutrition(nutrition, saturation).build()));
+	}
+
+	private static Item.Settings drinkable(int nutrition, float saturation, StatusEffectInstance... effects) {
+		var consumable = ConsumableComponents.drink();
+		if (effects.length > 0) {
+			consumable.consumeEffect(new ApplyEffectsConsumeEffect(List.of(effects)));
+		}
+		return new Item.Settings().maxCount(16).food(nutrition(nutrition, saturation).alwaysEdible().build(), consumable.build());
+	}
+
+	private static Item drink(String name, int nutrition, float saturation, StatusEffectInstance... effects) {
+		return register(name, Item::new, drinkable(nutrition, saturation, effects).useRemainder(Items.GLASS_BOTTLE));
 	}
 
 	private static Item register(String name) {
@@ -94,6 +182,9 @@ public final class KItems {
 	}
 
 	public static void init() {
-		FuelRegistryEvents.BUILD.register((builder, context) -> builder.add(COAL_DUST, 1600));
+		FuelRegistryEvents.BUILD.register((builder, context) -> {
+			builder.add(COAL_DUST, 1600);
+			builder.add(KBlocks.COAL_DUST_BLOCK, 16000);
+		});
 	}
 }

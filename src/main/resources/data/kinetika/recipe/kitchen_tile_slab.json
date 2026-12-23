@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###"
+  ],
+  "key": {
+    "#": "kinetika:kitchen_tiles"
+  },
+  "result": {
+    "id": "kinetika:kitchen_tile_slab",
+    "count": 6
+  }
+}

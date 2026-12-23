@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SSS",
+    "SSS",
+    "PPP"
+  ],
+  "key": {
+    "S": "kinetika:sweet_soda",
+    "P": "#minecraft:planks"
+  },
+  "result": {
+    "id": "kinetika:soda_crate",
+    "count": 1
+  }
+}

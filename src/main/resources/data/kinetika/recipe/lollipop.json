@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "RC",
+    "S "
+  ],
+  "key": {
+    "R": "minecraft:red_dye",
+    "C": "kinetika:caramel",
+    "S": "minecraft:stick"
+  },
+  "result": {
+    "id": "kinetika:lollipop",
+    "count": 1
+  }
+}

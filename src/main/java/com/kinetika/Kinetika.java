@@ -1,5 +1,6 @@
 package com.kinetika;
 
+import com.kinetika.item.BlueprintGuideItem;
 import com.kinetika.item.ClockworkDrillItem;
 import com.kinetika.kinetic.KineticSolver;
 import com.kinetika.registry.*;
@@ -22,11 +23,13 @@ public class Kinetika implements ModInitializer {
 		KRecipes.init();
 		KBlocks.init();
 		KItems.init();
+		KFluids.init();
 		KBlockEntities.init();
 		KItemGroup.init();
 		KWorldGen.init();
 		KineticSolver.init();
 		ClockworkDrillItem.registerEvents();
+		BlueprintGuideItem.registerEvents();
 		LOGGER.info("Kinetika: {} blocks, {} items", KBlocks.ALL.size(), KItems.ALL.size());
 	}
 }

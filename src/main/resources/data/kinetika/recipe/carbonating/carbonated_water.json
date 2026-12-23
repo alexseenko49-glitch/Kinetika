@@ -1,0 +1,24 @@
+{
+  "type": "kinetika:carbonating",
+  "inputs": [
+    {
+      "ingredient": {
+        "fabric:type": "fabric:components",
+        "base": "minecraft:potion",
+        "components": {
+          "minecraft:potion_contents": {
+            "potion": "minecraft:water"
+          }
+        }
+      },
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:carbonated_water",
+      "count": 1
+    }
+  ],
+  "time": 60
+}

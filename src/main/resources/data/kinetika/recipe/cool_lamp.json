@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SPS",
+    "PLP",
+    "SPS"
+  ],
+  "key": {
+    "S": "kinetika:steel_nugget",
+    "P": "kinetika:plastic",
+    "L": "minecraft:sea_lantern"
+  },
+  "result": {
+    "id": "kinetika:cool_lamp",
+    "count": 4
+  }
+}

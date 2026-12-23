@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "IBI",
+    "SCS",
+    "ILI"
+  ],
+  "key": {
+    "I": "kinetika:iron_sheet",
+    "B": "kinetika:steel_bars",
+    "S": "kinetika:steel_nugget",
+    "C": "kinetika:steel_casing",
+    "L": "minecraft:lava_bucket"
+  },
+  "result": {
+    "id": "kinetika:incinerator",
+    "count": 1
+  }
+}

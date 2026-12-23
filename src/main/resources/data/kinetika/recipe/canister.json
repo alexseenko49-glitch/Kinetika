@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " N ",
+    "SDS",
+    "SSS"
+  ],
+  "key": {
+    "S": "kinetika:iron_sheet",
+    "N": "kinetika:steel_nugget",
+    "D": "minecraft:red_dye"
+  },
+  "result": {
+    "id": "kinetika:canister",
+    "count": 1
+  }
+}

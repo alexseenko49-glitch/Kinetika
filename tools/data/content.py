@@ -166,3 +166,14 @@ ADVANCEMENTS = {
  "precision": ("steel", "precision_mechanism", "precision_mechanism", "goal", "Like Clockwork", "Craft a precision mechanism", "Как часы", "Создайте точный механизм"),
  "clockwork_drill": ("precision", "clockwork_drill", "clockwork_drill", "challenge", "Boring Work", "Craft the clockwork drill", "Бурная деятельность", "Создайте заводной бур"),
 }
+
+# ---------------------------------------------------------------- version 1.1
+import content11 as v11
+for _name, (_en, _ru) in v11.EXTRA.items():
+    _table = BLOCKS if _name in BLOCKS else ITEMS
+    assert _table[_name][2] is None, _name
+    _table[_name] = (*_table[_name][:2], _en, _ru)
+BLOCKS |= v11.BLOCKS
+ITEMS |= v11.ITEMS
+OTHER |= v11.OTHER
+ADVANCEMENTS |= v11.ADVANCEMENTS

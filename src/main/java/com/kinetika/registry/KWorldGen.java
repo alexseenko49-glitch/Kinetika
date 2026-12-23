@@ -14,5 +14,7 @@ public final class KWorldGen {
 	public static void init() {
 		BiomeModifications.addFeature(BiomeSelectors.foundInOverworld(), GenerationStep.Feature.UNDERGROUND_ORES,
 			RegistryKey.of(RegistryKeys.PLACED_FEATURE, Kinetika.id("ore_tin")));
+		BiomeModifications.addFeature(BiomeSelectors.foundInOverworld(), GenerationStep.Feature.LAKES,
+			RegistryKey.of(RegistryKeys.PLACED_FEATURE, Kinetika.id("oil_lake")));
 	}
 }

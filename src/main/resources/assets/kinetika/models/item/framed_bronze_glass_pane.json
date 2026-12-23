@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "kinetika:block/framed_bronze_glass"
+  }
+}

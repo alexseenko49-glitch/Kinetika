@@ -1,6 +1,14 @@
 {
   "values": [
     "kinetika:steel_plating_slab",
-    "kinetika:bronze_tile_slab"
+    "kinetika:bronze_tile_slab",
+    "kinetika:copper_plating_slab",
+    "kinetika:tin_tile_slab",
+    "kinetika:hazard_slab",
+    "kinetika:factory_brick_slab",
+    "kinetika:dark_factory_brick_slab",
+    "kinetika:kitchen_tile_slab",
+    "kinetika:reinforced_concrete_slab",
+    "kinetika:asphalt_slab"
   ]
 }

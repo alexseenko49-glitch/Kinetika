@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "R R",
+    " S ",
+    "R R"
+  ],
+  "key": {
+    "R": "kinetika:steel_rod",
+    "S": "kinetika:steel_sheet"
+  },
+  "result": {
+    "id": "kinetika:steel_truss",
+    "count": 8
+  }
+}

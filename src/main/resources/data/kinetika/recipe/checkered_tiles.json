@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "KB",
+    "BK"
+  ],
+  "key": {
+    "K": "kinetika:kitchen_tiles",
+    "B": "minecraft:polished_blackstone"
+  },
+  "result": {
+    "id": "kinetika:checkered_tiles",
+    "count": 4
+  }
+}

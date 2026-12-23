@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "bottom": "kinetika:block/copper_plating",
+    "top": "kinetika:block/copper_plating",
+    "side": "kinetika:block/copper_plating"
+  }
+}

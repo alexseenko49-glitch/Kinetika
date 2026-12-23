@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SSS",
+    "BBB",
+    "SSS"
+  ],
+  "key": {
+    "S": "kinetika:steel_sheet",
+    "B": "kinetika:steel_bars"
+  },
+  "result": {
+    "id": "kinetika:vent_block",
+    "count": 6
+  }
+}

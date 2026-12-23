@@ -1,0 +1,27 @@
+{
+  "parent": "kinetika:bronze",
+  "display": {
+    "icon": {
+      "id": "kinetika:crude_oil_bucket"
+    },
+    "title": {
+      "translate": "advancements.kinetika.crude_oil.title"
+    },
+    "description": {
+      "translate": "advancements.kinetika.crude_oil.description"
+    },
+    "frame": "goal"
+  },
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:crude_oil_bucket"
+          }
+        ]
+      }
+    }
+  }
+}

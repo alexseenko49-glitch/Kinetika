@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "#  ",
+    "## ",
+    "###"
+  ],
+  "key": {
+    "#": "kinetika:hazard_block"
+  },
+  "result": {
+    "id": "kinetika:hazard_stairs",
+    "count": 4
+  }
+}

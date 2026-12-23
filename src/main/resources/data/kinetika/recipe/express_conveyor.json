@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CCC",
+    "RGR",
+    "CCC"
+  ],
+  "key": {
+    "C": "kinetika:fast_conveyor",
+    "R": "kinetika:rubber",
+    "G": "kinetika:steel_gear"
+  },
+  "result": {
+    "id": "kinetika:express_conveyor",
+    "count": 6
+  }
+}

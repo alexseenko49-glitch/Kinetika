@@ -1,0 +1,16 @@
+{
+  "type": "kinetika:freezing",
+  "inputs": [
+    {
+      "ingredient": "minecraft:ice",
+      "count": 4
+    }
+  ],
+  "outputs": [
+    {
+      "id": "minecraft:packed_ice",
+      "count": 1
+    }
+  ],
+  "time": 120
+}

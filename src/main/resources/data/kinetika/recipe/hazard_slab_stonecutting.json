@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "kinetika:hazard_block",
+  "result": {
+    "id": "kinetika:hazard_slab",
+    "count": 2
+  }
+}

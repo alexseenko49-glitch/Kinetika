@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "kinetika:burger_bun",
+    "minecraft:cooked_beef",
+    "kinetika:cheese",
+    "minecraft:dried_kelp"
+  ],
+  "result": {
+    "id": "kinetika:burger",
+    "count": 2
+  }
+}

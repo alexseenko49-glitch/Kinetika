@@ -1,5 +1,6 @@
 """Crafting, smelting and machine recipes."""
 from common import *
+import content11 as v11
 
 MC = "minecraft:"
 LOGS = "#minecraft:logs"
@@ -25,14 +26,14 @@ def smelt(result, ingredient, xp=0.5, blasting=True, kinds=None):
         add(f"{kind}/{result.split(':')[-1]}_from_{ingredient.split(':')[-1]}", {"type": MC + kind, "category": "misc", "ingredient": k(ingredient), "result": {"id": k(result)}, "experience": xp, "cookingtime": time})
 
 
-def machine(kind, name, inputs, outputs, time=100, water=0):
+def machine(kind, name, inputs, outputs, time=100, water=0, fluid="minecraft:water"):
     """inputs / outputs: 'item', ('item', count) and for outputs ('item', count, chance)"""
     ins = [i if isinstance(i, tuple) else (i, 1) for i in inputs]
     outs = [o if isinstance(o, tuple) else (o, 1) for o in outputs]
-    r = {"type": k(kind), "inputs": [{"ingredient": k(i), "count": c} for i, c in ins],
+    r = {"type": k(kind), "inputs": [{"ingredient": i if isinstance(i, dict) else k(i), "count": c} for i, c in ins],
          "outputs": [{"id": k(o[0]), "count": o[1]} | ({"chance": o[2]} if len(o) > 2 else {}) for o in outs], "time": time}
     if water:
-        r |= {"fluid": "minecraft:water", "fluid_amount": water}
+        r |= {"fluid": k(fluid), "fluid_amount": water}
     add(f"{kind}/{name}", r)
 
 
@@ -250,3 +251,131 @@ for wood, tag in WOODS:
     machine("sawing", wood + "_planks", [tag], [(f"{MC}{wood}_planks", 6)], 60)
 machine("sawing", "bamboo_planks", ["#minecraft:bamboo_blocks"], [(MC + "bamboo_planks", 3)], 60)
 machine("sawing", "sticks", [PLANKS], [(MC + "stick", 3)], 30)
+
+# ================================================================ version 1.1
+WATER_BOTTLE = {"fabric:type": "fabric:components", "base": MC + "potion", "components": {MC + "potion_contents": {"potion": MC + "water"}}}
+EGG = "#minecraft:eggs"
+BOTTLE, SUGAR, BUCKET, MILK, BERRY = MC + "glass_bottle", MC + "sugar", MC + "bucket", MC + "milk_bucket", MC + "sweet_berries"
+
+# ---- parts
+smelt("silicon", MC + "quartz", 0.3)
+machine("alloying", "silicon", [(MC + "sand", 2), ("coal_dust", 1)], [("silicon", 1)], 160)
+shaped("solar_cell", ["GGG", "SSS", "WWW"], 2, G=MC + "glass", S="silicon", W="copper_wire")
+shaped("circuit_board", ["WRW", "SGS"], W="copper_wire", R=MC + "redstone", S="silicon", G="gold_sheet")
+shaped("copper_coil", ["WWW", "WNW", "WWW"], 2, W="copper_wire", N=MC + "iron_nugget")
+shaped("fuel_injector", [" N ", "SBS", " N "], 2, N="bronze_nugget", S="steel_nugget", B="bronze_sheet")
+machine("mixing", "rubber", [("coal_dust", 1)], [("rubber", 2)], 100, 250, "crude_oil")
+machine("mixing", "plastic", [("coal_dust", 1)], [("plastic", 2)], 100, 250, "refined_oil")
+shaped("conveyor_belt", ["RRR"], 3, name="conveyor_belt_from_rubber", R="rubber")
+shaped("canister", [" N ", "SDS", "SSS"], S="iron_sheet", N="steel_nugget", D=MC + "red_dye")
+shapeless("blueprint_guide", [MC + "paper", MC + "paper", MC + "blue_dye", "tuff_alloy"])
+
+# ---- transmission and energy
+shapeless("steel_cogwheel", ["shaft", "steel_nugget", "steel_nugget", "steel_nugget"])
+shapeless("large_steel_cogwheel", ["shaft", "steel_sheet", "steel_sheet"])
+shaped("curved_shaft", ["SA", " S"], 2, S="shaft", A="tuff_alloy")
+shaped("bronze_curved_shaft", ["SA", " S"], 2, S="shaft", A="bronze_nugget")
+shapeless("copper_encased_shaft", ["shaft", "copper_casing"])
+shapeless("steel_encased_shaft", ["shaft", "steel_casing"])
+shaped("solar_panel", ["CCC", "WTW", " S "], C="solar_cell", W="copper_wire", T="tuff_casing", S="shaft")
+shaped("bronze_solar_panel", ["CCC", "CPC", " B "], C="solar_cell", P="solar_panel", B="bronze_casing")
+shaped("steel_solar_panel", ["CBC", "CPC", " S "], C="solar_cell", B="circuit_board", P="bronze_solar_panel", S="steel_casing")
+shaped("oil_refinery", ["PTP", "ICI", "GFG"], P="fluid_pipe", T="fluid_tank", I="fuel_injector", C="copper_casing", G="bronze_gear", F=MC + "furnace")
+shaped("diesel_machine", ["PTP", "ICI", "GKG"], P="fluid_pipe", T="fluid_tank", I="fuel_injector", C="bronze_casing", G="steel_gear", K="copper_coil")
+shaped("diesel_generator", ["PIP", "KCK", "GFG"], P="engine_piston", I="fuel_injector", K="copper_coil", C="steel_casing", G="steel_gear", F="flywheel")
+shaped("steel_fluid_tank", ["SGS", "GTG", "SGS"], S="steel_sheet", G=MC + "glass", T="fluid_tank")
+shaped("express_conveyor", ["CCC", "RGR", "CCC"], 6, C="fast_conveyor", R="rubber", G="steel_gear")
+shaped("incinerator", ["IBI", "SCS", "ILI"], I="iron_sheet", B="steel_bars", S="steel_nugget", C="steel_casing", L=MC + "lava_bucket")
+
+# ---- kitchen machines
+shaped("fluid_mixer", [" P ", "GCG", " K "], P="propeller", G=MC + "glass", C="copper_casing", K="copper_coil")
+shaped("carbonator", ["TBT", "GCG"], T="tin_sheet", B=MC + "bucket", G="small_gear", C="copper_casing")
+shaped("industrial_oven", ["SBS", "KCK"], S="iron_sheet", B=MC + "smoker", K="copper_coil", C="steel_casing")
+shaped("candy_cooker", ["BUB", "GCG"], B="bronze_sheet", U=MC + "cauldron", G="small_gear", C="bronze_casing")
+shaped("freezer", ["TIT", "KCK"], T="tin_sheet", I=MC + "packed_ice", K="circuit_board", C="copper_casing")
+
+# ---- drinks and food
+machine("carbonating", "carbonated_water", [WATER_BOTTLE], [("carbonated_water", 1)], 60)
+machine("blending", "sweet_soda", [("carbonated_water", 1), (SUGAR, 1), (MC + "black_dye", 2), ("jelly", 1)], [("sweet_soda", 1)], 100)
+machine("blending", "apple_juice", [(MC + "apple", 2), (BOTTLE, 1)], [("apple_juice", 1)], 80)
+machine("blending", "berry_juice", [(BERRY, 4), (BOTTLE, 1)], [("berry_juice", 1)], 80, 250)
+machine("blending", "melon_juice", [(MC + "melon_slice", 4), (BOTTLE, 1)], [("melon_juice", 1)], 80)
+machine("blending", "carrot_juice", [(MC + "carrot", 3), (BOTTLE, 1)], [("carrot_juice", 1)], 80, 250)
+machine("blending", "berry_soda", [("carbonated_water", 1), (SUGAR, 1), (BERRY, 3)], [("berry_soda", 1)], 100)
+machine("blending", "honey_soda", [("carbonated_water", 1), (MC + "honey_bottle", 1)], [("honey_soda", 1), (BOTTLE, 1)], 100)
+machine("blending", "energy_drink", [("carbonated_water", 1), (SUGAR, 2), (MC + "glowstone_dust", 1), (MC + "redstone", 1)], [("energy_drink", 1), (BOTTLE, 1)], 120)
+machine("blending", "cocoa", [(MILK, 1), (MC + "cocoa_beans", 2), (BOTTLE, 3)], [("cocoa", 3), (BUCKET, 1)], 120)
+machine("blending", "milkshake", [(MILK, 1), ("ice_cream", 1), (BOTTLE, 3)], [("milkshake", 3), (BUCKET, 1)], 120)
+machine("milling", "cocoa_beans", [MC + "cocoa_beans"], [("cocoa_powder", 2)], 50)
+machine("cooking", "gelatin", [(MC + "bone", 1)], [("gelatin", 2)], 100)
+machine("cooking", "jelly", [("gelatin", 1), (SUGAR, 1), (BERRY, 1)], [("jelly", 2)], 120)
+machine("cooking", "caramel", [(SUGAR, 4)], [("caramel", 4)], 120)
+machine("cooking", "marshmallow", [("gelatin", 1), (SUGAR, 2)], [("marshmallow", 3)], 120)
+machine("cooking", "chocolate_bar", [("cocoa_powder", 2), (SUGAR, 1), (MILK, 1)], [("chocolate_bar", 4), (BUCKET, 1)], 160)
+machine("cooking", "cheese", [(MILK, 1)], [("cheese", 3), (BUCKET, 1)], 160)
+shaped("lollipop", ["RC", "S "], R=MC + "red_dye", C="caramel", S=MC + "stick")
+machine("freezing", "ice_cream", [(MILK, 1), (SUGAR, 1), (MC + "snowball", 2)], [("ice_cream", 3), (BUCKET, 1)], 160)
+machine("freezing", "chocolate_ice_cream", [(MILK, 1), (SUGAR, 1), (MC + "snowball", 2), ("cocoa_powder", 1)], [("chocolate_ice_cream", 3), (BUCKET, 1)], 160)
+machine("freezing", "berry_ice_cream", [(MILK, 1), (SUGAR, 1), (MC + "snowball", 2), (BERRY, 2)], [("berry_ice_cream", 3), (BUCKET, 1)], 160)
+machine("freezing", "ice", [(MC + "snow_block", 1)], [(MC + "ice", 1)], 80)
+machine("freezing", "packed_ice", [(MC + "ice", 4)], [(MC + "packed_ice", 1)], 120)
+machine("baking", "bread", [("dough", 1)], [(MC + "bread", 1)], 80)
+machine("baking", "burger_bun", [("dough", 1), (MC + "wheat_seeds", 1)], [("burger_bun", 1)], 100)
+machine("baking", "donut", [("dough", 1), (SUGAR, 1), (BERRY, 1)], [("donut", 2)], 100)
+machine("baking", "croissant", [("dough", 2), (EGG, 1)], [("croissant", 3)], 100)
+machine("baking", "waffle", [("wheat_flour", 2), (EGG, 1), (SUGAR, 1)], [("waffle", 3)], 100)
+machine("baking", "pancakes", [("wheat_flour", 3), (EGG, 1), (MILK, 1)], [("pancakes", 3), (BUCKET, 1)], 120)
+machine("baking", "french_fries", [(MC + "potato", 2)], [("french_fries", 2)], 80)
+machine("baking", "pizza", [("dough", 1), ("cheese", 1), (MC + "beetroot", 1)], [("pizza", 3)], 140)
+shaped("burger", ["B", "M", "K"], B="burger_bun", M=MC + "cooked_beef", K="cheese", name="burger_plain")
+shapeless("burger", ["burger_bun", MC + "cooked_beef", "cheese", MC + "dried_kelp"], 2)
+
+# ---- decoration
+def cut(result, base, count):
+    add(f"{result}_stonecutting", {"type": MC + "stonecutting", "ingredient": k(base), "result": {"id": k(result), "count": count}})
+
+
+shaped("copper_plating", ["SS", "SS"], 8, S="copper_sheet")
+shaped("tin_tiles", ["SS", "SS"], 8, S="tin_sheet")
+shaped("dark_factory_bricks", ["BBB", "BCB", "BBB"], 8, B="factory_bricks", C="coal_dust")
+shaped("kitchen_tiles", ["TQT", "QTQ", "TQT"], 8, T=MC + "white_terracotta", Q=MC + "quartz")
+shaped("checkered_tiles", ["KB", "BK"], 4, K="kitchen_tiles", B=MC + "polished_blackstone")
+machine("mixing", "reinforced_concrete", [(MC + "gravel", 4), (MC + "sand", 4), ("steel_rod", 1)], [("reinforced_concrete", 8)], 160, 1000)
+machine("mixing", "asphalt", [(MC + "gravel", 8)], [("asphalt", 8)], 120, 250, "crude_oil")
+for prefix, base in {"copper_plating": "copper_plating", "tin_tile": "tin_tiles", "hazard": "hazard_block", "factory_brick": "factory_bricks", "dark_factory_brick": "dark_factory_bricks",
+                     "kitchen_tile": "kitchen_tiles", "reinforced_concrete": "reinforced_concrete"}.items():
+    shaped(prefix + "_stairs", ["#  ", "## ", "###"], 4, **{"#": base})
+    shaped(prefix + "_slab", ["###"], 6, **{"#": base})
+    cut(prefix + "_stairs", base, 1)
+    cut(prefix + "_slab", base, 2)
+shaped("asphalt_slab", ["###"], 6, **{"#": "asphalt"})
+for b in ("factory_brick", "dark_factory_brick"):
+    shaped(b + "_wall", ["###", "###"], 6, **{"#": b + "s"})
+    cut(b + "_wall", b + "s", 1)
+shaped("steel_beam", ["S", "R", "S"], 6, S="steel_sheet", R="steel_rod")
+shaped("steel_truss", ["R R", " S ", "R R"], 8, R="steel_rod", S="steel_sheet")
+shaped("bronze_pillar", ["#", "#"], 2, **{"#": "bronze_tiles"})
+shaped("vent_block", ["SSS", "BBB", "SSS"], 6, S="steel_sheet", B="steel_bars")
+shaped("control_panel", ["SPS", "RCR", "SPS"], 4, S="steel_sheet", P="plastic", R=MC + "redstone", C="circuit_board")
+shaped("steel_framed_glass", ["GSG", "SGS", "GSG"], 5, G=MC + "glass", S="steel_nugget")
+for g in ("industrial_glass", "framed_bronze_glass"):
+    shaped(g + "_pane", ["###", "###"], 16, **{"#": g})
+shaped("bronze_grate", [" S ", "S S", " S "], 4, S="bronze_sheet")
+shaped("bronze_catwalk", ["BBB"], 6, B="bronze_grate")
+shaped("bronze_bars", ["###", "###"], 16, **{"#": "bronze_ingot"})
+shaped("steel_ladder", ["R R", "RRR", "R R"], 12, R="steel_rod")
+shaped("steel_railing", ["RSR", "R R"], 8, R="steel_rod", S="steel_nugget")
+for m in ("steel", "bronze"):
+    shaped(m + "_door", ["SS", "SS", "SS"], 3, S=m + "_sheet")
+    shaped(m + "_trapdoor", ["SSS", "SSS"], 4, S=m + "_sheet")
+shaped("warning_lamp", ["SRS", "RLR", "SRS"], 4, S="steel_nugget", R=MC + "red_dye", L="industrial_lamp")
+shaped("cool_lamp", ["SPS", "PLP", "SPS"], 4, S="steel_nugget", P="plastic", L=MC + "sea_lantern")
+shaped("cool_lamp", ["STS", "TLT", "STS"], 2, name="cool_lamp_from_tin", S="steel_nugget", T="tin_nugget", L="industrial_lamp")
+shaped("bronze_lantern", ["NNN", "NTN", "NNN"], N="bronze_nugget", T=MC + "torch")
+for whole, part, back in (("jelly_block", "jelly", True), ("sugar_block", MC + "sugar", True), ("flour_sack", "wheat_flour", True), ("coal_dust_block", "coal_dust", True)):
+    shaped(whole, ["###"] * 3, **{"#": part})
+    shapeless(part, [whole], 9, name=part.split(":")[-1] + "_from_block")
+shaped("soda_crate", ["SSS", "SSS", "PPP"], S="sweet_soda", P=PLANKS)
+shapeless("sweet_soda", ["soda_crate"], 6, name="sweet_soda_from_crate")
+for c in v11.COLORS:
+    shaped("painted_plating_" + c, ["###", "#D#", "###"], 8, D=f"{MC}{c}_dye", **{"#": "steel_plating"})

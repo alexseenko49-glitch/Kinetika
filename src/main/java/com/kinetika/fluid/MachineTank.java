@@ -62,6 +62,20 @@ public class MachineTank extends SingleVariantStorage<FluidVariant> {
 		}
 	}
 
+	/** The machine itself makes fluid. */
+	public void fillInternal(FluidVariant made, long added) {
+		long before = amount * 32 / capacity;
+		variant = made;
+		amount = Math.min(capacity, amount + added);
+		if (before != amount * 32 / capacity) {
+			onChange.run();
+		}
+	}
+
+	public long getCapacity() {
+		return capacity;
+	}
+
 	public void read(ReadView view) {
 		variant = view.read("Fluid", FluidVariant.CODEC).orElse(FluidVariant.blank());
 		amount = view.getLong("FluidAmount", 0);

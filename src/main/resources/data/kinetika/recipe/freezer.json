@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "TIT",
+    "KCK"
+  ],
+  "key": {
+    "T": "kinetika:tin_sheet",
+    "I": "minecraft:packed_ice",
+    "K": "kinetika:circuit_board",
+    "C": "kinetika:copper_casing"
+  },
+  "result": {
+    "id": "kinetika:freezer",
+    "count": 1
+  }
+}

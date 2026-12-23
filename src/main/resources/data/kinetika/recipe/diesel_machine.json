@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PTP",
+    "ICI",
+    "GKG"
+  ],
+  "key": {
+    "P": "kinetika:fluid_pipe",
+    "T": "kinetika:fluid_tank",
+    "I": "kinetika:fuel_injector",
+    "C": "kinetika:bronze_casing",
+    "G": "kinetika:steel_gear",
+    "K": "kinetika:copper_coil"
+  },
+  "result": {
+    "id": "kinetika:diesel_machine",
+    "count": 1
+  }
+}

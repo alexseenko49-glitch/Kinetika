@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "kinetika:kitchen_tiles",
+  "result": {
+    "id": "kinetika:kitchen_tile_stairs",
+    "count": 1
+  }
+}

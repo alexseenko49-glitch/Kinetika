@@ -1,0 +1,20 @@
+{
+  "type": "kinetika:blending",
+  "inputs": [
+    {
+      "ingredient": "minecraft:apple",
+      "count": 2
+    },
+    {
+      "ingredient": "minecraft:glass_bottle",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:apple_juice",
+      "count": 1
+    }
+  ],
+  "time": 80
+}

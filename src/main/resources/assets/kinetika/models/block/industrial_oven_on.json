@@ -1,0 +1,155 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "kinetika:block/steel_casing",
+    "industrial_oven_front_on": "kinetika:block/industrial_oven_front_on",
+    "industrial_oven_side": "kinetika:block/industrial_oven_side",
+    "steel_port": "kinetika:block/steel_port",
+    "industrial_oven_top": "kinetika:block/industrial_oven_top",
+    "steel_casing": "kinetika:block/steel_casing"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#industrial_oven_front_on",
+          "cullface": "north"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#industrial_oven_side",
+          "cullface": "south"
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#steel_port",
+          "cullface": "west"
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#steel_port",
+          "cullface": "east"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#industrial_oven_top",
+          "cullface": "up"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#steel_casing",
+          "cullface": "down"
+        }
+      }
+    },
+    {
+      "from": [
+        11,
+        16,
+        11
+      ],
+      "to": [
+        14,
+        19,
+        14
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            2,
+            0,
+            5,
+            3
+          ],
+          "texture": "#steel_casing"
+        },
+        "south": {
+          "uv": [
+            11,
+            0,
+            14,
+            3
+          ],
+          "texture": "#steel_casing"
+        },
+        "west": {
+          "uv": [
+            11,
+            0,
+            14,
+            3
+          ],
+          "texture": "#steel_casing"
+        },
+        "east": {
+          "uv": [
+            2,
+            0,
+            5,
+            3
+          ],
+          "texture": "#steel_casing"
+        },
+        "up": {
+          "uv": [
+            11,
+            11,
+            14,
+            14
+          ],
+          "texture": "#steel_casing"
+        },
+        "down": {
+          "uv": [
+            11,
+            2,
+            14,
+            5
+          ],
+          "texture": "#steel_casing"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "type": "kinetika:baking",
+  "inputs": [
+    {
+      "ingredient": "kinetika:wheat_flour",
+      "count": 2
+    },
+    {
+      "ingredient": "#minecraft:eggs",
+      "count": 1
+    },
+    {
+      "ingredient": "minecraft:sugar",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:waffle",
+      "count": 3
+    }
+  ],
+  "time": 100
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SRS",
+    "RLR",
+    "SRS"
+  ],
+  "key": {
+    "S": "kinetika:steel_nugget",
+    "R": "minecraft:red_dye",
+    "L": "kinetika:industrial_lamp"
+  },
+  "result": {
+    "id": "kinetika:warning_lamp",
+    "count": 4
+  }
+}

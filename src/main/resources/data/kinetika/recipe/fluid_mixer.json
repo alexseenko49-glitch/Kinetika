@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " P ",
+    "GCG",
+    " K "
+  ],
+  "key": {
+    "P": "kinetika:propeller",
+    "G": "minecraft:glass",
+    "C": "kinetika:copper_casing",
+    "K": "kinetika:copper_coil"
+  },
+  "result": {
+    "id": "kinetika:fluid_mixer",
+    "count": 1
+  }
+}

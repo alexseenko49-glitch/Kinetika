@@ -1,0 +1,224 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "kinetika:block/copper_casing",
+    "carbonator_front_on": "kinetika:block/carbonator_front_on",
+    "carbonator_side": "kinetika:block/carbonator_side",
+    "copper_port": "kinetika:block/copper_port",
+    "carbonator_top": "kinetika:block/carbonator_top",
+    "copper_casing": "kinetika:block/copper_casing",
+    "bronze_casing": "kinetika:block/bronze_casing"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#carbonator_front_on",
+          "cullface": "north"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#carbonator_side",
+          "cullface": "south"
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#copper_port",
+          "cullface": "west"
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#copper_port",
+          "cullface": "east"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#carbonator_top",
+          "cullface": "up"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#copper_casing",
+          "cullface": "down"
+        }
+      }
+    },
+    {
+      "from": [
+        3,
+        16,
+        5
+      ],
+      "to": [
+        7,
+        21,
+        11
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            9,
+            0,
+            13,
+            5
+          ],
+          "texture": "#carbonator_side"
+        },
+        "south": {
+          "uv": [
+            3,
+            0,
+            7,
+            5
+          ],
+          "texture": "#carbonator_side"
+        },
+        "west": {
+          "uv": [
+            5,
+            0,
+            11,
+            5
+          ],
+          "texture": "#carbonator_side"
+        },
+        "east": {
+          "uv": [
+            5,
+            0,
+            11,
+            5
+          ],
+          "texture": "#carbonator_side"
+        },
+        "up": {
+          "uv": [
+            3,
+            5,
+            7,
+            11
+          ],
+          "texture": "#carbonator_side"
+        },
+        "down": {
+          "uv": [
+            3,
+            5,
+            7,
+            11
+          ],
+          "texture": "#carbonator_side"
+        }
+      }
+    },
+    {
+      "from": [
+        9,
+        16,
+        6.5
+      ],
+      "to": [
+        12,
+        18.5,
+        9.5
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            4,
+            0,
+            7,
+            2.5
+          ],
+          "texture": "#bronze_casing"
+        },
+        "south": {
+          "uv": [
+            9,
+            0,
+            12,
+            2.5
+          ],
+          "texture": "#bronze_casing"
+        },
+        "west": {
+          "uv": [
+            6.5,
+            0,
+            9.5,
+            2.5
+          ],
+          "texture": "#bronze_casing"
+        },
+        "east": {
+          "uv": [
+            6.5,
+            0,
+            9.5,
+            2.5
+          ],
+          "texture": "#bronze_casing"
+        },
+        "up": {
+          "uv": [
+            9,
+            6.5,
+            12,
+            9.5
+          ],
+          "texture": "#bronze_casing"
+        },
+        "down": {
+          "uv": [
+            9,
+            6.5,
+            12,
+            9.5
+          ],
+          "texture": "#bronze_casing"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "type": "kinetika:cooking",
+  "inputs": [
+    {
+      "ingredient": "kinetika:gelatin",
+      "count": 1
+    },
+    {
+      "ingredient": "minecraft:sugar",
+      "count": 1
+    },
+    {
+      "ingredient": "minecraft:sweet_berries",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:jelly",
+      "count": 2
+    }
+  ],
+  "time": 120
+}

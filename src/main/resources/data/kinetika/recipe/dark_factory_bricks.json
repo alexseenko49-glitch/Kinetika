@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BBB",
+    "BCB",
+    "BBB"
+  ],
+  "key": {
+    "B": "kinetika:factory_bricks",
+    "C": "kinetika:coal_dust"
+  },
+  "result": {
+    "id": "kinetika:dark_factory_bricks",
+    "count": 8
+  }
+}

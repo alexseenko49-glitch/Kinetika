@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "WWW",
+    "WNW",
+    "WWW"
+  ],
+  "key": {
+    "W": "kinetika:copper_wire",
+    "N": "minecraft:iron_nugget"
+  },
+  "result": {
+    "id": "kinetika:copper_coil",
+    "count": 2
+  }
+}

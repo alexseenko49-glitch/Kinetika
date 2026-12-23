@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "#D#",
+    "###"
+  ],
+  "key": {
+    "D": "minecraft:magenta_dye",
+    "#": "kinetika:steel_plating"
+  },
+  "result": {
+    "id": "kinetika:painted_plating_magenta",
+    "count": 8
+  }
+}

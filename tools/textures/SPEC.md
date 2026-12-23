@@ -94,3 +94,54 @@ bronze_blend (two-tone powder), machine_oil (small oil can)
 Tools (handheld, grip bottom-left, head top-right): wrench, clockwork_drill (hand drill with bronze body & wind-up key)
 
 Mod icon: `src/main/resources/assets/kinetika/icon.png` 128x128 (pixel art gear emblem, upscaled from 32x32 or 64x64).
+
+# Version 1.1 additions
+
+Same art direction and palettes. New material accents: **oil** = near-black with violet/teal iridescent glints;
+**refined oil** = dark amber brown; **diesel** = clear golden amber; **solar** = deep navy cells with cyan glints, silver busbars;
+**kitchen** = cream enamel with teal trim; **soda/candy** = cheerful but not neon. Every `X` / `X_on` pair differs only in the lit part.
+
+## Block textures (16x16 opaque unless noted)
+Energy:
+- solar_panel_top (tuff frame, 2x2 cells), bronze_solar_panel_top (bronze frame, 3x3 cells), steel_solar_panel_top (steel frame, 4x4 finer cells, brightest glints).
+  Frame 1 px only, so that neighbouring panels read as one field.
+- diesel_generator_front, diesel_generator_front_on (steel casing, engine grille + round fuel gauge; on = amber glow), diesel_generator_side (cylinder ribs, red stripe), diesel_generator_top (exhaust, bolts)
+- oil_refinery_front, oil_refinery_front_on (copper casing, sight glass with black oil and a flame window), oil_refinery_side (coiled pipes), oil_refinery_top
+- diesel_machine_front, diesel_machine_front_on (bronze casing, sight glass with amber diesel, fuel drop emblem), diesel_machine_side, diesel_machine_top
+- steel_tank_side (translucent window like tank_side but steel frame with 4 level marks), steel_tank_top
+Transmission:
+- curved_shaft_sleeve (ribbed tuff alloy flexible hose, tileable both ways), bronze_curved_shaft_sleeve (the same in bronze)
+- steel_cogwheel_face, steel_cogwheel_teeth, large_steel_cogwheel_face (32x32): layouts exactly like the wooden ones, in steel with bronze hub
+Kitchen machines (horizontal blocks; the shaft goes in at the left and right side, which use the existing ports):
+- fluid_mixer_front, fluid_mixer_front_on (copper casing, round porthole with swirling teal/pink liquid), fluid_mixer_side, fluid_mixer_top (glass-like lid ring with dark opening)
+- carbonator_front, carbonator_front_on (tin-coloured casing, bubble porthole and pressure dial), carbonator_side, carbonator_top (gas valve)
+- industrial_oven_front, industrial_oven_front_on (steel casing, wide oven window), industrial_oven_side, industrial_oven_top
+- candy_cooker_front, candy_cooker_front_on (bronze casing, kettle window with red syrup), candy_cooker_side, candy_cooker_top (open pot of syrup)
+- freezer_front, freezer_front_on (white-blue enamel, snowflake; on = cyan light), freezer_side, freezer_top
+Logistics:
+- incinerator_side (steel, ember slots), incinerator_top (dark hatch with glowing embers)
+- express_conveyor_belt (like conveyor_belt but steel/teal chevrons, must be seamless vertically with period 16), express_conveyor_belt_moving (strip of 4 frames scrolling UP 4 px each, 16x64, + mcmeta frametime 1), express_conveyor_side (steel)
+Decoration:
+- painted_plating_white, painted_plating_orange, painted_plating_magenta, painted_plating_light_blue, painted_plating_yellow, painted_plating_lime, painted_plating_pink, painted_plating_gray,
+  painted_plating_light_gray, painted_plating_cyan, painted_plating_purple, painted_plating_blue, painted_plating_brown, painted_plating_green, painted_plating_red, painted_plating_black
+  (enamelled riveted steel plate with a few chips showing steel; vanilla dye hues)
+- copper_plating, tin_tiles, dark_factory_bricks (soot-dark variant of factory_bricks), kitchen_tiles (cream glazed 4x4 wall tiles), checkered_tiles (black/cream floor), asphalt (dark, fine aggregate, low contrast), reinforced_concrete (light grey with form lines and a few rebar dots)
+- steel_framed_glass (translucent pane, dark steel cross frame), industrial_glass_pane_top, framed_bronze_glass_pane_top (edge strip like vanilla glass_pane_top: columns 7..8 matter; fill everything opaque)
+- warning_lamp (red caged, lit), cool_lamp (cyan-white tube light, lit), bronze_lantern (bronze metal sheet, tileable), bronze_lantern_glow (bright amber glass)
+- steel_door_top, steel_door_bottom, bronze_door_top, bronze_door_bottom (vanilla door layout, handle at the same place as oak door; small see-through window with alpha 0 allowed in _top), steel_trapdoor, bronze_trapdoor (cutout allowed)
+- bronze_grate, bronze_catwalk, bronze_bars (cutout, layouts exactly like the steel ones), steel_ladder (cutout, vanilla ladder layout)
+- steel_railing (opaque tileable steel tube), steel_beam_side (vertical I-beam with rivets, tileable vertically), steel_beam_end, steel_truss (cutout X bracing with a full frame), bronze_pillar_side, bronze_pillar_end
+- control_panel_front (switches, small gauges, tiny coloured lights), vent_block (louvres)
+- jelly_block (translucent red-pink, brighter rim), sugar_block (white crystals), flour_sack_side, flour_sack_top (burlap, tied), coal_dust_block, soda_crate_side, soda_crate_top (wooden crate; top shows 9 bottle caps of dark soda)
+Fluids (vertical frame strips, seamless loop, + .png.mcmeta):
+- crude_oil_still, refined_oil_still, diesel_still: 16x256 (16 frames, frametime 4), tileable
+- crude_oil_flow, refined_oil_flow, diesel_flow: 32x512 (16 frames of 32x32, frametime 3), flowing DOWN, tileable
+  crude and refined opaque, diesel alpha 200.
+
+## Item textures (16x16, transparent bg)
+crude_oil_bucket, refined_oil_bucket, diesel_bucket (vanilla bucket with the fluid), canister (empty red jerry can, lying cap), diesel_canister (the same red can with amber level window and drop emblem),
+blueprint_guide (rolled-open blue blueprint with white gear drawing; must read well, it is the first thing a player gets),
+silicon, solar_cell, circuit_board, copper_coil, fuel_injector, rubber (black slab), plastic (translucent-looking white granule sheet, alpha still 0/255),
+carbonated_water (vanilla glass bottle shape, clear with bubbles), sweet_soda (dark cola glass bottle, red label), apple_juice, berry_juice, melon_juice, carrot_juice, berry_soda, honey_soda, energy_drink (bottles with clearly different colours; sodas have bubbles and a crown cap), cocoa (mug), milkshake (tall glass with straw),
+gelatin, jelly (wobbly red jelly on a plate), caramel, cocoa_powder, chocolate_bar, marshmallow, ice_cream, chocolate_ice_cream, berry_ice_cream (cones), donut (pink icing), croissant, pizza (slice), burger, burger_bun, french_fries, pancakes, waffle, cheese, lollipop,
+steel_door, bronze_door (door item icons like vanilla)

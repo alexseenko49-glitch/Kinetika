@@ -7,6 +7,7 @@ import net.minecraft.block.BlockState;
 import net.minecraft.block.entity.BlockEntityType;
 import net.minecraft.item.ItemStack;
 import net.minecraft.particle.ItemStackParticleEffect;
+import net.minecraft.particle.ParticleEffect;
 import net.minecraft.particle.ParticleTypes;
 import net.minecraft.server.world.ServerWorld;
 import net.minecraft.sound.SoundCategory;
@@ -55,6 +56,30 @@ public class ProcessorEntity extends InventoryMachineEntity {
 		return new ProcessorEntity(MachineType.ALLOYING, 3, KBlockEntities.ALLOY_SMELTER, pos, state);
 	}
 
+	public static ProcessorEntity carbonator(BlockPos pos, BlockState state) {
+		return new ProcessorEntity(MachineType.CARBONATING, 4, KBlockEntities.CARBONATOR, pos, state);
+	}
+
+	public static ProcessorEntity oven(BlockPos pos, BlockState state) {
+		return new ProcessorEntity(MachineType.BAKING, 6, KBlockEntities.INDUSTRIAL_OVEN, pos, state);
+	}
+
+	public static ProcessorEntity candyCooker(BlockPos pos, BlockState state) {
+		return new ProcessorEntity(MachineType.COOKING, 4, KBlockEntities.CANDY_COOKER, pos, state);
+	}
+
+	public static ProcessorEntity freezer(BlockPos pos, BlockState state) {
+		return new ProcessorEntity(MachineType.FREEZING, 4, KBlockEntities.FREEZER, pos, state);
+	}
+
+	protected MachineRecipe.Contents contents() {
+		return new MachineRecipe.Contents(inputs());
+	}
+
+	protected void consume(MachineRecipe recipe) {
+		recipe.consume(inputs());
+	}
+
 	public boolean isWorking() {
 		return duration > 0 && isTurning();
 	}
@@ -78,7 +103,7 @@ public class ProcessorEntity extends InventoryMachineEntity {
 	protected void serverTick(ServerWorld world) {
 		if (lookForRecipe) {
 			lookForRecipe = false;
-			Optional<MachineRecipe> found = MachineRecipe.find(world, machine, new MachineRecipe.Contents(inputs()))
+			Optional<MachineRecipe> found = MachineRecipe.find(world, machine, contents())
 				.filter(r -> outputsFit(r.maxOutputs()));
 			if (found.orElse(null) != recipe) {
 				recipe = found.orElse(null);
@@ -99,8 +124,9 @@ public class ProcessorEntity extends InventoryMachineEntity {
 			if (!shown.isEmpty()) {
 				world.spawnParticles(new ItemStackParticleEffect(ParticleTypes.ITEM, shown), pos.getX() + 0.5, pos.getY() + 1.05, pos.getZ() + 0.5, 2, 0.15, 0.02, 0.15, 0.03);
 			}
-			if (machine == MachineType.ALLOYING) {
-				world.spawnParticles(ParticleTypes.SMOKE, pos.getX() + 0.5, pos.getY() + 1.05, pos.getZ() + 0.5, 2, 0.15, 0.05, 0.15, 0.01);
+			ParticleEffect vapour = vapour();
+			if (vapour != null) {
+				world.spawnParticles(vapour, pos.getX() + 0.5, pos.getY() + 1.05, pos.getZ() + 0.5, 2, 0.15, 0.05, 0.15, 0.01);
 			}
 		}
 		if (world.getTime() % 20 == 0) {
@@ -108,17 +134,30 @@ public class ProcessorEntity extends InventoryMachineEntity {
 		}
 		while (recipe != null && progress >= recipe.time()) {
 			progress -= recipe.time();
-			recipe.consume(inputs());
+			consume(recipe);
 			addOutputs(recipe.roll(world.getRandom()));
 			MachineRecipe next = recipe;
-			if (!next.matches(new MachineRecipe.Contents(inputs()), world) || !outputsFit(next.maxOutputs())) {
+			if (!next.matches(contents(), world) || !outputsFit(next.maxOutputs())) {
 				break; // the search at the start of the next tick decides how to go on
 			}
 		}
 	}
 
+	private ParticleEffect vapour() {
+		return switch (machine) {
+			case ALLOYING, BAKING -> ParticleTypes.SMOKE;
+			case COOKING -> ParticleTypes.CLOUD;
+			case FREEZING -> ParticleTypes.SNOWFLAKE;
+			case CARBONATING -> ParticleTypes.BUBBLE_POP;
+			default -> null;
+		};
+	}
+
 	private SoundEvent workSound() {
 		return switch (machine) {
+			case BLENDING, CARBONATING, COOKING -> SoundEvents.BLOCK_BUBBLE_COLUMN_UPWARDS_AMBIENT;
+			case BAKING -> SoundEvents.BLOCK_SMOKER_SMOKE;
+			case FREEZING -> SoundEvents.BLOCK_POWDER_SNOW_STEP;
 			case ALLOYING -> SoundEvents.BLOCK_BLASTFURNACE_FIRE_CRACKLE;
 			case SAWING -> SoundEvents.UI_STONECUTTER_TAKE_RESULT;
 			default -> SoundEvents.BLOCK_GRINDSTONE_USE;
