@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "kinetika:chute",
+    "kinetika:item_filter"
+  ],
+  "result": {
+    "id": "kinetika:filter_chute",
+    "count": 1
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "GGG",
+    "GSG",
+    "GGG"
+  ],
+  "key": {
+    "G": "minecraft:glass",
+    "S": "kinetika:steel_nugget"
+  },
+  "result": {
+    "id": "kinetika:industrial_glass",
+    "count": 8
+  }
+}

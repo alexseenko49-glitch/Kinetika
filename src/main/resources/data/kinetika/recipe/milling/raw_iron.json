@@ -1,0 +1,21 @@
+{
+  "type": "kinetika:milling",
+  "inputs": [
+    {
+      "ingredient": "minecraft:raw_iron",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:crushed_iron",
+      "count": 1
+    },
+    {
+      "id": "kinetika:crushed_iron",
+      "count": 1,
+      "chance": 0.25
+    }
+  ],
+  "time": 160
+}

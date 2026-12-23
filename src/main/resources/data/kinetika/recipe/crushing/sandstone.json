@@ -1,0 +1,16 @@
+{
+  "type": "kinetika:crushing",
+  "inputs": [
+    {
+      "ingredient": "minecraft:sandstone",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "minecraft:sand",
+      "count": 3
+    }
+  ],
+  "time": 80
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BBB",
+    "BNB",
+    "BBB"
+  ],
+  "key": {
+    "B": "minecraft:bricks",
+    "N": "kinetika:steel_nugget"
+  },
+  "result": {
+    "id": "kinetika:factory_bricks",
+    "count": 8
+  }
+}

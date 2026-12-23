@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "kinetika:encased_shaft",
+    "minecraft:compass"
+  ],
+  "result": {
+    "id": "kinetika:speed_gauge",
+    "count": 1
+  }
+}

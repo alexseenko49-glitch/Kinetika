@@ -1,0 +1,146 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "kinetika:block/gauge_needle",
+    "gauge_needle": "kinetika:block/gauge_needle",
+    "shaft_end": "kinetika:block/shaft_end"
+  },
+  "elements": [
+    {
+      "from": [
+        7.6,
+        7.2,
+        -0.4
+      ],
+      "to": [
+        8.4,
+        12,
+        -0.1
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            7.6,
+            4,
+            8.4,
+            8.8
+          ],
+          "texture": "#gauge_needle"
+        },
+        "south": {
+          "uv": [
+            7.6,
+            4,
+            8.4,
+            8.8
+          ],
+          "texture": "#gauge_needle"
+        },
+        "west": {
+          "uv": [
+            0,
+            4,
+            0.3,
+            8.8
+          ],
+          "texture": "#gauge_needle"
+        },
+        "east": {
+          "uv": [
+            15.7,
+            4,
+            16,
+            8.8
+          ],
+          "texture": "#gauge_needle"
+        },
+        "up": {
+          "uv": [
+            7.6,
+            0,
+            8.4,
+            0.3
+          ],
+          "texture": "#gauge_needle"
+        },
+        "down": {
+          "uv": [
+            7.6,
+            15.7,
+            8.4,
+            16
+          ],
+          "texture": "#gauge_needle"
+        }
+      }
+    },
+    {
+      "from": [
+        7.1,
+        7.1,
+        -0.6
+      ],
+      "to": [
+        8.9,
+        8.9,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            7.1,
+            7.1,
+            8.9,
+            8.9
+          ],
+          "texture": "#shaft_end"
+        },
+        "south": {
+          "uv": [
+            7.1,
+            7.1,
+            8.9,
+            8.9
+          ],
+          "texture": "#shaft_end"
+        },
+        "west": {
+          "uv": [
+            0,
+            7.1,
+            0.6,
+            8.9
+          ],
+          "texture": "#shaft_end"
+        },
+        "east": {
+          "uv": [
+            15.4,
+            7.1,
+            16,
+            8.9
+          ],
+          "texture": "#shaft_end"
+        },
+        "up": {
+          "uv": [
+            7.1,
+            0,
+            8.9,
+            0.6
+          ],
+          "texture": "#shaft_end"
+        },
+        "down": {
+          "uv": [
+            7.1,
+            15.4,
+            8.9,
+            16
+          ],
+          "texture": "#shaft_end"
+        }
+      }
+    }
+  ]
+}

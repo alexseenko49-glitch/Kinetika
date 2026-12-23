@@ -1,0 +1,21 @@
+{
+  "type": "kinetika:crushing",
+  "inputs": [
+    {
+      "ingredient": "minecraft:nether_quartz_ore",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "minecraft:quartz",
+      "count": 3
+    },
+    {
+      "id": "minecraft:quartz",
+      "count": 1,
+      "chance": 0.5
+    }
+  ],
+  "time": 200
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "NWN",
+    "WPW",
+    "NWN"
+  ],
+  "key": {
+    "N": "kinetika:bronze_nugget",
+    "W": "kinetika:copper_wire",
+    "P": "minecraft:paper"
+  },
+  "result": {
+    "id": "kinetika:item_filter",
+    "count": 2
+  }
+}

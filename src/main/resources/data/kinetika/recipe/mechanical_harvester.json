@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "III",
+    "GCG"
+  ],
+  "key": {
+    "I": "kinetika:iron_sheet",
+    "G": "kinetika:small_gear",
+    "C": "kinetika:tuff_casing"
+  },
+  "result": {
+    "id": "kinetika:mechanical_harvester",
+    "count": 1
+  }
+}

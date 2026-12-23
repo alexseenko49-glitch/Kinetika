@@ -1,0 +1,27 @@
+{
+  "parent": "kinetika:press",
+  "display": {
+    "icon": {
+      "id": "kinetika:conveyor"
+    },
+    "title": {
+      "translate": "advancements.kinetika.conveyor.title"
+    },
+    "description": {
+      "translate": "advancements.kinetika.conveyor.description"
+    },
+    "frame": "task"
+  },
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:conveyor"
+          }
+        ]
+      }
+    }
+  }
+}

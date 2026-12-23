@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SGS",
+    "GLG",
+    "SGS"
+  ],
+  "key": {
+    "S": "kinetika:steel_nugget",
+    "G": "minecraft:glowstone_dust",
+    "L": "minecraft:glass"
+  },
+  "result": {
+    "id": "kinetika:industrial_lamp",
+    "count": 4
+  }
+}

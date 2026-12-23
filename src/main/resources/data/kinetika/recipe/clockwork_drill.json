@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "  D",
+    "MP ",
+    "SM "
+  ],
+  "key": {
+    "D": "kinetika:drill_head",
+    "M": "kinetika:steel_gear",
+    "P": "kinetika:precision_mechanism",
+    "S": "minecraft:stick"
+  },
+  "result": {
+    "id": "kinetika:clockwork_drill",
+    "count": 1
+  }
+}

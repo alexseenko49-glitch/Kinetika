@@ -1,0 +1,27 @@
+{
+  "display": {
+    "icon": {
+      "id": "kinetika:cogwheel"
+    },
+    "title": {
+      "translate": "advancements.kinetika.root.title"
+    },
+    "description": {
+      "translate": "advancements.kinetika.root.description"
+    },
+    "frame": "task",
+    "background": "kinetika:block/tuff_casing"
+  },
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:tuff_alloy"
+          }
+        ]
+      }
+    }
+  }
+}

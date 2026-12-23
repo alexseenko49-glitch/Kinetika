@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "TN",
+    "NT"
+  ],
+  "key": {
+    "T": "minecraft:tuff",
+    "N": "kinetika:tin_nugget"
+  },
+  "result": {
+    "id": "kinetika:tuff_alloy",
+    "count": 2
+  }
+}

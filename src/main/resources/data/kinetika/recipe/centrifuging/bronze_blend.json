@@ -1,0 +1,20 @@
+{
+  "type": "kinetika:centrifuging",
+  "inputs": [
+    {
+      "ingredient": "kinetika:bronze_blend",
+      "count": 4
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:crushed_copper",
+      "count": 3
+    },
+    {
+      "id": "kinetika:crushed_tin",
+      "count": 1
+    }
+  ],
+  "time": 160
+}

@@ -1,0 +1,16 @@
+{
+  "type": "kinetika:milling",
+  "inputs": [
+    {
+      "ingredient": "minecraft:charcoal",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:coal_dust",
+      "count": 1
+    }
+  ],
+  "time": 80
+}

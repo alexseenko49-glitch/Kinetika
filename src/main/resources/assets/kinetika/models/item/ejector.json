@@ -1,0 +1,229 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "kinetika:block/ejector_side",
+    "ejector_side": "kinetika:block/ejector_side",
+    "tuff_port": "kinetika:block/tuff_port",
+    "chute_top": "kinetika:block/chute_top",
+    "tuff_casing": "kinetika:block/tuff_casing",
+    "steel_plating": "kinetika:block/steel_plating",
+    "ejector_top": "kinetika:block/ejector_top"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        12,
+        16
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            12
+          ],
+          "texture": "#ejector_side"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            12
+          ],
+          "texture": "#ejector_side"
+        },
+        "west": {
+          "uv": [
+            0,
+            4,
+            16,
+            16
+          ],
+          "texture": "#tuff_port"
+        },
+        "east": {
+          "uv": [
+            0,
+            4,
+            16,
+            16
+          ],
+          "texture": "#tuff_port"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#chute_top"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#tuff_casing"
+        }
+      }
+    },
+    {
+      "from": [
+        1,
+        12.1,
+        1
+      ],
+      "to": [
+        15,
+        13.8,
+        15
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            1,
+            2.2,
+            15,
+            3.9
+          ],
+          "texture": "#steel_plating"
+        },
+        "south": {
+          "uv": [
+            1,
+            2.2,
+            15,
+            3.9
+          ],
+          "texture": "#steel_plating"
+        },
+        "west": {
+          "uv": [
+            1,
+            2.2,
+            15,
+            3.9
+          ],
+          "texture": "#steel_plating"
+        },
+        "east": {
+          "uv": [
+            1,
+            2.2,
+            15,
+            3.9
+          ],
+          "texture": "#steel_plating"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#ejector_top"
+        },
+        "down": {
+          "uv": [
+            1,
+            1,
+            15,
+            15
+          ],
+          "texture": "#steel_plating"
+        }
+      }
+    }
+  ],
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.625,
+        0.625,
+        0.625
+      ]
+    },
+    "ground": {
+      "translation": [
+        0,
+        3,
+        0
+      ],
+      "scale": [
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "fixed": {
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        75,
+        45,
+        0
+      ],
+      "translation": [
+        0,
+        2.5,
+        0
+      ],
+      "scale": [
+        0.375,
+        0.375,
+        0.375
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        45,
+        0
+      ],
+      "scale": [
+        0.40625,
+        0.40625,
+        0.40625
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        225,
+        0
+      ],
+      "scale": [
+        0.40625,
+        0.40625,
+        0.40625
+      ]
+    }
+  }
+}

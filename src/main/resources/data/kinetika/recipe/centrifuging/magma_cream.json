@@ -1,0 +1,20 @@
+{
+  "type": "kinetika:centrifuging",
+  "inputs": [
+    {
+      "ingredient": "minecraft:magma_cream",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "minecraft:slime_ball",
+      "count": 1
+    },
+    {
+      "id": "minecraft:blaze_powder",
+      "count": 1
+    }
+  ],
+  "time": 120
+}

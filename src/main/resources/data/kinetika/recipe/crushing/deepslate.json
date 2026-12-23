@@ -1,0 +1,16 @@
+{
+  "type": "kinetika:crushing",
+  "inputs": [
+    {
+      "ingredient": "minecraft:deepslate",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "minecraft:tuff",
+      "count": 1
+    }
+  ],
+  "time": 80
+}

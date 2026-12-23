@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " A ",
+    "APA",
+    " A "
+  ],
+  "key": {
+    "A": "kinetika:tuff_alloy",
+    "P": "#minecraft:planks"
+  },
+  "result": {
+    "id": "kinetika:small_gear",
+    "count": 2
+  }
+}

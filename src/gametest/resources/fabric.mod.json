@@ -1,0 +1,12 @@
+{
+	"schemaVersion": 1,
+	"id": "kinetika_test",
+	"version": "1.0.0",
+	"name": "Kinetika - GameTests",
+	"environment": "*",
+	"entrypoints": {
+		"fabric-gametest": ["com.kinetika.gametest.KinetikaGameTests"],
+		"fabric-client-gametest": ["com.kinetika.gametest.KinetikaClientGameTest"]
+	},
+	"depends": { "kinetika": "*", "fabric-gametest-api-v1": "*" }
+}

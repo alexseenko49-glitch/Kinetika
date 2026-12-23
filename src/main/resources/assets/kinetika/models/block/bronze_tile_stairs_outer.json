@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "kinetika:block/bronze_tiles",
+    "top": "kinetika:block/bronze_tiles",
+    "side": "kinetika:block/bronze_tiles"
+  }
+}

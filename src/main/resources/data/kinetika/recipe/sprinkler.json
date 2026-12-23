@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "NPN",
+    " C ",
+    " S "
+  ],
+  "key": {
+    "N": "kinetika:copper_sheet",
+    "P": "kinetika:fluid_pipe",
+    "C": "kinetika:copper_casing",
+    "S": "kinetika:shaft"
+  },
+  "result": {
+    "id": "kinetika:sprinkler",
+    "count": 1
+  }
+}

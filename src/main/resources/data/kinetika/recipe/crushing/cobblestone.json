@@ -1,0 +1,16 @@
+{
+  "type": "kinetika:crushing",
+  "inputs": [
+    {
+      "ingredient": "minecraft:cobblestone",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "minecraft:gravel",
+      "count": 1
+    }
+  ],
+  "time": 80
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "kinetika:block/auto_fisher"
+    },
+    "facing=east": {
+      "model": "kinetika:block/auto_fisher",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "kinetika:block/auto_fisher",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "kinetika:block/auto_fisher",
+      "y": 270
+    }
+  }
+}

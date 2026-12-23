@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#minecraft:logs",
+    "kinetika:steel_sheet"
+  ],
+  "result": {
+    "id": "kinetika:steel_casing",
+    "count": 1
+  }
+}

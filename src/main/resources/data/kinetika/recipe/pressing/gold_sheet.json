@@ -1,0 +1,16 @@
+{
+  "type": "kinetika:pressing",
+  "inputs": [
+    {
+      "ingredient": "minecraft:gold_ingot",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:gold_sheet",
+      "count": 1
+    }
+  ],
+  "time": 40
+}

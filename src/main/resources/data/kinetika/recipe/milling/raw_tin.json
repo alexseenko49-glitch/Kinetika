@@ -1,0 +1,21 @@
+{
+  "type": "kinetika:milling",
+  "inputs": [
+    {
+      "ingredient": "kinetika:raw_tin",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:crushed_tin",
+      "count": 1
+    },
+    {
+      "id": "kinetika:crushed_tin",
+      "count": 1,
+      "chance": 0.25
+    }
+  ],
+  "time": 160
+}

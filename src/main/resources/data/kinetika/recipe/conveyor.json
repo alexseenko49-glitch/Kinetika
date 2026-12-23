@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BBB",
+    "SAS"
+  ],
+  "key": {
+    "B": "kinetika:conveyor_belt",
+    "S": "kinetika:shaft",
+    "A": "kinetika:tuff_alloy"
+  },
+  "result": {
+    "id": "kinetika:conveyor",
+    "count": 6
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "parent": "kinetika:millstone",
+  "display": {
+    "icon": {
+      "id": "kinetika:mechanical_press"
+    },
+    "title": {
+      "translate": "advancements.kinetika.press.title"
+    },
+    "description": {
+      "translate": "advancements.kinetika.press.description"
+    },
+    "frame": "task"
+  },
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:iron_sheet"
+          }
+        ]
+      }
+    }
+  }
+}

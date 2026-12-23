@@ -1,0 +1,3354 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "kinetika:block/water_wheel_planks",
+    "water_wheel_planks": "kinetika:block/water_wheel_planks",
+    "windmill_hub": "kinetika:block/windmill_hub",
+    "water_wheel_paddle": "kinetika:block/water_wheel_paddle"
+  },
+  "elements": [
+    {
+      "from": [
+        6.3431,
+        3,
+        4
+      ],
+      "to": [
+        9.6569,
+        13,
+        12
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            6.3431,
+            3,
+            9.6569,
+            13
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "south": {
+          "uv": [
+            6.3431,
+            3,
+            9.6569,
+            13
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "west": {
+          "uv": [
+            4,
+            3,
+            12,
+            13
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "east": {
+          "uv": [
+            4,
+            3,
+            12,
+            13
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "up": {
+          "uv": [
+            5.349,
+            1.6,
+            10.651,
+            14.4
+          ],
+          "texture": "#windmill_hub"
+        },
+        "down": {
+          "uv": [
+            5.349,
+            1.6,
+            10.651,
+            14.4
+          ],
+          "texture": "#windmill_hub"
+        }
+      }
+    },
+    {
+      "from": [
+        4,
+        3.012,
+        6.3431
+      ],
+      "to": [
+        12,
+        12.988,
+        9.6569
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            4,
+            3.012,
+            12,
+            12.988
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "south": {
+          "uv": [
+            4,
+            3.012,
+            12,
+            12.988
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "west": {
+          "uv": [
+            6.3431,
+            3.012,
+            9.6569,
+            12.988
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "east": {
+          "uv": [
+            6.3431,
+            3.012,
+            9.6569,
+            12.988
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "up": {
+          "uv": [
+            1.6,
+            5.349,
+            14.4,
+            10.651
+          ],
+          "texture": "#windmill_hub"
+        },
+        "down": {
+          "uv": [
+            1.6,
+            5.349,
+            14.4,
+            10.651
+          ],
+          "texture": "#windmill_hub"
+        }
+      }
+    },
+    {
+      "from": [
+        6.3431,
+        3.024,
+        4
+      ],
+      "to": [
+        9.6569,
+        12.976,
+        12
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "axis": "y",
+        "angle": 45
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            6.3431,
+            3.024,
+            9.6569,
+            12.976
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "south": {
+          "uv": [
+            6.3431,
+            3.024,
+            9.6569,
+            12.976
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "west": {
+          "uv": [
+            4,
+            3.024,
+            12,
+            12.976
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "east": {
+          "uv": [
+            4,
+            3.024,
+            12,
+            12.976
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "up": {
+          "uv": [
+            5.349,
+            1.6,
+            10.651,
+            14.4
+          ],
+          "texture": "#windmill_hub"
+        },
+        "down": {
+          "uv": [
+            5.349,
+            1.6,
+            10.651,
+            14.4
+          ],
+          "texture": "#windmill_hub"
+        }
+      }
+    },
+    {
+      "from": [
+        4,
+        3.036,
+        6.3431
+      ],
+      "to": [
+        12,
+        12.964,
+        9.6569
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "axis": "y",
+        "angle": 45
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            4,
+            3.036,
+            12,
+            12.964
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "south": {
+          "uv": [
+            4,
+            3.036,
+            12,
+            12.964
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "west": {
+          "uv": [
+            6.3431,
+            3.036,
+            9.6569,
+            12.964
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "east": {
+          "uv": [
+            6.3431,
+            3.036,
+            9.6569,
+            12.964
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "up": {
+          "uv": [
+            1.6,
+            5.349,
+            14.4,
+            10.651
+          ],
+          "texture": "#windmill_hub"
+        },
+        "down": {
+          "uv": [
+            1.6,
+            5.349,
+            14.4,
+            10.651
+          ],
+          "texture": "#windmill_hub"
+        }
+      }
+    },
+    {
+      "from": [
+        6.5,
+        4,
+        11.5
+      ],
+      "to": [
+        9.5,
+        5.5,
+        25
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            6.5,
+            10.5,
+            9.5,
+            12
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "south": {
+          "uv": [
+            6.5,
+            10.5,
+            9.5,
+            12
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "west": {
+          "uv": [
+            2.5,
+            10.5,
+            16,
+            12
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "east": {
+          "uv": [
+            0,
+            10.5,
+            13.5,
+            12
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "up": {
+          "uv": [
+            6.5,
+            2.5,
+            9.5,
+            16
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "down": {
+          "uv": [
+            6.5,
+            0,
+            9.5,
+            13.5
+          ],
+          "texture": "#water_wheel_planks"
+        }
+      }
+    },
+    {
+      "from": [
+        6.5,
+        10.5,
+        11.5
+      ],
+      "to": [
+        9.5,
+        12,
+        25
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            6.5,
+            4,
+            9.5,
+            5.5
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "south": {
+          "uv": [
+            6.5,
+            4,
+            9.5,
+            5.5
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "west": {
+          "uv": [
+            2.5,
+            4,
+            16,
+            5.5
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "east": {
+          "uv": [
+            0,
+            4,
+            13.5,
+            5.5
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "up": {
+          "uv": [
+            6.5,
+            2.5,
+            9.5,
+            16
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "down": {
+          "uv": [
+            6.5,
+            0,
+            9.5,
+            13.5
+          ],
+          "texture": "#water_wheel_planks"
+        }
+      }
+    },
+    {
+      "from": [
+        7.4,
+        2,
+        18
+      ],
+      "to": [
+        8.6,
+        14,
+        28
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            7.4,
+            2,
+            8.6,
+            14
+          ],
+          "texture": "#water_wheel_paddle"
+        },
+        "south": {
+          "uv": [
+            7.4,
+            2,
+            8.6,
+            14
+          ],
+          "texture": "#water_wheel_paddle"
+        },
+        "west": {
+          "uv": [
+            6,
+            2,
+            16,
+            14
+          ],
+          "texture": "#water_wheel_paddle"
+        },
+        "east": {
+          "uv": [
+            0,
+            2,
+            10,
+            14
+          ],
+          "texture": "#water_wheel_paddle"
+        },
+        "up": {
+          "uv": [
+            7.4,
+            6,
+            8.6,
+            16
+          ],
+          "texture": "#water_wheel_paddle"
+        },
+        "down": {
+          "uv": [
+            7.4,
+            0,
+            8.6,
+            10
+          ],
+          "texture": "#water_wheel_paddle"
+        }
+      }
+    },
+    {
+      "from": [
+        1,
+        3.2,
+        23.6
+      ],
+      "to": [
+        15,
+        4.7,
+        25.4
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "axis": "y",
+        "angle": 22.5
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            1,
+            11.3,
+            15,
+            12.8
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "south": {
+          "uv": [
+            1,
+            11.3,
+            15,
+            12.8
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "west": {
+          "uv": [
+            14.2,
+            11.3,
+            16,
+            12.8
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "east": {
+          "uv": [
+            0,
+            11.3,
+            1.8,
+            12.8
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "up": {
+          "uv": [
+            1,
+            14.2,
+            15,
+            16
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "down": {
+          "uv": [
+            1,
+            0,
+            15,
+            1.8
+          ],
+          "texture": "#water_wheel_planks"
+        }
+      }
+    },
+    {
+      "from": [
+        1,
+        11.3,
+        23.6
+      ],
+      "to": [
+        15,
+        12.8,
+        25.4
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "axis": "y",
+        "angle": 22.5
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            1,
+            3.2,
+            15,
+            4.7
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "south": {
+          "uv": [
+            1,
+            3.2,
+            15,
+            4.7
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "west": {
+          "uv": [
+            14.2,
+            3.2,
+            16,
+            4.7
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "east": {
+          "uv": [
+            0,
+            3.2,
+            1.8,
+            4.7
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "up": {
+          "uv": [
+            1,
+            14.2,
+            15,
+            16
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "down": {
+          "uv": [
+            1,
+            0,
+            15,
+            1.8
+          ],
+          "texture": "#water_wheel_planks"
+        }
+      }
+    },
+    {
+      "from": [
+        6.5,
+        4,
+        11.5
+      ],
+      "to": [
+        9.5,
+        5.5,
+        25
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "axis": "y",
+        "angle": 45
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            6.5,
+            10.5,
+            9.5,
+            12
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "south": {
+          "uv": [
+            6.5,
+            10.5,
+            9.5,
+            12
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "west": {
+          "uv": [
+            2.5,
+            10.5,
+            16,
+            12
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "east": {
+          "uv": [
+            0,
+            10.5,
+            13.5,
+            12
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "up": {
+          "uv": [
+            6.5,
+            2.5,
+            9.5,
+            16
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "down": {
+          "uv": [
+            6.5,
+            0,
+            9.5,
+            13.5
+          ],
+          "texture": "#water_wheel_planks"
+        }
+      }
+    },
+    {
+      "from": [
+        6.5,
+        10.5,
+        11.5
+      ],
+      "to": [
+        9.5,
+        12,
+        25
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "axis": "y",
+        "angle": 45
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            6.5,
+            4,
+            9.5,
+            5.5
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "south": {
+          "uv": [
+            6.5,
+            4,
+            9.5,
+            5.5
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "west": {
+          "uv": [
+            2.5,
+            4,
+            16,
+            5.5
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "east": {
+          "uv": [
+            0,
+            4,
+            13.5,
+            5.5
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "up": {
+          "uv": [
+            6.5,
+            2.5,
+            9.5,
+            16
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "down": {
+          "uv": [
+            6.5,
+            0,
+            9.5,
+            13.5
+          ],
+          "texture": "#water_wheel_planks"
+        }
+      }
+    },
+    {
+      "from": [
+        7.4,
+        2,
+        18
+      ],
+      "to": [
+        8.6,
+        14,
+        28
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "axis": "y",
+        "angle": 45
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            7.4,
+            2,
+            8.6,
+            14
+          ],
+          "texture": "#water_wheel_paddle"
+        },
+        "south": {
+          "uv": [
+            7.4,
+            2,
+            8.6,
+            14
+          ],
+          "texture": "#water_wheel_paddle"
+        },
+        "west": {
+          "uv": [
+            6,
+            2,
+            16,
+            14
+          ],
+          "texture": "#water_wheel_paddle"
+        },
+        "east": {
+          "uv": [
+            0,
+            2,
+            10,
+            14
+          ],
+          "texture": "#water_wheel_paddle"
+        },
+        "up": {
+          "uv": [
+            7.4,
+            6,
+            8.6,
+            16
+          ],
+          "texture": "#water_wheel_paddle"
+        },
+        "down": {
+          "uv": [
+            7.4,
+            0,
+            8.6,
+            10
+          ],
+          "texture": "#water_wheel_paddle"
+        }
+      }
+    },
+    {
+      "from": [
+        1,
+        3.2,
+        23.6
+      ],
+      "to": [
+        15,
+        4.7,
+        25.4
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "axis": "y",
+        "angle": 67.5
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            1,
+            11.3,
+            15,
+            12.8
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "south": {
+          "uv": [
+            1,
+            11.3,
+            15,
+            12.8
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "west": {
+          "uv": [
+            14.2,
+            11.3,
+            16,
+            12.8
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "east": {
+          "uv": [
+            0,
+            11.3,
+            1.8,
+            12.8
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "up": {
+          "uv": [
+            1,
+            14.2,
+            15,
+            16
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "down": {
+          "uv": [
+            1,
+            0,
+            15,
+            1.8
+          ],
+          "texture": "#water_wheel_planks"
+        }
+      }
+    },
+    {
+      "from": [
+        1,
+        11.3,
+        23.6
+      ],
+      "to": [
+        15,
+        12.8,
+        25.4
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "axis": "y",
+        "angle": 67.5
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            1,
+            3.2,
+            15,
+            4.7
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "south": {
+          "uv": [
+            1,
+            3.2,
+            15,
+            4.7
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "west": {
+          "uv": [
+            14.2,
+            3.2,
+            16,
+            4.7
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "east": {
+          "uv": [
+            0,
+            3.2,
+            1.8,
+            4.7
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "up": {
+          "uv": [
+            1,
+            14.2,
+            15,
+            16
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "down": {
+          "uv": [
+            1,
+            0,
+            15,
+            1.8
+          ],
+          "texture": "#water_wheel_planks"
+        }
+      }
+    },
+    {
+      "from": [
+        6.5,
+        4,
+        11.5
+      ],
+      "to": [
+        9.5,
+        5.5,
+        25
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "axis": "y",
+        "angle": 90
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            6.5,
+            10.5,
+            9.5,
+            12
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "south": {
+          "uv": [
+            6.5,
+            10.5,
+            9.5,
+            12
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "west": {
+          "uv": [
+            2.5,
+            10.5,
+            16,
+            12
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "east": {
+          "uv": [
+            0,
+            10.5,
+            13.5,
+            12
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "up": {
+          "uv": [
+            6.5,
+            2.5,
+            9.5,
+            16
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "down": {
+          "uv": [
+            6.5,
+            0,
+            9.5,
+            13.5
+          ],
+          "texture": "#water_wheel_planks"
+        }
+      }
+    },
+    {
+      "from": [
+        6.5,
+        10.5,
+        11.5
+      ],
+      "to": [
+        9.5,
+        12,
+        25
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "axis": "y",
+        "angle": 90
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            6.5,
+            4,
+            9.5,
+            5.5
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "south": {
+          "uv": [
+            6.5,
+            4,
+            9.5,
+            5.5
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "west": {
+          "uv": [
+            2.5,
+            4,
+            16,
+            5.5
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "east": {
+          "uv": [
+            0,
+            4,
+            13.5,
+            5.5
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "up": {
+          "uv": [
+            6.5,
+            2.5,
+            9.5,
+            16
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "down": {
+          "uv": [
+            6.5,
+            0,
+            9.5,
+            13.5
+          ],
+          "texture": "#water_wheel_planks"
+        }
+      }
+    },
+    {
+      "from": [
+        7.4,
+        2,
+        18
+      ],
+      "to": [
+        8.6,
+        14,
+        28
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "axis": "y",
+        "angle": 90
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            7.4,
+            2,
+            8.6,
+            14
+          ],
+          "texture": "#water_wheel_paddle"
+        },
+        "south": {
+          "uv": [
+            7.4,
+            2,
+            8.6,
+            14
+          ],
+          "texture": "#water_wheel_paddle"
+        },
+        "west": {
+          "uv": [
+            6,
+            2,
+            16,
+            14
+          ],
+          "texture": "#water_wheel_paddle"
+        },
+        "east": {
+          "uv": [
+            0,
+            2,
+            10,
+            14
+          ],
+          "texture": "#water_wheel_paddle"
+        },
+        "up": {
+          "uv": [
+            7.4,
+            6,
+            8.6,
+            16
+          ],
+          "texture": "#water_wheel_paddle"
+        },
+        "down": {
+          "uv": [
+            7.4,
+            0,
+            8.6,
+            10
+          ],
+          "texture": "#water_wheel_paddle"
+        }
+      }
+    },
+    {
+      "from": [
+        1,
+        3.2,
+        23.6
+      ],
+      "to": [
+        15,
+        4.7,
+        25.4
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "axis": "y",
+        "angle": 112.5
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            1,
+            11.3,
+            15,
+            12.8
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "south": {
+          "uv": [
+            1,
+            11.3,
+            15,
+            12.8
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "west": {
+          "uv": [
+            14.2,
+            11.3,
+            16,
+            12.8
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "east": {
+          "uv": [
+            0,
+            11.3,
+            1.8,
+            12.8
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "up": {
+          "uv": [
+            1,
+            14.2,
+            15,
+            16
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "down": {
+          "uv": [
+            1,
+            0,
+            15,
+            1.8
+          ],
+          "texture": "#water_wheel_planks"
+        }
+      }
+    },
+    {
+      "from": [
+        1,
+        11.3,
+        23.6
+      ],
+      "to": [
+        15,
+        12.8,
+        25.4
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "axis": "y",
+        "angle": 112.5
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            1,
+            3.2,
+            15,
+            4.7
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "south": {
+          "uv": [
+            1,
+            3.2,
+            15,
+            4.7
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "west": {
+          "uv": [
+            14.2,
+            3.2,
+            16,
+            4.7
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "east": {
+          "uv": [
+            0,
+            3.2,
+            1.8,
+            4.7
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "up": {
+          "uv": [
+            1,
+            14.2,
+            15,
+            16
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "down": {
+          "uv": [
+            1,
+            0,
+            15,
+            1.8
+          ],
+          "texture": "#water_wheel_planks"
+        }
+      }
+    },
+    {
+      "from": [
+        6.5,
+        4,
+        11.5
+      ],
+      "to": [
+        9.5,
+        5.5,
+        25
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "axis": "y",
+        "angle": 135
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            6.5,
+            10.5,
+            9.5,
+            12
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "south": {
+          "uv": [
+            6.5,
+            10.5,
+            9.5,
+            12
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "west": {
+          "uv": [
+            2.5,
+            10.5,
+            16,
+            12
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "east": {
+          "uv": [
+            0,
+            10.5,
+            13.5,
+            12
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "up": {
+          "uv": [
+            6.5,
+            2.5,
+            9.5,
+            16
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "down": {
+          "uv": [
+            6.5,
+            0,
+            9.5,
+            13.5
+          ],
+          "texture": "#water_wheel_planks"
+        }
+      }
+    },
+    {
+      "from": [
+        6.5,
+        10.5,
+        11.5
+      ],
+      "to": [
+        9.5,
+        12,
+        25
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "axis": "y",
+        "angle": 135
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            6.5,
+            4,
+            9.5,
+            5.5
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "south": {
+          "uv": [
+            6.5,
+            4,
+            9.5,
+            5.5
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "west": {
+          "uv": [
+            2.5,
+            4,
+            16,
+            5.5
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "east": {
+          "uv": [
+            0,
+            4,
+            13.5,
+            5.5
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "up": {
+          "uv": [
+            6.5,
+            2.5,
+            9.5,
+            16
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "down": {
+          "uv": [
+            6.5,
+            0,
+            9.5,
+            13.5
+          ],
+          "texture": "#water_wheel_planks"
+        }
+      }
+    },
+    {
+      "from": [
+        7.4,
+        2,
+        18
+      ],
+      "to": [
+        8.6,
+        14,
+        28
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "axis": "y",
+        "angle": 135
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            7.4,
+            2,
+            8.6,
+            14
+          ],
+          "texture": "#water_wheel_paddle"
+        },
+        "south": {
+          "uv": [
+            7.4,
+            2,
+            8.6,
+            14
+          ],
+          "texture": "#water_wheel_paddle"
+        },
+        "west": {
+          "uv": [
+            6,
+            2,
+            16,
+            14
+          ],
+          "texture": "#water_wheel_paddle"
+        },
+        "east": {
+          "uv": [
+            0,
+            2,
+            10,
+            14
+          ],
+          "texture": "#water_wheel_paddle"
+        },
+        "up": {
+          "uv": [
+            7.4,
+            6,
+            8.6,
+            16
+          ],
+          "texture": "#water_wheel_paddle"
+        },
+        "down": {
+          "uv": [
+            7.4,
+            0,
+            8.6,
+            10
+          ],
+          "texture": "#water_wheel_paddle"
+        }
+      }
+    },
+    {
+      "from": [
+        1,
+        3.2,
+        23.6
+      ],
+      "to": [
+        15,
+        4.7,
+        25.4
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "axis": "y",
+        "angle": 157.5
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            1,
+            11.3,
+            15,
+            12.8
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "south": {
+          "uv": [
+            1,
+            11.3,
+            15,
+            12.8
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "west": {
+          "uv": [
+            14.2,
+            11.3,
+            16,
+            12.8
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "east": {
+          "uv": [
+            0,
+            11.3,
+            1.8,
+            12.8
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "up": {
+          "uv": [
+            1,
+            14.2,
+            15,
+            16
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "down": {
+          "uv": [
+            1,
+            0,
+            15,
+            1.8
+          ],
+          "texture": "#water_wheel_planks"
+        }
+      }
+    },
+    {
+      "from": [
+        1,
+        11.3,
+        23.6
+      ],
+      "to": [
+        15,
+        12.8,
+        25.4
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "axis": "y",
+        "angle": 157.5
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            1,
+            3.2,
+            15,
+            4.7
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "south": {
+          "uv": [
+            1,
+            3.2,
+            15,
+            4.7
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "west": {
+          "uv": [
+            14.2,
+            3.2,
+            16,
+            4.7
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "east": {
+          "uv": [
+            0,
+            3.2,
+            1.8,
+            4.7
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "up": {
+          "uv": [
+            1,
+            14.2,
+            15,
+            16
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "down": {
+          "uv": [
+            1,
+            0,
+            15,
+            1.8
+          ],
+          "texture": "#water_wheel_planks"
+        }
+      }
+    },
+    {
+      "from": [
+        6.5,
+        4,
+        11.5
+      ],
+      "to": [
+        9.5,
+        5.5,
+        25
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "axis": "y",
+        "angle": -180
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            6.5,
+            10.5,
+            9.5,
+            12
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "south": {
+          "uv": [
+            6.5,
+            10.5,
+            9.5,
+            12
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "west": {
+          "uv": [
+            2.5,
+            10.5,
+            16,
+            12
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "east": {
+          "uv": [
+            0,
+            10.5,
+            13.5,
+            12
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "up": {
+          "uv": [
+            6.5,
+            2.5,
+            9.5,
+            16
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "down": {
+          "uv": [
+            6.5,
+            0,
+            9.5,
+            13.5
+          ],
+          "texture": "#water_wheel_planks"
+        }
+      }
+    },
+    {
+      "from": [
+        6.5,
+        10.5,
+        11.5
+      ],
+      "to": [
+        9.5,
+        12,
+        25
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "axis": "y",
+        "angle": -180
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            6.5,
+            4,
+            9.5,
+            5.5
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "south": {
+          "uv": [
+            6.5,
+            4,
+            9.5,
+            5.5
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "west": {
+          "uv": [
+            2.5,
+            4,
+            16,
+            5.5
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "east": {
+          "uv": [
+            0,
+            4,
+            13.5,
+            5.5
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "up": {
+          "uv": [
+            6.5,
+            2.5,
+            9.5,
+            16
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "down": {
+          "uv": [
+            6.5,
+            0,
+            9.5,
+            13.5
+          ],
+          "texture": "#water_wheel_planks"
+        }
+      }
+    },
+    {
+      "from": [
+        7.4,
+        2,
+        18
+      ],
+      "to": [
+        8.6,
+        14,
+        28
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "axis": "y",
+        "angle": -180
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            7.4,
+            2,
+            8.6,
+            14
+          ],
+          "texture": "#water_wheel_paddle"
+        },
+        "south": {
+          "uv": [
+            7.4,
+            2,
+            8.6,
+            14
+          ],
+          "texture": "#water_wheel_paddle"
+        },
+        "west": {
+          "uv": [
+            6,
+            2,
+            16,
+            14
+          ],
+          "texture": "#water_wheel_paddle"
+        },
+        "east": {
+          "uv": [
+            0,
+            2,
+            10,
+            14
+          ],
+          "texture": "#water_wheel_paddle"
+        },
+        "up": {
+          "uv": [
+            7.4,
+            6,
+            8.6,
+            16
+          ],
+          "texture": "#water_wheel_paddle"
+        },
+        "down": {
+          "uv": [
+            7.4,
+            0,
+            8.6,
+            10
+          ],
+          "texture": "#water_wheel_paddle"
+        }
+      }
+    },
+    {
+      "from": [
+        1,
+        3.2,
+        23.6
+      ],
+      "to": [
+        15,
+        4.7,
+        25.4
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "axis": "y",
+        "angle": -157.5
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            1,
+            11.3,
+            15,
+            12.8
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "south": {
+          "uv": [
+            1,
+            11.3,
+            15,
+            12.8
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "west": {
+          "uv": [
+            14.2,
+            11.3,
+            16,
+            12.8
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "east": {
+          "uv": [
+            0,
+            11.3,
+            1.8,
+            12.8
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "up": {
+          "uv": [
+            1,
+            14.2,
+            15,
+            16
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "down": {
+          "uv": [
+            1,
+            0,
+            15,
+            1.8
+          ],
+          "texture": "#water_wheel_planks"
+        }
+      }
+    },
+    {
+      "from": [
+        1,
+        11.3,
+        23.6
+      ],
+      "to": [
+        15,
+        12.8,
+        25.4
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "axis": "y",
+        "angle": -157.5
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            1,
+            3.2,
+            15,
+            4.7
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "south": {
+          "uv": [
+            1,
+            3.2,
+            15,
+            4.7
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "west": {
+          "uv": [
+            14.2,
+            3.2,
+            16,
+            4.7
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "east": {
+          "uv": [
+            0,
+            3.2,
+            1.8,
+            4.7
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "up": {
+          "uv": [
+            1,
+            14.2,
+            15,
+            16
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "down": {
+          "uv": [
+            1,
+            0,
+            15,
+            1.8
+          ],
+          "texture": "#water_wheel_planks"
+        }
+      }
+    },
+    {
+      "from": [
+        6.5,
+        4,
+        11.5
+      ],
+      "to": [
+        9.5,
+        5.5,
+        25
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "axis": "y",
+        "angle": -135
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            6.5,
+            10.5,
+            9.5,
+            12
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "south": {
+          "uv": [
+            6.5,
+            10.5,
+            9.5,
+            12
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "west": {
+          "uv": [
+            2.5,
+            10.5,
+            16,
+            12
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "east": {
+          "uv": [
+            0,
+            10.5,
+            13.5,
+            12
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "up": {
+          "uv": [
+            6.5,
+            2.5,
+            9.5,
+            16
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "down": {
+          "uv": [
+            6.5,
+            0,
+            9.5,
+            13.5
+          ],
+          "texture": "#water_wheel_planks"
+        }
+      }
+    },
+    {
+      "from": [
+        6.5,
+        10.5,
+        11.5
+      ],
+      "to": [
+        9.5,
+        12,
+        25
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "axis": "y",
+        "angle": -135
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            6.5,
+            4,
+            9.5,
+            5.5
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "south": {
+          "uv": [
+            6.5,
+            4,
+            9.5,
+            5.5
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "west": {
+          "uv": [
+            2.5,
+            4,
+            16,
+            5.5
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "east": {
+          "uv": [
+            0,
+            4,
+            13.5,
+            5.5
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "up": {
+          "uv": [
+            6.5,
+            2.5,
+            9.5,
+            16
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "down": {
+          "uv": [
+            6.5,
+            0,
+            9.5,
+            13.5
+          ],
+          "texture": "#water_wheel_planks"
+        }
+      }
+    },
+    {
+      "from": [
+        7.4,
+        2,
+        18
+      ],
+      "to": [
+        8.6,
+        14,
+        28
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "axis": "y",
+        "angle": -135
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            7.4,
+            2,
+            8.6,
+            14
+          ],
+          "texture": "#water_wheel_paddle"
+        },
+        "south": {
+          "uv": [
+            7.4,
+            2,
+            8.6,
+            14
+          ],
+          "texture": "#water_wheel_paddle"
+        },
+        "west": {
+          "uv": [
+            6,
+            2,
+            16,
+            14
+          ],
+          "texture": "#water_wheel_paddle"
+        },
+        "east": {
+          "uv": [
+            0,
+            2,
+            10,
+            14
+          ],
+          "texture": "#water_wheel_paddle"
+        },
+        "up": {
+          "uv": [
+            7.4,
+            6,
+            8.6,
+            16
+          ],
+          "texture": "#water_wheel_paddle"
+        },
+        "down": {
+          "uv": [
+            7.4,
+            0,
+            8.6,
+            10
+          ],
+          "texture": "#water_wheel_paddle"
+        }
+      }
+    },
+    {
+      "from": [
+        1,
+        3.2,
+        23.6
+      ],
+      "to": [
+        15,
+        4.7,
+        25.4
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "axis": "y",
+        "angle": -112.5
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            1,
+            11.3,
+            15,
+            12.8
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "south": {
+          "uv": [
+            1,
+            11.3,
+            15,
+            12.8
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "west": {
+          "uv": [
+            14.2,
+            11.3,
+            16,
+            12.8
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "east": {
+          "uv": [
+            0,
+            11.3,
+            1.8,
+            12.8
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "up": {
+          "uv": [
+            1,
+            14.2,
+            15,
+            16
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "down": {
+          "uv": [
+            1,
+            0,
+            15,
+            1.8
+          ],
+          "texture": "#water_wheel_planks"
+        }
+      }
+    },
+    {
+      "from": [
+        1,
+        11.3,
+        23.6
+      ],
+      "to": [
+        15,
+        12.8,
+        25.4
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "axis": "y",
+        "angle": -112.5
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            1,
+            3.2,
+            15,
+            4.7
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "south": {
+          "uv": [
+            1,
+            3.2,
+            15,
+            4.7
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "west": {
+          "uv": [
+            14.2,
+            3.2,
+            16,
+            4.7
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "east": {
+          "uv": [
+            0,
+            3.2,
+            1.8,
+            4.7
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "up": {
+          "uv": [
+            1,
+            14.2,
+            15,
+            16
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "down": {
+          "uv": [
+            1,
+            0,
+            15,
+            1.8
+          ],
+          "texture": "#water_wheel_planks"
+        }
+      }
+    },
+    {
+      "from": [
+        6.5,
+        4,
+        11.5
+      ],
+      "to": [
+        9.5,
+        5.5,
+        25
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "axis": "y",
+        "angle": -90
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            6.5,
+            10.5,
+            9.5,
+            12
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "south": {
+          "uv": [
+            6.5,
+            10.5,
+            9.5,
+            12
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "west": {
+          "uv": [
+            2.5,
+            10.5,
+            16,
+            12
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "east": {
+          "uv": [
+            0,
+            10.5,
+            13.5,
+            12
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "up": {
+          "uv": [
+            6.5,
+            2.5,
+            9.5,
+            16
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "down": {
+          "uv": [
+            6.5,
+            0,
+            9.5,
+            13.5
+          ],
+          "texture": "#water_wheel_planks"
+        }
+      }
+    },
+    {
+      "from": [
+        6.5,
+        10.5,
+        11.5
+      ],
+      "to": [
+        9.5,
+        12,
+        25
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "axis": "y",
+        "angle": -90
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            6.5,
+            4,
+            9.5,
+            5.5
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "south": {
+          "uv": [
+            6.5,
+            4,
+            9.5,
+            5.5
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "west": {
+          "uv": [
+            2.5,
+            4,
+            16,
+            5.5
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "east": {
+          "uv": [
+            0,
+            4,
+            13.5,
+            5.5
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "up": {
+          "uv": [
+            6.5,
+            2.5,
+            9.5,
+            16
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "down": {
+          "uv": [
+            6.5,
+            0,
+            9.5,
+            13.5
+          ],
+          "texture": "#water_wheel_planks"
+        }
+      }
+    },
+    {
+      "from": [
+        7.4,
+        2,
+        18
+      ],
+      "to": [
+        8.6,
+        14,
+        28
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "axis": "y",
+        "angle": -90
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            7.4,
+            2,
+            8.6,
+            14
+          ],
+          "texture": "#water_wheel_paddle"
+        },
+        "south": {
+          "uv": [
+            7.4,
+            2,
+            8.6,
+            14
+          ],
+          "texture": "#water_wheel_paddle"
+        },
+        "west": {
+          "uv": [
+            6,
+            2,
+            16,
+            14
+          ],
+          "texture": "#water_wheel_paddle"
+        },
+        "east": {
+          "uv": [
+            0,
+            2,
+            10,
+            14
+          ],
+          "texture": "#water_wheel_paddle"
+        },
+        "up": {
+          "uv": [
+            7.4,
+            6,
+            8.6,
+            16
+          ],
+          "texture": "#water_wheel_paddle"
+        },
+        "down": {
+          "uv": [
+            7.4,
+            0,
+            8.6,
+            10
+          ],
+          "texture": "#water_wheel_paddle"
+        }
+      }
+    },
+    {
+      "from": [
+        1,
+        3.2,
+        23.6
+      ],
+      "to": [
+        15,
+        4.7,
+        25.4
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "axis": "y",
+        "angle": -67.5
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            1,
+            11.3,
+            15,
+            12.8
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "south": {
+          "uv": [
+            1,
+            11.3,
+            15,
+            12.8
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "west": {
+          "uv": [
+            14.2,
+            11.3,
+            16,
+            12.8
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "east": {
+          "uv": [
+            0,
+            11.3,
+            1.8,
+            12.8
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "up": {
+          "uv": [
+            1,
+            14.2,
+            15,
+            16
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "down": {
+          "uv": [
+            1,
+            0,
+            15,
+            1.8
+          ],
+          "texture": "#water_wheel_planks"
+        }
+      }
+    },
+    {
+      "from": [
+        1,
+        11.3,
+        23.6
+      ],
+      "to": [
+        15,
+        12.8,
+        25.4
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "axis": "y",
+        "angle": -67.5
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            1,
+            3.2,
+            15,
+            4.7
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "south": {
+          "uv": [
+            1,
+            3.2,
+            15,
+            4.7
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "west": {
+          "uv": [
+            14.2,
+            3.2,
+            16,
+            4.7
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "east": {
+          "uv": [
+            0,
+            3.2,
+            1.8,
+            4.7
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "up": {
+          "uv": [
+            1,
+            14.2,
+            15,
+            16
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "down": {
+          "uv": [
+            1,
+            0,
+            15,
+            1.8
+          ],
+          "texture": "#water_wheel_planks"
+        }
+      }
+    },
+    {
+      "from": [
+        6.5,
+        4,
+        11.5
+      ],
+      "to": [
+        9.5,
+        5.5,
+        25
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "axis": "y",
+        "angle": -45
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            6.5,
+            10.5,
+            9.5,
+            12
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "south": {
+          "uv": [
+            6.5,
+            10.5,
+            9.5,
+            12
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "west": {
+          "uv": [
+            2.5,
+            10.5,
+            16,
+            12
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "east": {
+          "uv": [
+            0,
+            10.5,
+            13.5,
+            12
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "up": {
+          "uv": [
+            6.5,
+            2.5,
+            9.5,
+            16
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "down": {
+          "uv": [
+            6.5,
+            0,
+            9.5,
+            13.5
+          ],
+          "texture": "#water_wheel_planks"
+        }
+      }
+    },
+    {
+      "from": [
+        6.5,
+        10.5,
+        11.5
+      ],
+      "to": [
+        9.5,
+        12,
+        25
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "axis": "y",
+        "angle": -45
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            6.5,
+            4,
+            9.5,
+            5.5
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "south": {
+          "uv": [
+            6.5,
+            4,
+            9.5,
+            5.5
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "west": {
+          "uv": [
+            2.5,
+            4,
+            16,
+            5.5
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "east": {
+          "uv": [
+            0,
+            4,
+            13.5,
+            5.5
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "up": {
+          "uv": [
+            6.5,
+            2.5,
+            9.5,
+            16
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "down": {
+          "uv": [
+            6.5,
+            0,
+            9.5,
+            13.5
+          ],
+          "texture": "#water_wheel_planks"
+        }
+      }
+    },
+    {
+      "from": [
+        7.4,
+        2,
+        18
+      ],
+      "to": [
+        8.6,
+        14,
+        28
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "axis": "y",
+        "angle": -45
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            7.4,
+            2,
+            8.6,
+            14
+          ],
+          "texture": "#water_wheel_paddle"
+        },
+        "south": {
+          "uv": [
+            7.4,
+            2,
+            8.6,
+            14
+          ],
+          "texture": "#water_wheel_paddle"
+        },
+        "west": {
+          "uv": [
+            6,
+            2,
+            16,
+            14
+          ],
+          "texture": "#water_wheel_paddle"
+        },
+        "east": {
+          "uv": [
+            0,
+            2,
+            10,
+            14
+          ],
+          "texture": "#water_wheel_paddle"
+        },
+        "up": {
+          "uv": [
+            7.4,
+            6,
+            8.6,
+            16
+          ],
+          "texture": "#water_wheel_paddle"
+        },
+        "down": {
+          "uv": [
+            7.4,
+            0,
+            8.6,
+            10
+          ],
+          "texture": "#water_wheel_paddle"
+        }
+      }
+    },
+    {
+      "from": [
+        1,
+        3.2,
+        23.6
+      ],
+      "to": [
+        15,
+        4.7,
+        25.4
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "axis": "y",
+        "angle": -22.5
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            1,
+            11.3,
+            15,
+            12.8
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "south": {
+          "uv": [
+            1,
+            11.3,
+            15,
+            12.8
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "west": {
+          "uv": [
+            14.2,
+            11.3,
+            16,
+            12.8
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "east": {
+          "uv": [
+            0,
+            11.3,
+            1.8,
+            12.8
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "up": {
+          "uv": [
+            1,
+            14.2,
+            15,
+            16
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "down": {
+          "uv": [
+            1,
+            0,
+            15,
+            1.8
+          ],
+          "texture": "#water_wheel_planks"
+        }
+      }
+    },
+    {
+      "from": [
+        1,
+        11.3,
+        23.6
+      ],
+      "to": [
+        15,
+        12.8,
+        25.4
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "axis": "y",
+        "angle": -22.5
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            1,
+            3.2,
+            15,
+            4.7
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "south": {
+          "uv": [
+            1,
+            3.2,
+            15,
+            4.7
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "west": {
+          "uv": [
+            14.2,
+            3.2,
+            16,
+            4.7
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "east": {
+          "uv": [
+            0,
+            3.2,
+            1.8,
+            4.7
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "up": {
+          "uv": [
+            1,
+            14.2,
+            15,
+            16
+          ],
+          "texture": "#water_wheel_planks"
+        },
+        "down": {
+          "uv": [
+            1,
+            0,
+            15,
+            1.8
+          ],
+          "texture": "#water_wheel_planks"
+        }
+      }
+    }
+  ]
+}

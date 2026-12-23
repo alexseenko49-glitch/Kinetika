@@ -1,0 +1,21 @@
+{
+  "type": "kinetika:washing",
+  "inputs": [
+    {
+      "ingredient": "kinetika:crushed_copper",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "minecraft:copper_nugget",
+      "count": 10
+    },
+    {
+      "id": "minecraft:copper_nugget",
+      "count": 4,
+      "chance": 0.5
+    }
+  ],
+  "time": 100
+}

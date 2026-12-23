@@ -1,0 +1,26 @@
+{
+  "type": "kinetika:centrifuging",
+  "inputs": [
+    {
+      "ingredient": "minecraft:soul_sand",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "minecraft:sand",
+      "count": 1
+    },
+    {
+      "id": "minecraft:quartz",
+      "count": 1,
+      "chance": 0.2
+    },
+    {
+      "id": "minecraft:gold_nugget",
+      "count": 1,
+      "chance": 0.1
+    }
+  ],
+  "time": 160
+}

@@ -1,0 +1,26 @@
+{
+  "type": "kinetika:mixing",
+  "inputs": [
+    {
+      "ingredient": "minecraft:sand",
+      "count": 1
+    },
+    {
+      "ingredient": "minecraft:gravel",
+      "count": 1
+    },
+    {
+      "ingredient": "minecraft:bone_meal",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "minecraft:clay",
+      "count": 2
+    }
+  ],
+  "time": 100,
+  "fluid": "minecraft:water",
+  "fluid_amount": 500
+}

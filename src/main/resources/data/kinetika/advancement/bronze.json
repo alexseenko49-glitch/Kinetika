@@ -1,0 +1,27 @@
+{
+  "parent": "kinetika:press",
+  "display": {
+    "icon": {
+      "id": "kinetika:bronze_ingot"
+    },
+    "title": {
+      "translate": "advancements.kinetika.bronze.title"
+    },
+    "description": {
+      "translate": "advancements.kinetika.bronze.description"
+    },
+    "frame": "task"
+  },
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:bronze_ingot"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "type": "kinetika:milling",
+  "inputs": [
+    {
+      "ingredient": "minecraft:cornflower",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "minecraft:blue_dye",
+      "count": 2
+    },
+    {
+      "id": "minecraft:blue_dye",
+      "count": 1,
+      "chance": 0.25
+    }
+  ],
+  "time": 50
+}

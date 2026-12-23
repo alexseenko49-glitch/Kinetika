@@ -1,0 +1,21 @@
+{
+  "type": "kinetika:crushing",
+  "inputs": [
+    {
+      "ingredient": "minecraft:deepslate_diamond_ore",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "minecraft:diamond",
+      "count": 2
+    },
+    {
+      "id": "minecraft:diamond",
+      "count": 1,
+      "chance": 0.5
+    }
+  ],
+  "time": 250
+}

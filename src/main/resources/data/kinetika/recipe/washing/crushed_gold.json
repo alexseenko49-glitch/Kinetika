@@ -1,0 +1,21 @@
+{
+  "type": "kinetika:washing",
+  "inputs": [
+    {
+      "ingredient": "kinetika:crushed_gold",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "minecraft:gold_nugget",
+      "count": 10
+    },
+    {
+      "id": "minecraft:gold_nugget",
+      "count": 4,
+      "chance": 0.5
+    }
+  ],
+  "time": 100
+}

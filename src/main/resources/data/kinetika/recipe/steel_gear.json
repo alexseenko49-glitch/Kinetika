@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " S ",
+    "SGS",
+    " S "
+  ],
+  "key": {
+    "S": "kinetika:steel_ingot",
+    "G": "kinetika:bronze_gear"
+  },
+  "result": {
+    "id": "kinetika:steel_gear",
+    "count": 1
+  }
+}

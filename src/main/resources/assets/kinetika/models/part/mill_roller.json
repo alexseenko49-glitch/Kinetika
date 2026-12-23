@@ -1,0 +1,300 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "kinetika:block/rolling_mill_roller",
+    "rolling_mill_roller": "kinetika:block/rolling_mill_roller",
+    "steel_block": "kinetika:block/steel_block"
+  },
+  "elements": [
+    {
+      "from": [
+        7.0473,
+        3.05,
+        5.7
+      ],
+      "to": [
+        8.9527,
+        12.95,
+        10.3
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            7.0473,
+            3.05,
+            8.9527,
+            12.95
+          ],
+          "texture": "#rolling_mill_roller"
+        },
+        "south": {
+          "uv": [
+            7.0473,
+            3.05,
+            8.9527,
+            12.95
+          ],
+          "texture": "#rolling_mill_roller"
+        },
+        "west": {
+          "uv": [
+            5.7,
+            3.05,
+            10.3,
+            12.95
+          ],
+          "texture": "#rolling_mill_roller"
+        },
+        "east": {
+          "uv": [
+            5.7,
+            3.05,
+            10.3,
+            12.95
+          ],
+          "texture": "#rolling_mill_roller"
+        },
+        "up": {
+          "uv": [
+            7.0473,
+            5.7,
+            8.9527,
+            10.3
+          ],
+          "texture": "#steel_block"
+        },
+        "down": {
+          "uv": [
+            7.0473,
+            5.7,
+            8.9527,
+            10.3
+          ],
+          "texture": "#steel_block"
+        }
+      }
+    },
+    {
+      "from": [
+        5.7,
+        3.062,
+        7.0473
+      ],
+      "to": [
+        10.3,
+        12.938,
+        8.9527
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            5.7,
+            3.062,
+            10.3,
+            12.938
+          ],
+          "texture": "#rolling_mill_roller"
+        },
+        "south": {
+          "uv": [
+            5.7,
+            3.062,
+            10.3,
+            12.938
+          ],
+          "texture": "#rolling_mill_roller"
+        },
+        "west": {
+          "uv": [
+            7.0473,
+            3.062,
+            8.9527,
+            12.938
+          ],
+          "texture": "#rolling_mill_roller"
+        },
+        "east": {
+          "uv": [
+            7.0473,
+            3.062,
+            8.9527,
+            12.938
+          ],
+          "texture": "#rolling_mill_roller"
+        },
+        "up": {
+          "uv": [
+            5.7,
+            7.0473,
+            10.3,
+            8.9527
+          ],
+          "texture": "#steel_block"
+        },
+        "down": {
+          "uv": [
+            5.7,
+            7.0473,
+            10.3,
+            8.9527
+          ],
+          "texture": "#steel_block"
+        }
+      }
+    },
+    {
+      "from": [
+        7.0473,
+        3.074,
+        5.7
+      ],
+      "to": [
+        8.9527,
+        12.926,
+        10.3
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "axis": "y",
+        "angle": 45
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            7.0473,
+            3.074,
+            8.9527,
+            12.926
+          ],
+          "texture": "#rolling_mill_roller"
+        },
+        "south": {
+          "uv": [
+            7.0473,
+            3.074,
+            8.9527,
+            12.926
+          ],
+          "texture": "#rolling_mill_roller"
+        },
+        "west": {
+          "uv": [
+            5.7,
+            3.074,
+            10.3,
+            12.926
+          ],
+          "texture": "#rolling_mill_roller"
+        },
+        "east": {
+          "uv": [
+            5.7,
+            3.074,
+            10.3,
+            12.926
+          ],
+          "texture": "#rolling_mill_roller"
+        },
+        "up": {
+          "uv": [
+            7.0473,
+            5.7,
+            8.9527,
+            10.3
+          ],
+          "texture": "#steel_block"
+        },
+        "down": {
+          "uv": [
+            7.0473,
+            5.7,
+            8.9527,
+            10.3
+          ],
+          "texture": "#steel_block"
+        }
+      }
+    },
+    {
+      "from": [
+        5.7,
+        3.086,
+        7.0473
+      ],
+      "to": [
+        10.3,
+        12.914,
+        8.9527
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "axis": "y",
+        "angle": 45
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            5.7,
+            3.086,
+            10.3,
+            12.914
+          ],
+          "texture": "#rolling_mill_roller"
+        },
+        "south": {
+          "uv": [
+            5.7,
+            3.086,
+            10.3,
+            12.914
+          ],
+          "texture": "#rolling_mill_roller"
+        },
+        "west": {
+          "uv": [
+            7.0473,
+            3.086,
+            8.9527,
+            12.914
+          ],
+          "texture": "#rolling_mill_roller"
+        },
+        "east": {
+          "uv": [
+            7.0473,
+            3.086,
+            8.9527,
+            12.914
+          ],
+          "texture": "#rolling_mill_roller"
+        },
+        "up": {
+          "uv": [
+            5.7,
+            7.0473,
+            10.3,
+            8.9527
+          ],
+          "texture": "#steel_block"
+        },
+        "down": {
+          "uv": [
+            5.7,
+            7.0473,
+            10.3,
+            8.9527
+          ],
+          "texture": "#steel_block"
+        }
+      }
+    }
+  ]
+}

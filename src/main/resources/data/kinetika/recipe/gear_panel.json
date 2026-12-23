@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "GSG",
+    "SPS",
+    "GSG"
+  ],
+  "key": {
+    "G": "kinetika:small_gear",
+    "S": "kinetika:steel_sheet",
+    "P": "kinetika:bronze_gear"
+  },
+  "result": {
+    "id": "kinetika:gear_panel",
+    "count": 4
+  }
+}

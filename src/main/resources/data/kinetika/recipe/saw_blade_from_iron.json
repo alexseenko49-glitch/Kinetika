@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "NSN",
+    "SGS",
+    "NSN"
+  ],
+  "key": {
+    "S": "kinetika:iron_sheet",
+    "G": "kinetika:small_gear",
+    "N": "minecraft:iron_nugget"
+  },
+  "result": {
+    "id": "kinetika:saw_blade",
+    "count": 1
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "variants": {
+    "facing=up": {
+      "model": "kinetika:block/reducer"
+    },
+    "facing=down": {
+      "model": "kinetika:block/reducer",
+      "x": 180
+    },
+    "facing=north": {
+      "model": "kinetika:block/reducer",
+      "x": 90
+    },
+    "facing=south": {
+      "model": "kinetika:block/reducer",
+      "x": 90,
+      "y": 180
+    },
+    "facing=east": {
+      "model": "kinetika:block/reducer",
+      "x": 90,
+      "y": 90
+    },
+    "facing=west": {
+      "model": "kinetika:block/reducer",
+      "x": 90,
+      "y": 270
+    }
+  }
+}

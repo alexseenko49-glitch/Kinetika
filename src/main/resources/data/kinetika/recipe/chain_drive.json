@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " I ",
+    "SCS",
+    " I "
+  ],
+  "key": {
+    "I": "minecraft:iron_chain",
+    "S": "kinetika:shaft",
+    "C": "kinetika:steel_casing"
+  },
+  "result": {
+    "id": "kinetika:chain_drive",
+    "count": 2
+  }
+}

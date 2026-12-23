@@ -1,0 +1,791 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "kinetika:block/millstone_side",
+    "millstone_side": "kinetika:block/millstone_side",
+    "millstone_top": "kinetika:block/millstone_top",
+    "tuff_port": "kinetika:block/tuff_port",
+    "tuff_casing": "kinetika:block/tuff_casing",
+    "millstone_stone": "kinetika:block/millstone_stone",
+    "bronze_block": "kinetika:block/bronze_block"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        8,
+        16
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            4,
+            16,
+            12
+          ],
+          "texture": "#millstone_side"
+        },
+        "south": {
+          "uv": [
+            0,
+            4,
+            16,
+            12
+          ],
+          "texture": "#millstone_side"
+        },
+        "west": {
+          "uv": [
+            0,
+            4,
+            16,
+            12
+          ],
+          "texture": "#millstone_side"
+        },
+        "east": {
+          "uv": [
+            0,
+            4,
+            16,
+            12
+          ],
+          "texture": "#millstone_side"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#millstone_top"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#tuff_port"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        8,
+        0
+      ],
+      "to": [
+        2,
+        14,
+        2
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            14,
+            2,
+            16,
+            8
+          ],
+          "texture": "#tuff_casing"
+        },
+        "south": {
+          "uv": [
+            0,
+            2,
+            2,
+            8
+          ],
+          "texture": "#tuff_casing"
+        },
+        "west": {
+          "uv": [
+            0,
+            2,
+            2,
+            8
+          ],
+          "texture": "#tuff_casing"
+        },
+        "east": {
+          "uv": [
+            14,
+            2,
+            16,
+            8
+          ],
+          "texture": "#tuff_casing"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            2,
+            2
+          ],
+          "texture": "#tuff_casing"
+        },
+        "down": {
+          "uv": [
+            0,
+            14,
+            2,
+            16
+          ],
+          "texture": "#tuff_casing"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        8,
+        14
+      ],
+      "to": [
+        2,
+        14,
+        16
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            14,
+            2,
+            16,
+            8
+          ],
+          "texture": "#tuff_casing"
+        },
+        "south": {
+          "uv": [
+            0,
+            2,
+            2,
+            8
+          ],
+          "texture": "#tuff_casing"
+        },
+        "west": {
+          "uv": [
+            14,
+            2,
+            16,
+            8
+          ],
+          "texture": "#tuff_casing"
+        },
+        "east": {
+          "uv": [
+            0,
+            2,
+            2,
+            8
+          ],
+          "texture": "#tuff_casing"
+        },
+        "up": {
+          "uv": [
+            0,
+            14,
+            2,
+            16
+          ],
+          "texture": "#tuff_casing"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            2,
+            2
+          ],
+          "texture": "#tuff_casing"
+        }
+      }
+    },
+    {
+      "from": [
+        14,
+        8,
+        0
+      ],
+      "to": [
+        16,
+        14,
+        2
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            2,
+            2,
+            8
+          ],
+          "texture": "#tuff_casing"
+        },
+        "south": {
+          "uv": [
+            14,
+            2,
+            16,
+            8
+          ],
+          "texture": "#tuff_casing"
+        },
+        "west": {
+          "uv": [
+            0,
+            2,
+            2,
+            8
+          ],
+          "texture": "#tuff_casing"
+        },
+        "east": {
+          "uv": [
+            14,
+            2,
+            16,
+            8
+          ],
+          "texture": "#tuff_casing"
+        },
+        "up": {
+          "uv": [
+            14,
+            0,
+            16,
+            2
+          ],
+          "texture": "#tuff_casing"
+        },
+        "down": {
+          "uv": [
+            14,
+            14,
+            16,
+            16
+          ],
+          "texture": "#tuff_casing"
+        }
+      }
+    },
+    {
+      "from": [
+        14,
+        8,
+        14
+      ],
+      "to": [
+        16,
+        14,
+        16
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            2,
+            2,
+            8
+          ],
+          "texture": "#tuff_casing"
+        },
+        "south": {
+          "uv": [
+            14,
+            2,
+            16,
+            8
+          ],
+          "texture": "#tuff_casing"
+        },
+        "west": {
+          "uv": [
+            14,
+            2,
+            16,
+            8
+          ],
+          "texture": "#tuff_casing"
+        },
+        "east": {
+          "uv": [
+            0,
+            2,
+            2,
+            8
+          ],
+          "texture": "#tuff_casing"
+        },
+        "up": {
+          "uv": [
+            14,
+            14,
+            16,
+            16
+          ],
+          "texture": "#tuff_casing"
+        },
+        "down": {
+          "uv": [
+            14,
+            0,
+            16,
+            2
+          ],
+          "texture": "#tuff_casing"
+        }
+      }
+    },
+    {
+      "from": [
+        5.3076,
+        8.2,
+        1.5
+      ],
+      "to": [
+        10.6924,
+        13,
+        14.5
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            5.3076,
+            3,
+            10.6924,
+            7.8
+          ],
+          "texture": "#millstone_stone"
+        },
+        "south": {
+          "uv": [
+            5.3076,
+            3,
+            10.6924,
+            7.8
+          ],
+          "texture": "#millstone_stone"
+        },
+        "west": {
+          "uv": [
+            1.5,
+            3,
+            14.5,
+            7.8
+          ],
+          "texture": "#millstone_stone"
+        },
+        "east": {
+          "uv": [
+            1.5,
+            3,
+            14.5,
+            7.8
+          ],
+          "texture": "#millstone_stone"
+        },
+        "up": {
+          "uv": [
+            5.3076,
+            1.5,
+            10.6924,
+            14.5
+          ],
+          "texture": "#millstone_stone"
+        },
+        "down": {
+          "uv": [
+            5.3076,
+            1.5,
+            10.6924,
+            14.5
+          ],
+          "texture": "#millstone_stone"
+        }
+      }
+    },
+    {
+      "from": [
+        1.5,
+        8.212,
+        5.3076
+      ],
+      "to": [
+        14.5,
+        12.988,
+        10.6924
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            1.5,
+            3.012,
+            14.5,
+            7.788
+          ],
+          "texture": "#millstone_stone"
+        },
+        "south": {
+          "uv": [
+            1.5,
+            3.012,
+            14.5,
+            7.788
+          ],
+          "texture": "#millstone_stone"
+        },
+        "west": {
+          "uv": [
+            5.3076,
+            3.012,
+            10.6924,
+            7.788
+          ],
+          "texture": "#millstone_stone"
+        },
+        "east": {
+          "uv": [
+            5.3076,
+            3.012,
+            10.6924,
+            7.788
+          ],
+          "texture": "#millstone_stone"
+        },
+        "up": {
+          "uv": [
+            1.5,
+            5.3076,
+            14.5,
+            10.6924
+          ],
+          "texture": "#millstone_stone"
+        },
+        "down": {
+          "uv": [
+            1.5,
+            5.3076,
+            14.5,
+            10.6924
+          ],
+          "texture": "#millstone_stone"
+        }
+      }
+    },
+    {
+      "from": [
+        5.3076,
+        8.224,
+        1.5
+      ],
+      "to": [
+        10.6924,
+        12.976,
+        14.5
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "axis": "y",
+        "angle": 45
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            5.3076,
+            3.024,
+            10.6924,
+            7.776
+          ],
+          "texture": "#millstone_stone"
+        },
+        "south": {
+          "uv": [
+            5.3076,
+            3.024,
+            10.6924,
+            7.776
+          ],
+          "texture": "#millstone_stone"
+        },
+        "west": {
+          "uv": [
+            1.5,
+            3.024,
+            14.5,
+            7.776
+          ],
+          "texture": "#millstone_stone"
+        },
+        "east": {
+          "uv": [
+            1.5,
+            3.024,
+            14.5,
+            7.776
+          ],
+          "texture": "#millstone_stone"
+        },
+        "up": {
+          "uv": [
+            5.3076,
+            1.5,
+            10.6924,
+            14.5
+          ],
+          "texture": "#millstone_stone"
+        },
+        "down": {
+          "uv": [
+            5.3076,
+            1.5,
+            10.6924,
+            14.5
+          ],
+          "texture": "#millstone_stone"
+        }
+      }
+    },
+    {
+      "from": [
+        1.5,
+        8.236,
+        5.3076
+      ],
+      "to": [
+        14.5,
+        12.964,
+        10.6924
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "axis": "y",
+        "angle": 45
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            1.5,
+            3.036,
+            14.5,
+            7.764
+          ],
+          "texture": "#millstone_stone"
+        },
+        "south": {
+          "uv": [
+            1.5,
+            3.036,
+            14.5,
+            7.764
+          ],
+          "texture": "#millstone_stone"
+        },
+        "west": {
+          "uv": [
+            5.3076,
+            3.036,
+            10.6924,
+            7.764
+          ],
+          "texture": "#millstone_stone"
+        },
+        "east": {
+          "uv": [
+            5.3076,
+            3.036,
+            10.6924,
+            7.764
+          ],
+          "texture": "#millstone_stone"
+        },
+        "up": {
+          "uv": [
+            1.5,
+            5.3076,
+            14.5,
+            10.6924
+          ],
+          "texture": "#millstone_stone"
+        },
+        "down": {
+          "uv": [
+            1.5,
+            5.3076,
+            14.5,
+            10.6924
+          ],
+          "texture": "#millstone_stone"
+        }
+      }
+    },
+    {
+      "from": [
+        6.5,
+        13,
+        6.5
+      ],
+      "to": [
+        9.5,
+        14.5,
+        9.5
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            6.5,
+            1.5,
+            9.5,
+            3
+          ],
+          "texture": "#bronze_block"
+        },
+        "south": {
+          "uv": [
+            6.5,
+            1.5,
+            9.5,
+            3
+          ],
+          "texture": "#bronze_block"
+        },
+        "west": {
+          "uv": [
+            6.5,
+            1.5,
+            9.5,
+            3
+          ],
+          "texture": "#bronze_block"
+        },
+        "east": {
+          "uv": [
+            6.5,
+            1.5,
+            9.5,
+            3
+          ],
+          "texture": "#bronze_block"
+        },
+        "up": {
+          "uv": [
+            6.5,
+            6.5,
+            9.5,
+            9.5
+          ],
+          "texture": "#bronze_block"
+        },
+        "down": {
+          "uv": [
+            6.5,
+            6.5,
+            9.5,
+            9.5
+          ],
+          "texture": "#bronze_block"
+        }
+      }
+    }
+  ],
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.625,
+        0.625,
+        0.625
+      ]
+    },
+    "ground": {
+      "translation": [
+        0,
+        3,
+        0
+      ],
+      "scale": [
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "fixed": {
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        75,
+        45,
+        0
+      ],
+      "translation": [
+        0,
+        2.5,
+        0
+      ],
+      "scale": [
+        0.375,
+        0.375,
+        0.375
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        45,
+        0
+      ],
+      "scale": [
+        0.40625,
+        0.40625,
+        0.40625
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        225,
+        0
+      ],
+      "scale": [
+        0.40625,
+        0.40625,
+        0.40625
+      ]
+    }
+  }
+}

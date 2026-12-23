@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " S ",
+    "SGS",
+    " S "
+  ],
+  "key": {
+    "S": "kinetika:iron_sheet",
+    "G": "kinetika:small_gear"
+  },
+  "result": {
+    "id": "kinetika:propeller",
+    "count": 1
+  }
+}

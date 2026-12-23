@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "I I",
+    " A ",
+    " R "
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "A": "kinetika:tuff_alloy",
+    "R": "minecraft:red_dye"
+  },
+  "result": {
+    "id": "kinetika:wrench",
+    "count": 1
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "A",
+    "A"
+  ],
+  "key": {
+    "A": "kinetika:tuff_alloy"
+  },
+  "result": {
+    "id": "kinetika:shaft",
+    "count": 8
+  }
+}

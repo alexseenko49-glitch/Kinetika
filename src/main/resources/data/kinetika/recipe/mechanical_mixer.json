@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "G",
+    "C",
+    "W"
+  ],
+  "key": {
+    "G": "kinetika:cogwheel",
+    "C": "kinetika:copper_casing",
+    "W": "kinetika:iron_sheet"
+  },
+  "result": {
+    "id": "kinetika:mechanical_mixer",
+    "count": 1
+  }
+}

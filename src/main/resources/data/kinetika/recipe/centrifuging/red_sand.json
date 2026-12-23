@@ -1,0 +1,26 @@
+{
+  "type": "kinetika:centrifuging",
+  "inputs": [
+    {
+      "ingredient": "minecraft:red_sand",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "minecraft:sand",
+      "count": 1
+    },
+    {
+      "id": "minecraft:iron_nugget",
+      "count": 1,
+      "chance": 0.25
+    },
+    {
+      "id": "minecraft:gold_nugget",
+      "count": 1,
+      "chance": 0.1
+    }
+  ],
+  "time": 120
+}

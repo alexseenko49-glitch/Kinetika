@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "kinetika:encased_shaft",
+    "minecraft:compass",
+    "kinetika:tin_ingot"
+  ],
+  "result": {
+    "id": "kinetika:stress_gauge",
+    "count": 1
+  }
+}

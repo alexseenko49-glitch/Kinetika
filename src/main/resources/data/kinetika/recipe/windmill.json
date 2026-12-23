@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "WTW",
+    "TST",
+    "WTW"
+  ],
+  "key": {
+    "W": "#minecraft:wool",
+    "T": "minecraft:stick",
+    "S": "kinetika:shaft"
+  },
+  "result": {
+    "id": "kinetika:windmill",
+    "count": 1
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "parent": "kinetika:steel",
+  "display": {
+    "icon": {
+      "id": "kinetika:precision_mechanism"
+    },
+    "title": {
+      "translate": "advancements.kinetika.precision.title"
+    },
+    "description": {
+      "translate": "advancements.kinetika.precision.description"
+    },
+    "frame": "goal"
+  },
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:precision_mechanism"
+          }
+        ]
+      }
+    }
+  }
+}

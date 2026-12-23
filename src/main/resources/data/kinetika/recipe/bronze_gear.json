@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " B ",
+    "BGB",
+    " B "
+  ],
+  "key": {
+    "B": "kinetika:bronze_ingot",
+    "G": "kinetika:small_gear"
+  },
+  "result": {
+    "id": "kinetika:bronze_gear",
+    "count": 1
+  }
+}

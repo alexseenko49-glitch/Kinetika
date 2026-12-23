@@ -1,0 +1,16 @@
+{
+  "type": "kinetika:sawing",
+  "inputs": [
+    {
+      "ingredient": "#minecraft:acacia_logs",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "minecraft:acacia_planks",
+      "count": 6
+    }
+  ],
+  "time": 60
+}

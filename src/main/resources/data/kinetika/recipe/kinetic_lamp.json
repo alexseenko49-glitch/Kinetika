@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "GWG",
+    "WCW",
+    "GWG"
+  ],
+  "key": {
+    "G": "minecraft:glass",
+    "W": "kinetika:copper_wire",
+    "C": "kinetika:bronze_casing"
+  },
+  "result": {
+    "id": "kinetika:kinetic_lamp",
+    "count": 1
+  }
+}

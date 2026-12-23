@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": "kinetika:tin_ingot"
+  },
+  "result": {
+    "id": "kinetika:tin_block",
+    "count": 1
+  }
+}

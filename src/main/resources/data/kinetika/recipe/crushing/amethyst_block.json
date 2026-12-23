@@ -1,0 +1,16 @@
+{
+  "type": "kinetika:crushing",
+  "inputs": [
+    {
+      "ingredient": "minecraft:amethyst_block",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "minecraft:amethyst_shard",
+      "count": 4
+    }
+  ],
+  "time": 100
+}

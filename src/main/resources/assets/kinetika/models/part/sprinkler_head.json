@@ -1,0 +1,291 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "kinetika:block/sprinkler_head",
+    "shaft": "kinetika:block/shaft",
+    "sprinkler_head": "kinetika:block/sprinkler_head"
+  },
+  "elements": [
+    {
+      "from": [
+        6.5,
+        9,
+        6.5
+      ],
+      "to": [
+        9.5,
+        13,
+        9.5
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            6.5,
+            3,
+            9.5,
+            7
+          ],
+          "texture": "#shaft"
+        },
+        "south": {
+          "uv": [
+            6.5,
+            3,
+            9.5,
+            7
+          ],
+          "texture": "#shaft"
+        },
+        "west": {
+          "uv": [
+            6.5,
+            3,
+            9.5,
+            7
+          ],
+          "texture": "#shaft"
+        },
+        "east": {
+          "uv": [
+            6.5,
+            3,
+            9.5,
+            7
+          ],
+          "texture": "#shaft"
+        },
+        "up": {
+          "uv": [
+            6.5,
+            6.5,
+            9.5,
+            9.5
+          ],
+          "texture": "#shaft"
+        },
+        "down": {
+          "uv": [
+            6.5,
+            6.5,
+            9.5,
+            9.5
+          ],
+          "texture": "#shaft"
+        }
+      }
+    },
+    {
+      "from": [
+        5.5,
+        13,
+        5.5
+      ],
+      "to": [
+        10.5,
+        15,
+        10.5
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            5.5,
+            1,
+            10.5,
+            3
+          ],
+          "texture": "#sprinkler_head"
+        },
+        "south": {
+          "uv": [
+            5.5,
+            1,
+            10.5,
+            3
+          ],
+          "texture": "#sprinkler_head"
+        },
+        "west": {
+          "uv": [
+            5.5,
+            1,
+            10.5,
+            3
+          ],
+          "texture": "#sprinkler_head"
+        },
+        "east": {
+          "uv": [
+            5.5,
+            1,
+            10.5,
+            3
+          ],
+          "texture": "#sprinkler_head"
+        },
+        "up": {
+          "uv": [
+            5.5,
+            5.5,
+            10.5,
+            10.5
+          ],
+          "texture": "#sprinkler_head"
+        },
+        "down": {
+          "uv": [
+            5.5,
+            5.5,
+            10.5,
+            10.5
+          ],
+          "texture": "#sprinkler_head"
+        }
+      }
+    },
+    {
+      "from": [
+        7,
+        13.3,
+        1.5
+      ],
+      "to": [
+        9,
+        14.7,
+        14.5
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            7,
+            1.3,
+            9,
+            2.7
+          ],
+          "texture": "#sprinkler_head"
+        },
+        "south": {
+          "uv": [
+            7,
+            1.3,
+            9,
+            2.7
+          ],
+          "texture": "#sprinkler_head"
+        },
+        "west": {
+          "uv": [
+            1.5,
+            1.3,
+            14.5,
+            2.7
+          ],
+          "texture": "#sprinkler_head"
+        },
+        "east": {
+          "uv": [
+            1.5,
+            1.3,
+            14.5,
+            2.7
+          ],
+          "texture": "#sprinkler_head"
+        },
+        "up": {
+          "uv": [
+            7,
+            1.5,
+            9,
+            14.5
+          ],
+          "texture": "#sprinkler_head"
+        },
+        "down": {
+          "uv": [
+            7,
+            1.5,
+            9,
+            14.5
+          ],
+          "texture": "#sprinkler_head"
+        }
+      }
+    },
+    {
+      "from": [
+        7,
+        13.3,
+        1.5
+      ],
+      "to": [
+        9,
+        14.7,
+        14.5
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "axis": "y",
+        "angle": 90
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            7,
+            1.3,
+            9,
+            2.7
+          ],
+          "texture": "#sprinkler_head"
+        },
+        "south": {
+          "uv": [
+            7,
+            1.3,
+            9,
+            2.7
+          ],
+          "texture": "#sprinkler_head"
+        },
+        "west": {
+          "uv": [
+            1.5,
+            1.3,
+            14.5,
+            2.7
+          ],
+          "texture": "#sprinkler_head"
+        },
+        "east": {
+          "uv": [
+            1.5,
+            1.3,
+            14.5,
+            2.7
+          ],
+          "texture": "#sprinkler_head"
+        },
+        "up": {
+          "uv": [
+            7,
+            1.5,
+            9,
+            14.5
+          ],
+          "texture": "#sprinkler_head"
+        },
+        "down": {
+          "uv": [
+            7,
+            1.5,
+            9,
+            14.5
+          ],
+          "texture": "#sprinkler_head"
+        }
+      }
+    }
+  ]
+}

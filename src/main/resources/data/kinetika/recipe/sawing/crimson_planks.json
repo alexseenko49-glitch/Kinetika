@@ -1,0 +1,16 @@
+{
+  "type": "kinetika:sawing",
+  "inputs": [
+    {
+      "ingredient": "#minecraft:crimson_stems",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "minecraft:crimson_planks",
+      "count": 6
+    }
+  ],
+  "time": 60
+}

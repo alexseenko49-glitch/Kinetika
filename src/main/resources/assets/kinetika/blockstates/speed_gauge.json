@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "kinetika:block/speed_gauge"
+    },
+    "facing=east": {
+      "model": "kinetika:block/speed_gauge",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "kinetika:block/speed_gauge",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "kinetika:block/speed_gauge",
+      "y": 270
+    }
+  }
+}

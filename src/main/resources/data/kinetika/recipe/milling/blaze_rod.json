@@ -1,0 +1,21 @@
+{
+  "type": "kinetika:milling",
+  "inputs": [
+    {
+      "ingredient": "minecraft:blaze_rod",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "minecraft:blaze_powder",
+      "count": 3
+    },
+    {
+      "id": "minecraft:blaze_powder",
+      "count": 2,
+      "chance": 0.25
+    }
+  ],
+  "time": 100
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "S",
+    "C",
+    "G"
+  ],
+  "key": {
+    "S": "kinetika:spring",
+    "C": "kinetika:bronze_casing",
+    "G": "kinetika:bronze_gear"
+  },
+  "result": {
+    "id": "kinetika:spring_motor",
+    "count": 1
+  }
+}

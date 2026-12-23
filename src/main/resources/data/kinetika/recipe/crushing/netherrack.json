@@ -1,0 +1,22 @@
+{
+  "type": "kinetika:crushing",
+  "inputs": [
+    {
+      "ingredient": "minecraft:netherrack",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "minecraft:gravel",
+      "count": 1,
+      "chance": 0.5
+    },
+    {
+      "id": "minecraft:gold_nugget",
+      "count": 1,
+      "chance": 0.08
+    }
+  ],
+  "time": 60
+}

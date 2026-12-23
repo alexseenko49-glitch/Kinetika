@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "P",
+    "G",
+    "P"
+  ],
+  "key": {
+    "P": "kinetika:fluid_pipe",
+    "G": "kinetika:cogwheel"
+  },
+  "result": {
+    "id": "kinetika:mechanical_pump",
+    "count": 1
+  }
+}

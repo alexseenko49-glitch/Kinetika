@@ -1,0 +1,21 @@
+{
+  "type": "kinetika:washing",
+  "inputs": [
+    {
+      "ingredient": "kinetika:crushed_iron",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "minecraft:iron_nugget",
+      "count": 10
+    },
+    {
+      "id": "minecraft:iron_nugget",
+      "count": 4,
+      "chance": 0.5
+    }
+  ],
+  "time": 100
+}

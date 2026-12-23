@@ -1,0 +1,24 @@
+{
+  "type": "kinetika:mixing",
+  "inputs": [
+    {
+      "ingredient": "kinetika:coal_dust",
+      "count": 1
+    },
+    {
+      "ingredient": "minecraft:blaze_powder",
+      "count": 1
+    },
+    {
+      "ingredient": "minecraft:bone_meal",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "minecraft:gunpowder",
+      "count": 3
+    }
+  ],
+  "time": 120
+}

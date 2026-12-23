@@ -1,0 +1,672 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "kinetika:block/drill_side",
+    "drill_side": "kinetika:block/drill_side",
+    "steel_port": "kinetika:block/steel_port",
+    "bronze_casing": "kinetika:block/bronze_casing",
+    "shaft": "kinetika:block/shaft",
+    "drill_bit": "kinetika:block/drill_bit"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        11,
+        16
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#drill_side"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#drill_side"
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#drill_side"
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#drill_side"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#steel_port"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#steel_port"
+        }
+      }
+    },
+    {
+      "from": [
+        2.5,
+        11,
+        2.5
+      ],
+      "to": [
+        13.5,
+        12.5,
+        13.5
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            2.5,
+            3.5,
+            13.5,
+            5
+          ],
+          "texture": "#bronze_casing"
+        },
+        "south": {
+          "uv": [
+            2.5,
+            3.5,
+            13.5,
+            5
+          ],
+          "texture": "#bronze_casing"
+        },
+        "west": {
+          "uv": [
+            2.5,
+            3.5,
+            13.5,
+            5
+          ],
+          "texture": "#bronze_casing"
+        },
+        "east": {
+          "uv": [
+            2.5,
+            3.5,
+            13.5,
+            5
+          ],
+          "texture": "#bronze_casing"
+        },
+        "up": {
+          "uv": [
+            2.5,
+            2.5,
+            13.5,
+            13.5
+          ],
+          "texture": "#bronze_casing"
+        },
+        "down": {
+          "uv": [
+            2.5,
+            2.5,
+            13.5,
+            13.5
+          ],
+          "texture": "#bronze_casing"
+        }
+      }
+    },
+    {
+      "from": [
+        7,
+        6,
+        7
+      ],
+      "to": [
+        9,
+        13,
+        9
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            7,
+            3,
+            9,
+            10
+          ],
+          "texture": "#shaft"
+        },
+        "south": {
+          "uv": [
+            7,
+            3,
+            9,
+            10
+          ],
+          "texture": "#shaft"
+        },
+        "west": {
+          "uv": [
+            7,
+            3,
+            9,
+            10
+          ],
+          "texture": "#shaft"
+        },
+        "east": {
+          "uv": [
+            7,
+            3,
+            9,
+            10
+          ],
+          "texture": "#shaft"
+        },
+        "up": {
+          "uv": [
+            7,
+            7,
+            9,
+            9
+          ],
+          "texture": "#shaft"
+        },
+        "down": {
+          "uv": [
+            7,
+            7,
+            9,
+            9
+          ],
+          "texture": "#shaft"
+        }
+      }
+    },
+    {
+      "from": [
+        3,
+        12,
+        3
+      ],
+      "to": [
+        13,
+        14.5,
+        13
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            3,
+            1.5,
+            13,
+            4
+          ],
+          "texture": "#drill_bit"
+        },
+        "south": {
+          "uv": [
+            3,
+            1.5,
+            13,
+            4
+          ],
+          "texture": "#drill_bit"
+        },
+        "west": {
+          "uv": [
+            3,
+            1.5,
+            13,
+            4
+          ],
+          "texture": "#drill_bit"
+        },
+        "east": {
+          "uv": [
+            3,
+            1.5,
+            13,
+            4
+          ],
+          "texture": "#drill_bit"
+        },
+        "up": {
+          "uv": [
+            3,
+            3,
+            13,
+            13
+          ],
+          "texture": "#drill_bit"
+        },
+        "down": {
+          "uv": [
+            3,
+            3,
+            13,
+            13
+          ],
+          "texture": "#drill_bit"
+        }
+      }
+    },
+    {
+      "from": [
+        4,
+        14.5,
+        4
+      ],
+      "to": [
+        12,
+        17,
+        12
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "axis": "y",
+        "angle": 22.5
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            4,
+            0,
+            12,
+            2.5
+          ],
+          "texture": "#drill_bit"
+        },
+        "south": {
+          "uv": [
+            4,
+            0,
+            12,
+            2.5
+          ],
+          "texture": "#drill_bit"
+        },
+        "west": {
+          "uv": [
+            4,
+            0,
+            12,
+            2.5
+          ],
+          "texture": "#drill_bit"
+        },
+        "east": {
+          "uv": [
+            4,
+            0,
+            12,
+            2.5
+          ],
+          "texture": "#drill_bit"
+        },
+        "up": {
+          "uv": [
+            4,
+            4,
+            12,
+            12
+          ],
+          "texture": "#drill_bit"
+        },
+        "down": {
+          "uv": [
+            4,
+            4,
+            12,
+            12
+          ],
+          "texture": "#drill_bit"
+        }
+      }
+    },
+    {
+      "from": [
+        5,
+        17,
+        5
+      ],
+      "to": [
+        11,
+        19.5,
+        11
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "axis": "y",
+        "angle": 45.0
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            5,
+            0,
+            11,
+            2.5
+          ],
+          "texture": "#drill_bit"
+        },
+        "south": {
+          "uv": [
+            5,
+            0,
+            11,
+            2.5
+          ],
+          "texture": "#drill_bit"
+        },
+        "west": {
+          "uv": [
+            5,
+            0,
+            11,
+            2.5
+          ],
+          "texture": "#drill_bit"
+        },
+        "east": {
+          "uv": [
+            5,
+            0,
+            11,
+            2.5
+          ],
+          "texture": "#drill_bit"
+        },
+        "up": {
+          "uv": [
+            5,
+            5,
+            11,
+            11
+          ],
+          "texture": "#drill_bit"
+        },
+        "down": {
+          "uv": [
+            5,
+            5,
+            11,
+            11
+          ],
+          "texture": "#drill_bit"
+        }
+      }
+    },
+    {
+      "from": [
+        6,
+        19.5,
+        6
+      ],
+      "to": [
+        10,
+        21.5,
+        10
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "axis": "y",
+        "angle": 67.5
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            6,
+            0,
+            10,
+            2
+          ],
+          "texture": "#drill_bit"
+        },
+        "south": {
+          "uv": [
+            6,
+            0,
+            10,
+            2
+          ],
+          "texture": "#drill_bit"
+        },
+        "west": {
+          "uv": [
+            6,
+            0,
+            10,
+            2
+          ],
+          "texture": "#drill_bit"
+        },
+        "east": {
+          "uv": [
+            6,
+            0,
+            10,
+            2
+          ],
+          "texture": "#drill_bit"
+        },
+        "up": {
+          "uv": [
+            6,
+            6,
+            10,
+            10
+          ],
+          "texture": "#drill_bit"
+        },
+        "down": {
+          "uv": [
+            6,
+            6,
+            10,
+            10
+          ],
+          "texture": "#drill_bit"
+        }
+      }
+    },
+    {
+      "from": [
+        7,
+        21.5,
+        7
+      ],
+      "to": [
+        9,
+        23,
+        9
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "axis": "y",
+        "angle": 90.0
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            7,
+            0,
+            9,
+            1.5
+          ],
+          "texture": "#drill_bit"
+        },
+        "south": {
+          "uv": [
+            7,
+            0,
+            9,
+            1.5
+          ],
+          "texture": "#drill_bit"
+        },
+        "west": {
+          "uv": [
+            7,
+            0,
+            9,
+            1.5
+          ],
+          "texture": "#drill_bit"
+        },
+        "east": {
+          "uv": [
+            7,
+            0,
+            9,
+            1.5
+          ],
+          "texture": "#drill_bit"
+        },
+        "up": {
+          "uv": [
+            7,
+            7,
+            9,
+            9
+          ],
+          "texture": "#drill_bit"
+        },
+        "down": {
+          "uv": [
+            7,
+            7,
+            9,
+            9
+          ],
+          "texture": "#drill_bit"
+        }
+      }
+    }
+  ],
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    "ground": {
+      "translation": [
+        0,
+        3,
+        0
+      ],
+      "scale": [
+        0.2,
+        0.2,
+        0.2
+      ]
+    },
+    "fixed": {
+      "scale": [
+        0.4,
+        0.4,
+        0.4
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        75,
+        45,
+        0
+      ],
+      "translation": [
+        0,
+        2.5,
+        0
+      ],
+      "scale": [
+        0.3,
+        0.3,
+        0.3
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        45,
+        0
+      ],
+      "scale": [
+        0.325,
+        0.325,
+        0.325
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        225,
+        0
+      ],
+      "scale": [
+        0.325,
+        0.325,
+        0.325
+      ]
+    }
+  }
+}

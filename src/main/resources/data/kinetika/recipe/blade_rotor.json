@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " I ",
+    "ICI",
+    " S "
+  ],
+  "key": {
+    "I": "kinetika:steel_sheet",
+    "C": "kinetika:steel_casing",
+    "S": "kinetika:shaft"
+  },
+  "result": {
+    "id": "kinetika:blade_rotor",
+    "count": 1
+  }
+}

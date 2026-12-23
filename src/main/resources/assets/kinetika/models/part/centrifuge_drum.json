@@ -1,0 +1,300 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "kinetika:block/centrifuge_drum",
+    "centrifuge_drum": "kinetika:block/centrifuge_drum",
+    "centrifuge_top": "kinetika:block/centrifuge_top"
+  },
+  "elements": [
+    {
+      "from": [
+        5.7632,
+        6.2,
+        2.6
+      ],
+      "to": [
+        10.2368,
+        14,
+        13.4
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            5.7632,
+            2,
+            10.2368,
+            9.8
+          ],
+          "texture": "#centrifuge_drum"
+        },
+        "south": {
+          "uv": [
+            5.7632,
+            2,
+            10.2368,
+            9.8
+          ],
+          "texture": "#centrifuge_drum"
+        },
+        "west": {
+          "uv": [
+            2.6,
+            2,
+            13.4,
+            9.8
+          ],
+          "texture": "#centrifuge_drum"
+        },
+        "east": {
+          "uv": [
+            2.6,
+            2,
+            13.4,
+            9.8
+          ],
+          "texture": "#centrifuge_drum"
+        },
+        "up": {
+          "uv": [
+            4.6863,
+            0,
+            11.3137,
+            16
+          ],
+          "texture": "#centrifuge_top"
+        },
+        "down": {
+          "uv": [
+            4.6863,
+            0,
+            11.3137,
+            16
+          ],
+          "texture": "#centrifuge_top"
+        }
+      }
+    },
+    {
+      "from": [
+        2.6,
+        6.212,
+        5.7632
+      ],
+      "to": [
+        13.4,
+        13.988,
+        10.2368
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            2.6,
+            2.012,
+            13.4,
+            9.788
+          ],
+          "texture": "#centrifuge_drum"
+        },
+        "south": {
+          "uv": [
+            2.6,
+            2.012,
+            13.4,
+            9.788
+          ],
+          "texture": "#centrifuge_drum"
+        },
+        "west": {
+          "uv": [
+            5.7632,
+            2.012,
+            10.2368,
+            9.788
+          ],
+          "texture": "#centrifuge_drum"
+        },
+        "east": {
+          "uv": [
+            5.7632,
+            2.012,
+            10.2368,
+            9.788
+          ],
+          "texture": "#centrifuge_drum"
+        },
+        "up": {
+          "uv": [
+            0,
+            4.6863,
+            16,
+            11.3137
+          ],
+          "texture": "#centrifuge_top"
+        },
+        "down": {
+          "uv": [
+            0,
+            4.6863,
+            16,
+            11.3137
+          ],
+          "texture": "#centrifuge_top"
+        }
+      }
+    },
+    {
+      "from": [
+        5.7632,
+        6.224,
+        2.6
+      ],
+      "to": [
+        10.2368,
+        13.976,
+        13.4
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "axis": "y",
+        "angle": 45
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            5.7632,
+            2.024,
+            10.2368,
+            9.776
+          ],
+          "texture": "#centrifuge_drum"
+        },
+        "south": {
+          "uv": [
+            5.7632,
+            2.024,
+            10.2368,
+            9.776
+          ],
+          "texture": "#centrifuge_drum"
+        },
+        "west": {
+          "uv": [
+            2.6,
+            2.024,
+            13.4,
+            9.776
+          ],
+          "texture": "#centrifuge_drum"
+        },
+        "east": {
+          "uv": [
+            2.6,
+            2.024,
+            13.4,
+            9.776
+          ],
+          "texture": "#centrifuge_drum"
+        },
+        "up": {
+          "uv": [
+            4.6863,
+            0,
+            11.3137,
+            16
+          ],
+          "texture": "#centrifuge_top"
+        },
+        "down": {
+          "uv": [
+            4.6863,
+            0,
+            11.3137,
+            16
+          ],
+          "texture": "#centrifuge_top"
+        }
+      }
+    },
+    {
+      "from": [
+        2.6,
+        6.236,
+        5.7632
+      ],
+      "to": [
+        13.4,
+        13.964,
+        10.2368
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "axis": "y",
+        "angle": 45
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            2.6,
+            2.036,
+            13.4,
+            9.764
+          ],
+          "texture": "#centrifuge_drum"
+        },
+        "south": {
+          "uv": [
+            2.6,
+            2.036,
+            13.4,
+            9.764
+          ],
+          "texture": "#centrifuge_drum"
+        },
+        "west": {
+          "uv": [
+            5.7632,
+            2.036,
+            10.2368,
+            9.764
+          ],
+          "texture": "#centrifuge_drum"
+        },
+        "east": {
+          "uv": [
+            5.7632,
+            2.036,
+            10.2368,
+            9.764
+          ],
+          "texture": "#centrifuge_drum"
+        },
+        "up": {
+          "uv": [
+            0,
+            4.6863,
+            16,
+            11.3137
+          ],
+          "texture": "#centrifuge_top"
+        },
+        "down": {
+          "uv": [
+            0,
+            4.6863,
+            16,
+            11.3137
+          ],
+          "texture": "#centrifuge_top"
+        }
+      }
+    }
+  ]
+}

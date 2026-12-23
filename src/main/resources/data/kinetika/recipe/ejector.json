@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SSS",
+    " P ",
+    "GCG"
+  ],
+  "key": {
+    "S": "kinetika:iron_sheet",
+    "P": "minecraft:piston",
+    "G": "kinetika:small_gear",
+    "C": "kinetika:tuff_casing"
+  },
+  "result": {
+    "id": "kinetika:ejector",
+    "count": 1
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "kinetika:washing",
+  "inputs": [
+    {
+      "ingredient": "minecraft:sand",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "minecraft:clay_ball",
+      "count": 1,
+      "chance": 0.25
+    },
+    {
+      "id": "minecraft:gold_nugget",
+      "count": 1,
+      "chance": 0.03
+    }
+  ],
+  "time": 100
+}

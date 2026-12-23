@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "#  ",
+    "## ",
+    "###"
+  ],
+  "key": {
+    "#": "kinetika:bronze_tiles"
+  },
+  "result": {
+    "id": "kinetika:bronze_tile_stairs",
+    "count": 4
+  }
+}

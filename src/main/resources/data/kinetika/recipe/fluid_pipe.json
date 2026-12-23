@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CCC",
+    "   ",
+    "CCC"
+  ],
+  "key": {
+    "C": "kinetika:copper_sheet"
+  },
+  "result": {
+    "id": "kinetika:fluid_pipe",
+    "count": 8
+  }
+}

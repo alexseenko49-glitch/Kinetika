@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": "kinetika:deepslate_tin_ore",
+  "result": {
+    "id": "kinetika:tin_ingot"
+  },
+  "experience": 0.7,
+  "cookingtime": 200
+}

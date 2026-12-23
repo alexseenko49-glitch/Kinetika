@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "WGW",
+    "BSB",
+    "WTW"
+  ],
+  "key": {
+    "W": "kinetika:copper_wire",
+    "G": "kinetika:gold_sheet",
+    "B": "kinetika:bronze_gear",
+    "S": "kinetika:spring",
+    "T": "kinetika:tin_sheet"
+  },
+  "result": {
+    "id": "kinetika:precision_mechanism",
+    "count": 1
+  }
+}

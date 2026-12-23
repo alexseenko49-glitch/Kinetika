@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/template_bars_cap_alt",
+  "textures": {
+    "bars": "kinetika:block/steel_bars",
+    "edge": "kinetika:block/steel_bars"
+  }
+}

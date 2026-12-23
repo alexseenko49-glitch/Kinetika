@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "kinetika:shaft",
+    "kinetika:tuff_casing"
+  ],
+  "result": {
+    "id": "kinetika:encased_shaft",
+    "count": 1
+  }
+}

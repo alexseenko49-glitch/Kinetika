@@ -1,0 +1,21 @@
+{
+  "type": "kinetika:crushing",
+  "inputs": [
+    {
+      "ingredient": "minecraft:deepslate_coal_ore",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "minecraft:coal",
+      "count": 2
+    },
+    {
+      "id": "minecraft:coal",
+      "count": 1,
+      "chance": 0.5
+    }
+  ],
+  "time": 250
+}

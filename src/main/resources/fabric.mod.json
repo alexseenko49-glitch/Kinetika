@@ -1,0 +1,22 @@
+{
+	"schemaVersion": 1,
+	"id": "kinetika",
+	"version": "${version}",
+	"name": "Kinetika",
+	"description": "Rotational machinery for Minecraft: gears, shafts, generators, machines, conveyors and pipes.",
+	"authors": ["alexseenko49-glitch"],
+	"contact": {},
+	"license": "MIT",
+	"icon": "assets/kinetika/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["com.kinetika.Kinetika"],
+		"client": ["com.kinetika.client.KinetikaClient"]
+	},
+	"depends": {
+		"fabricloader": ">=0.17.3",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

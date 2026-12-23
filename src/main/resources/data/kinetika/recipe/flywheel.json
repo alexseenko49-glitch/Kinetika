@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SSS",
+    "SHS",
+    "SSS"
+  ],
+  "key": {
+    "S": "kinetika:steel_ingot",
+    "H": "kinetika:shaft"
+  },
+  "result": {
+    "id": "kinetika:flywheel",
+    "count": 1
+  }
+}

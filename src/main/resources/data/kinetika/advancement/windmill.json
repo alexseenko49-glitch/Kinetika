@@ -1,0 +1,27 @@
+{
+  "parent": "kinetika:water_wheel",
+  "display": {
+    "icon": {
+      "id": "kinetika:windmill"
+    },
+    "title": {
+      "translate": "advancements.kinetika.windmill.title"
+    },
+    "description": {
+      "translate": "advancements.kinetika.windmill.description"
+    },
+    "frame": "task"
+  },
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:windmill"
+          }
+        ]
+      }
+    }
+  }
+}

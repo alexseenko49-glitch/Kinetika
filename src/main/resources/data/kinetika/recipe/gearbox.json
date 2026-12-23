@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " C ",
+    "CTC",
+    " C "
+  ],
+  "key": {
+    "C": "kinetika:cogwheel",
+    "T": "kinetika:tuff_casing"
+  },
+  "result": {
+    "id": "kinetika:gearbox",
+    "count": 1
+  }
+}

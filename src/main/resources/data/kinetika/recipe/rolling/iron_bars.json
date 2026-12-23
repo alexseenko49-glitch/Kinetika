@@ -1,0 +1,16 @@
+{
+  "type": "kinetika:rolling",
+  "inputs": [
+    {
+      "ingredient": "kinetika:iron_sheet",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "minecraft:iron_bars",
+      "count": 4
+    }
+  ],
+  "time": 80
+}

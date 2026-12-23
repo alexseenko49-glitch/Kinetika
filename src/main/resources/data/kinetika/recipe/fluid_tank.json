@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CGC",
+    "G G",
+    "CGC"
+  ],
+  "key": {
+    "C": "kinetika:copper_sheet",
+    "G": "minecraft:glass"
+  },
+  "result": {
+    "id": "kinetika:fluid_tank",
+    "count": 1
+  }
+}

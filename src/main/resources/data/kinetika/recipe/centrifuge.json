@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "TBT",
+    "GCG"
+  ],
+  "key": {
+    "T": "kinetika:tin_sheet",
+    "B": "minecraft:bucket",
+    "G": "kinetika:bronze_gear",
+    "C": "kinetika:steel_casing"
+  },
+  "result": {
+    "id": "kinetika:centrifuge",
+    "count": 1
+  }
+}

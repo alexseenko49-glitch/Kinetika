@@ -1,0 +1,27 @@
+{
+  "parent": "kinetika:root",
+  "display": {
+    "icon": {
+      "id": "kinetika:hand_crank"
+    },
+    "title": {
+      "translate": "advancements.kinetika.hand_crank.title"
+    },
+    "description": {
+      "translate": "advancements.kinetika.hand_crank.description"
+    },
+    "frame": "task"
+  },
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:hand_crank"
+          }
+        ]
+      }
+    }
+  }
+}

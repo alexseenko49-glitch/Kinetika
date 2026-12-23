@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SSS",
+    "GCG"
+  ],
+  "key": {
+    "S": "kinetika:steel_ingot",
+    "G": "kinetika:small_gear",
+    "C": "kinetika:tuff_casing"
+  },
+  "result": {
+    "id": "kinetika:rolling_mill",
+    "count": 1
+  }
+}

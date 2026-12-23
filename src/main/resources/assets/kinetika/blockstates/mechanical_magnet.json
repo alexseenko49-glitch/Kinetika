@@ -1,0 +1,30 @@
+{
+  "variants": {
+    "facing=up": {
+      "model": "kinetika:block/mechanical_magnet"
+    },
+    "facing=down": {
+      "model": "kinetika:block/mechanical_magnet",
+      "x": 180
+    },
+    "facing=north": {
+      "model": "kinetika:block/mechanical_magnet",
+      "x": 90
+    },
+    "facing=south": {
+      "model": "kinetika:block/mechanical_magnet",
+      "x": 90,
+      "y": 180
+    },
+    "facing=east": {
+      "model": "kinetika:block/mechanical_magnet",
+      "x": 90,
+      "y": 90
+    },
+    "facing=west": {
+      "model": "kinetika:block/mechanical_magnet",
+      "x": 90,
+      "y": 270
+    }
+  }
+}

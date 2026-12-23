@@ -1,0 +1,21 @@
+{
+  "type": "kinetika:milling",
+  "inputs": [
+    {
+      "ingredient": "minecraft:gravel",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "minecraft:sand",
+      "count": 1
+    },
+    {
+      "id": "minecraft:flint",
+      "count": 1,
+      "chance": 0.2
+    }
+  ],
+  "time": 200
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CCC",
+    "BGB",
+    "CCC"
+  ],
+  "key": {
+    "C": "kinetika:conveyor",
+    "B": "kinetika:bronze_sheet",
+    "G": "kinetika:bronze_gear"
+  },
+  "result": {
+    "id": "kinetika:fast_conveyor",
+    "count": 6
+  }
+}

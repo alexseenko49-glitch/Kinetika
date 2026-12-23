@@ -1,0 +1,78 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "kinetika:block/ejector_top",
+    "steel_plating": "kinetika:block/steel_plating",
+    "ejector_top": "kinetika:block/ejector_top"
+  },
+  "elements": [
+    {
+      "from": [
+        1,
+        12.1,
+        1
+      ],
+      "to": [
+        15,
+        13.8,
+        15
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            1,
+            2.2,
+            15,
+            3.9
+          ],
+          "texture": "#steel_plating"
+        },
+        "south": {
+          "uv": [
+            1,
+            2.2,
+            15,
+            3.9
+          ],
+          "texture": "#steel_plating"
+        },
+        "west": {
+          "uv": [
+            1,
+            2.2,
+            15,
+            3.9
+          ],
+          "texture": "#steel_plating"
+        },
+        "east": {
+          "uv": [
+            1,
+            2.2,
+            15,
+            3.9
+          ],
+          "texture": "#steel_plating"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#ejector_top"
+        },
+        "down": {
+          "uv": [
+            1,
+            1,
+            15,
+            15
+          ],
+          "texture": "#steel_plating"
+        }
+      }
+    }
+  ]
+}

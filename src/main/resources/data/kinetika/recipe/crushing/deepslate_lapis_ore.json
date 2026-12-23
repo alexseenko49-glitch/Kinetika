@@ -1,0 +1,21 @@
+{
+  "type": "kinetika:crushing",
+  "inputs": [
+    {
+      "ingredient": "minecraft:deepslate_lapis_ore",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "minecraft:lapis_lazuli",
+      "count": 12
+    },
+    {
+      "id": "minecraft:lapis_lazuli",
+      "count": 1,
+      "chance": 0.5
+    }
+  ],
+  "time": 250
+}

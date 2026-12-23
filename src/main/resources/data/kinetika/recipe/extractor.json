@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "C",
+    "H",
+    "G"
+  ],
+  "key": {
+    "C": "kinetika:copper_sheet",
+    "H": "minecraft:hopper",
+    "G": "kinetika:small_gear"
+  },
+  "result": {
+    "id": "kinetika:extractor",
+    "count": 2
+  }
+}

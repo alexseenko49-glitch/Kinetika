@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PPP",
+    "PSP",
+    "PPP"
+  ],
+  "key": {
+    "P": "#minecraft:wooden_slabs",
+    "S": "kinetika:shaft"
+  },
+  "result": {
+    "id": "kinetika:water_wheel",
+    "count": 1
+  }
+}

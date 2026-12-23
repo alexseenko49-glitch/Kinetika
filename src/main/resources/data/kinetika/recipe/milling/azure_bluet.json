@@ -1,0 +1,21 @@
+{
+  "type": "kinetika:milling",
+  "inputs": [
+    {
+      "ingredient": "minecraft:azure_bluet",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "minecraft:light_gray_dye",
+      "count": 2
+    },
+    {
+      "id": "minecraft:light_gray_dye",
+      "count": 1,
+      "chance": 0.25
+    }
+  ],
+  "time": 50
+}

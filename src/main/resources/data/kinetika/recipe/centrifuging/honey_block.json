@@ -1,0 +1,21 @@
+{
+  "type": "kinetika:centrifuging",
+  "inputs": [
+    {
+      "ingredient": "minecraft:honey_block",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "minecraft:sugar",
+      "count": 6
+    },
+    {
+      "id": "minecraft:honeycomb",
+      "count": 1,
+      "chance": 0.5
+    }
+  ],
+  "time": 160
+}

@@ -1,0 +1,360 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "kinetika:block/steel_casing",
+    "magnet_side": "kinetika:block/magnet_side",
+    "magnet_top": "kinetika:block/magnet_top",
+    "steel_port": "kinetika:block/steel_port",
+    "gauge_needle": "kinetika:block/gauge_needle",
+    "tin_block": "kinetika:block/tin_block"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        8,
+        16
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#magnet_side",
+          "cullface": "north"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#magnet_side",
+          "cullface": "south"
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#magnet_side",
+          "cullface": "west"
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#magnet_side",
+          "cullface": "east"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#magnet_top"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#steel_port",
+          "cullface": "down"
+        }
+      }
+    },
+    {
+      "from": [
+        2,
+        8,
+        5
+      ],
+      "to": [
+        6,
+        13,
+        11
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            10,
+            3,
+            14,
+            8
+          ],
+          "texture": "#gauge_needle"
+        },
+        "south": {
+          "uv": [
+            2,
+            3,
+            6,
+            8
+          ],
+          "texture": "#gauge_needle"
+        },
+        "west": {
+          "uv": [
+            5,
+            3,
+            11,
+            8
+          ],
+          "texture": "#gauge_needle"
+        },
+        "east": {
+          "uv": [
+            5,
+            3,
+            11,
+            8
+          ],
+          "texture": "#gauge_needle"
+        },
+        "up": {
+          "uv": [
+            2,
+            5,
+            6,
+            11
+          ],
+          "texture": "#gauge_needle"
+        },
+        "down": {
+          "uv": [
+            2,
+            5,
+            6,
+            11
+          ],
+          "texture": "#gauge_needle"
+        }
+      }
+    },
+    {
+      "from": [
+        10,
+        8,
+        5
+      ],
+      "to": [
+        14,
+        13,
+        11
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            2,
+            3,
+            6,
+            8
+          ],
+          "texture": "#gauge_needle"
+        },
+        "south": {
+          "uv": [
+            10,
+            3,
+            14,
+            8
+          ],
+          "texture": "#gauge_needle"
+        },
+        "west": {
+          "uv": [
+            5,
+            3,
+            11,
+            8
+          ],
+          "texture": "#gauge_needle"
+        },
+        "east": {
+          "uv": [
+            5,
+            3,
+            11,
+            8
+          ],
+          "texture": "#gauge_needle"
+        },
+        "up": {
+          "uv": [
+            10,
+            5,
+            14,
+            11
+          ],
+          "texture": "#gauge_needle"
+        },
+        "down": {
+          "uv": [
+            10,
+            5,
+            14,
+            11
+          ],
+          "texture": "#gauge_needle"
+        }
+      }
+    },
+    {
+      "from": [
+        2,
+        13,
+        5
+      ],
+      "to": [
+        6,
+        16,
+        11
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            10,
+            0,
+            14,
+            3
+          ],
+          "texture": "#tin_block"
+        },
+        "south": {
+          "uv": [
+            2,
+            0,
+            6,
+            3
+          ],
+          "texture": "#tin_block"
+        },
+        "west": {
+          "uv": [
+            5,
+            0,
+            11,
+            3
+          ],
+          "texture": "#tin_block"
+        },
+        "east": {
+          "uv": [
+            5,
+            0,
+            11,
+            3
+          ],
+          "texture": "#tin_block"
+        },
+        "up": {
+          "uv": [
+            2,
+            5,
+            6,
+            11
+          ],
+          "texture": "#tin_block",
+          "cullface": "up"
+        },
+        "down": {
+          "uv": [
+            2,
+            5,
+            6,
+            11
+          ],
+          "texture": "#tin_block"
+        }
+      }
+    },
+    {
+      "from": [
+        10,
+        13,
+        5
+      ],
+      "to": [
+        14,
+        16,
+        11
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            2,
+            0,
+            6,
+            3
+          ],
+          "texture": "#tin_block"
+        },
+        "south": {
+          "uv": [
+            10,
+            0,
+            14,
+            3
+          ],
+          "texture": "#tin_block"
+        },
+        "west": {
+          "uv": [
+            5,
+            0,
+            11,
+            3
+          ],
+          "texture": "#tin_block"
+        },
+        "east": {
+          "uv": [
+            5,
+            0,
+            11,
+            3
+          ],
+          "texture": "#tin_block"
+        },
+        "up": {
+          "uv": [
+            10,
+            5,
+            14,
+            11
+          ],
+          "texture": "#tin_block",
+          "cullface": "up"
+        },
+        "down": {
+          "uv": [
+            10,
+            5,
+            14,
+            11
+          ],
+          "texture": "#tin_block"
+        }
+      }
+    }
+  ]
+}

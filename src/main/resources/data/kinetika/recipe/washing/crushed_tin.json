@@ -1,0 +1,21 @@
+{
+  "type": "kinetika:washing",
+  "inputs": [
+    {
+      "ingredient": "kinetika:crushed_tin",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:tin_nugget",
+      "count": 10
+    },
+    {
+      "id": "kinetika:tin_nugget",
+      "count": 4,
+      "chance": 0.5
+    }
+  ],
+  "time": 100
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "KKK",
+    "LLL"
+  ],
+  "key": {
+    "K": "minecraft:dried_kelp",
+    "L": "minecraft:leather"
+  },
+  "result": {
+    "id": "kinetika:conveyor_belt",
+    "count": 2
+  }
+}

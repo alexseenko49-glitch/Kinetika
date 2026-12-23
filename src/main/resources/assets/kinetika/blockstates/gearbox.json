@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=y": {
+      "model": "kinetika:block/gearbox"
+    },
+    "axis=x": {
+      "model": "kinetika:block/gearbox",
+      "x": 90,
+      "y": 90
+    },
+    "axis=z": {
+      "model": "kinetika:block/gearbox",
+      "x": 90
+    }
+  }
+}

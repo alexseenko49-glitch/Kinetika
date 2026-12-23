@@ -1,0 +1,21 @@
+{
+  "type": "kinetika:crushing",
+  "inputs": [
+    {
+      "ingredient": "minecraft:deepslate_redstone_ore",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "minecraft:redstone",
+      "count": 8
+    },
+    {
+      "id": "minecraft:redstone",
+      "count": 1,
+      "chance": 0.5
+    }
+  ],
+  "time": 250
+}

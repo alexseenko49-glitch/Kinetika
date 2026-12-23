@@ -1,0 +1,16 @@
+{
+  "type": "kinetika:rolling",
+  "inputs": [
+    {
+      "ingredient": "minecraft:iron_ingot",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "minecraft:iron_chain",
+      "count": 2
+    }
+  ],
+  "time": 80
+}

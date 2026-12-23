@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "kinetika:encased_shaft",
+    "minecraft:comparator"
+  ],
+  "result": {
+    "id": "kinetika:kinetic_sensor",
+    "count": 1
+  }
+}

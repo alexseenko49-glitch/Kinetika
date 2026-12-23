@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "B",
+    "C",
+    "S"
+  ],
+  "key": {
+    "B": "kinetika:saw_blade",
+    "C": "kinetika:tuff_casing",
+    "S": "kinetika:shaft"
+  },
+  "result": {
+    "id": "kinetika:mechanical_saw",
+    "count": 1
+  }
+}

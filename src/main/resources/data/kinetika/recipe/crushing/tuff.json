@@ -1,0 +1,26 @@
+{
+  "type": "kinetika:crushing",
+  "inputs": [
+    {
+      "ingredient": "minecraft:tuff",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "minecraft:gravel",
+      "count": 1
+    },
+    {
+      "id": "minecraft:iron_nugget",
+      "count": 1,
+      "chance": 0.12
+    },
+    {
+      "id": "kinetika:tin_nugget",
+      "count": 1,
+      "chance": 0.12
+    }
+  ],
+  "time": 100
+}

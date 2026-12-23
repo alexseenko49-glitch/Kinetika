@@ -1,0 +1,26 @@
+{
+  "type": "kinetika:crushing",
+  "inputs": [
+    {
+      "ingredient": "minecraft:deepslate_gold_ore",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:crushed_gold",
+      "count": 2
+    },
+    {
+      "id": "kinetika:crushed_gold",
+      "count": 1,
+      "chance": 0.5
+    },
+    {
+      "id": "minecraft:cobblestone",
+      "count": 1,
+      "chance": 0.15
+    }
+  ],
+  "time": 200
+}

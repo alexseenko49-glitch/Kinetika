@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BBB"
+  ],
+  "key": {
+    "B": "kinetika:steel_grate"
+  },
+  "result": {
+    "id": "kinetika:steel_catwalk",
+    "count": 6
+  }
+}

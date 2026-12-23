@@ -1,0 +1,16 @@
+{
+  "type": "kinetika:rolling",
+  "inputs": [
+    {
+      "ingredient": "kinetika:steel_rod",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:spring",
+      "count": 1
+    }
+  ],
+  "time": 80
+}

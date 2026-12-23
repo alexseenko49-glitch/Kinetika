@@ -1,0 +1,28 @@
+{
+  "variants": {
+    "axis=y,powered=false": {
+      "model": "kinetika:block/reverser"
+    },
+    "axis=y,powered=true": {
+      "model": "kinetika:block/reverser_on"
+    },
+    "axis=x,powered=false": {
+      "model": "kinetika:block/reverser",
+      "x": 90,
+      "y": 90
+    },
+    "axis=x,powered=true": {
+      "model": "kinetika:block/reverser_on",
+      "x": 90,
+      "y": 90
+    },
+    "axis=z,powered=false": {
+      "model": "kinetika:block/reverser",
+      "x": 90
+    },
+    "axis=z,powered=true": {
+      "model": "kinetika:block/reverser_on",
+      "x": 90
+    }
+  }
+}

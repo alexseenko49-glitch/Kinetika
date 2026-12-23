@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " I ",
+    "III",
+    "IGI"
+  ],
+  "key": {
+    "I": "kinetika:iron_sheet",
+    "G": "kinetika:small_gear"
+  },
+  "result": {
+    "id": "kinetika:drill_head",
+    "count": 1
+  }
+}

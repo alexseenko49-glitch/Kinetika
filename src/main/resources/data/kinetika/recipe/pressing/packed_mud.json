@@ -1,0 +1,16 @@
+{
+  "type": "kinetika:pressing",
+  "inputs": [
+    {
+      "ingredient": "minecraft:mud",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "minecraft:packed_mud",
+      "count": 1
+    }
+  ],
+  "time": 40
+}

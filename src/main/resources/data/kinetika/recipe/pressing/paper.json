@@ -1,0 +1,16 @@
+{
+  "type": "kinetika:pressing",
+  "inputs": [
+    {
+      "ingredient": "minecraft:sugar_cane",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "minecraft:paper",
+      "count": 1
+    }
+  ],
+  "time": 40
+}

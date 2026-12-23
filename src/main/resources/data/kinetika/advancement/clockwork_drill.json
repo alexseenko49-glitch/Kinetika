@@ -1,0 +1,27 @@
+{
+  "parent": "kinetika:precision",
+  "display": {
+    "icon": {
+      "id": "kinetika:clockwork_drill"
+    },
+    "title": {
+      "translate": "advancements.kinetika.clockwork_drill.title"
+    },
+    "description": {
+      "translate": "advancements.kinetika.clockwork_drill.description"
+    },
+    "frame": "challenge"
+  },
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:clockwork_drill"
+          }
+        ]
+      }
+    }
+  }
+}

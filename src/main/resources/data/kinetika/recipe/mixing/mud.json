@@ -1,0 +1,18 @@
+{
+  "type": "kinetika:mixing",
+  "inputs": [
+    {
+      "ingredient": "minecraft:dirt",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "minecraft:mud",
+      "count": 1
+    }
+  ],
+  "time": 40,
+  "fluid": "minecraft:water",
+  "fluid_amount": 250
+}

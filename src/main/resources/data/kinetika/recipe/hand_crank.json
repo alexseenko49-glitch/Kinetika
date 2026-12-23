@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PPP",
+    "  A"
+  ],
+  "key": {
+    "P": "#minecraft:planks",
+    "A": "kinetika:shaft"
+  },
+  "result": {
+    "id": "kinetika:hand_crank",
+    "count": 1
+  }
+}

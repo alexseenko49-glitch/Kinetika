@@ -1,0 +1,26 @@
+{
+  "type": "kinetika:mixing",
+  "inputs": [
+    {
+      "ingredient": "minecraft:dried_kelp",
+      "count": 4
+    },
+    {
+      "ingredient": "minecraft:slime_ball",
+      "count": 1
+    },
+    {
+      "ingredient": "minecraft:glass_bottle",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:machine_oil",
+      "count": 1
+    }
+  ],
+  "time": 160,
+  "fluid": "minecraft:water",
+  "fluid_amount": 250
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": "kinetika:steel_ingot"
+  },
+  "result": {
+    "id": "kinetika:steel_block",
+    "count": 1
+  }
+}

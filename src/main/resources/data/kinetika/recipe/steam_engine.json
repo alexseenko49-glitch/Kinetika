@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " P ",
+    "PFP",
+    "GCG"
+  ],
+  "key": {
+    "P": "kinetika:engine_piston",
+    "F": "minecraft:blast_furnace",
+    "G": "kinetika:steel_gear",
+    "C": "kinetika:copper_casing"
+  },
+  "result": {
+    "id": "kinetika:steam_engine",
+    "count": 1
+  }
+}

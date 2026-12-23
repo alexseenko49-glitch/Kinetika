@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "kinetika:block/steel_plating",
+    "top": "kinetika:block/steel_plating",
+    "side": "kinetika:block/steel_plating"
+  }
+}

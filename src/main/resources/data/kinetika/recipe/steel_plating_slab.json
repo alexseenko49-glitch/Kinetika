@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###"
+  ],
+  "key": {
+    "#": "kinetika:steel_plating"
+  },
+  "result": {
+    "id": "kinetika:steel_plating_slab",
+    "count": 6
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "type": "kinetika:milling",
+  "inputs": [
+    {
+      "ingredient": "minecraft:bone",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "minecraft:bone_meal",
+      "count": 4
+    },
+    {
+      "id": "minecraft:bone_meal",
+      "count": 2,
+      "chance": 0.5
+    }
+  ],
+  "time": 60
+}

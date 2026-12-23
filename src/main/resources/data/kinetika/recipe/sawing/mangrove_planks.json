@@ -1,0 +1,16 @@
+{
+  "type": "kinetika:sawing",
+  "inputs": [
+    {
+      "ingredient": "#minecraft:mangrove_logs",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "minecraft:mangrove_planks",
+      "count": 6
+    }
+  ],
+  "time": 60
+}

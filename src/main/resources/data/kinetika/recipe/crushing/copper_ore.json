@@ -1,0 +1,26 @@
+{
+  "type": "kinetika:crushing",
+  "inputs": [
+    {
+      "ingredient": "minecraft:copper_ore",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:crushed_copper",
+      "count": 5
+    },
+    {
+      "id": "kinetika:crushed_copper",
+      "count": 1,
+      "chance": 0.5
+    },
+    {
+      "id": "minecraft:cobblestone",
+      "count": 1,
+      "chance": 0.15
+    }
+  ],
+  "time": 200
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "kinetika:tuff_casing",
+    "kinetika:small_gear",
+    "minecraft:hopper"
+  ],
+  "result": {
+    "id": "kinetika:splitter",
+    "count": 1
+  }
+}

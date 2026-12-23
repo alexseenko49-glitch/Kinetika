@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SSS",
+    " R ",
+    " G "
+  ],
+  "key": {
+    "S": "kinetika:steel_sheet",
+    "R": "kinetika:steel_rod",
+    "G": "kinetika:bronze_gear"
+  },
+  "result": {
+    "id": "kinetika:engine_piston",
+    "count": 1
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "kinetika:milling",
+  "inputs": [
+    {
+      "ingredient": "minecraft:wheat",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:wheat_flour",
+      "count": 1
+    },
+    {
+      "id": "kinetika:wheat_flour",
+      "count": 1,
+      "chance": 0.25
+    },
+    {
+      "id": "minecraft:wheat_seeds",
+      "count": 1,
+      "chance": 0.25
+    }
+  ],
+  "time": 60
+}

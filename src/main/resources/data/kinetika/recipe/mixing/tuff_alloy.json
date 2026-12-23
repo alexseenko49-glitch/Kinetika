@@ -1,0 +1,20 @@
+{
+  "type": "kinetika:mixing",
+  "inputs": [
+    {
+      "ingredient": "minecraft:tuff",
+      "count": 2
+    },
+    {
+      "ingredient": "minecraft:iron_nugget",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:tuff_alloy",
+      "count": 3
+    }
+  ],
+  "time": 80
+}

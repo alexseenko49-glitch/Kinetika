@@ -1,0 +1,16 @@
+{
+  "type": "kinetika:sawing",
+  "inputs": [
+    {
+      "ingredient": "#minecraft:planks",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "minecraft:stick",
+      "count": 3
+    }
+  ],
+  "time": 30
+}

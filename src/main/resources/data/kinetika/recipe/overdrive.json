@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "L",
+    "S",
+    "C"
+  ],
+  "key": {
+    "L": "kinetika:cogwheel",
+    "S": "kinetika:steel_casing",
+    "C": "kinetika:large_cogwheel"
+  },
+  "result": {
+    "id": "kinetika:overdrive",
+    "count": 1
+  }
+}

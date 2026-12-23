@@ -1,0 +1,27 @@
+{
+  "type": "kinetika:washing",
+  "inputs": [
+    {
+      "ingredient": "minecraft:gravel",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "minecraft:flint",
+      "count": 1,
+      "chance": 0.25
+    },
+    {
+      "id": "minecraft:iron_nugget",
+      "count": 1,
+      "chance": 0.12
+    },
+    {
+      "id": "kinetika:tin_nugget",
+      "count": 1,
+      "chance": 0.12
+    }
+  ],
+  "time": 100
+}

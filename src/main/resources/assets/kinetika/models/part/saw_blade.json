@@ -1,0 +1,41 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "kinetika:block/saw_blade",
+    "saw_blade": "kinetika:block/saw_blade"
+  },
+  "elements": [
+    {
+      "from": [
+        7.75,
+        0.5,
+        0.5
+      ],
+      "to": [
+        8.25,
+        15.5,
+        15.5
+      ],
+      "faces": {
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#saw_blade"
+        },
+        "east": {
+          "uv": [
+            16,
+            0,
+            0,
+            16
+          ],
+          "texture": "#saw_blade"
+        }
+      }
+    }
+  ]
+}

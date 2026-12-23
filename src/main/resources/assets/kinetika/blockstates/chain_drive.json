@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=y": {
+      "model": "kinetika:block/chain_drive"
+    },
+    "axis=x": {
+      "model": "kinetika:block/chain_drive",
+      "x": 90,
+      "y": 90
+    },
+    "axis=z": {
+      "model": "kinetika:block/chain_drive",
+      "x": 90
+    }
+  }
+}

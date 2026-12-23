@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SSS",
+    "CHC",
+    "SSS"
+  ],
+  "key": {
+    "S": "kinetika:iron_sheet",
+    "C": "kinetika:steel_casing",
+    "H": "minecraft:chest"
+  },
+  "result": {
+    "id": "kinetika:item_vault",
+    "count": 1
+  }
+}

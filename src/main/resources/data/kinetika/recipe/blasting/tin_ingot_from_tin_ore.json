@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "ingredient": "kinetika:tin_ore",
+  "result": {
+    "id": "kinetika:tin_ingot"
+  },
+  "experience": 0.7,
+  "cookingtime": 100
+}

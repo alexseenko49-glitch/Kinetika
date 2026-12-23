@@ -1,0 +1,907 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "kinetika:block/crusher_roller",
+    "crusher_roller": "kinetika:block/crusher_roller",
+    "steel_block": "kinetika:block/steel_block"
+  },
+  "elements": [
+    {
+      "from": [
+        6.6331,
+        2.1,
+        4.7
+      ],
+      "to": [
+        9.3669,
+        13.9,
+        11.3
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            6.6331,
+            2.1,
+            9.3669,
+            13.9
+          ],
+          "texture": "#crusher_roller"
+        },
+        "south": {
+          "uv": [
+            6.6331,
+            2.1,
+            9.3669,
+            13.9
+          ],
+          "texture": "#crusher_roller"
+        },
+        "west": {
+          "uv": [
+            4.7,
+            2.1,
+            11.3,
+            13.9
+          ],
+          "texture": "#crusher_roller"
+        },
+        "east": {
+          "uv": [
+            4.7,
+            2.1,
+            11.3,
+            13.9
+          ],
+          "texture": "#crusher_roller"
+        },
+        "up": {
+          "uv": [
+            6.6331,
+            4.7,
+            9.3669,
+            11.3
+          ],
+          "texture": "#steel_block"
+        },
+        "down": {
+          "uv": [
+            6.6331,
+            4.7,
+            9.3669,
+            11.3
+          ],
+          "texture": "#steel_block"
+        }
+      }
+    },
+    {
+      "from": [
+        4.7,
+        2.112,
+        6.6331
+      ],
+      "to": [
+        11.3,
+        13.888,
+        9.3669
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            4.7,
+            2.112,
+            11.3,
+            13.888
+          ],
+          "texture": "#crusher_roller"
+        },
+        "south": {
+          "uv": [
+            4.7,
+            2.112,
+            11.3,
+            13.888
+          ],
+          "texture": "#crusher_roller"
+        },
+        "west": {
+          "uv": [
+            6.6331,
+            2.112,
+            9.3669,
+            13.888
+          ],
+          "texture": "#crusher_roller"
+        },
+        "east": {
+          "uv": [
+            6.6331,
+            2.112,
+            9.3669,
+            13.888
+          ],
+          "texture": "#crusher_roller"
+        },
+        "up": {
+          "uv": [
+            4.7,
+            6.6331,
+            11.3,
+            9.3669
+          ],
+          "texture": "#steel_block"
+        },
+        "down": {
+          "uv": [
+            4.7,
+            6.6331,
+            11.3,
+            9.3669
+          ],
+          "texture": "#steel_block"
+        }
+      }
+    },
+    {
+      "from": [
+        6.6331,
+        2.124,
+        4.7
+      ],
+      "to": [
+        9.3669,
+        13.876,
+        11.3
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "axis": "y",
+        "angle": 45
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            6.6331,
+            2.124,
+            9.3669,
+            13.876
+          ],
+          "texture": "#crusher_roller"
+        },
+        "south": {
+          "uv": [
+            6.6331,
+            2.124,
+            9.3669,
+            13.876
+          ],
+          "texture": "#crusher_roller"
+        },
+        "west": {
+          "uv": [
+            4.7,
+            2.124,
+            11.3,
+            13.876
+          ],
+          "texture": "#crusher_roller"
+        },
+        "east": {
+          "uv": [
+            4.7,
+            2.124,
+            11.3,
+            13.876
+          ],
+          "texture": "#crusher_roller"
+        },
+        "up": {
+          "uv": [
+            6.6331,
+            4.7,
+            9.3669,
+            11.3
+          ],
+          "texture": "#steel_block"
+        },
+        "down": {
+          "uv": [
+            6.6331,
+            4.7,
+            9.3669,
+            11.3
+          ],
+          "texture": "#steel_block"
+        }
+      }
+    },
+    {
+      "from": [
+        4.7,
+        2.136,
+        6.6331
+      ],
+      "to": [
+        11.3,
+        13.864,
+        9.3669
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "axis": "y",
+        "angle": 45
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            4.7,
+            2.136,
+            11.3,
+            13.864
+          ],
+          "texture": "#crusher_roller"
+        },
+        "south": {
+          "uv": [
+            4.7,
+            2.136,
+            11.3,
+            13.864
+          ],
+          "texture": "#crusher_roller"
+        },
+        "west": {
+          "uv": [
+            6.6331,
+            2.136,
+            9.3669,
+            13.864
+          ],
+          "texture": "#crusher_roller"
+        },
+        "east": {
+          "uv": [
+            6.6331,
+            2.136,
+            9.3669,
+            13.864
+          ],
+          "texture": "#crusher_roller"
+        },
+        "up": {
+          "uv": [
+            4.7,
+            6.6331,
+            11.3,
+            9.3669
+          ],
+          "texture": "#steel_block"
+        },
+        "down": {
+          "uv": [
+            4.7,
+            6.6331,
+            11.3,
+            9.3669
+          ],
+          "texture": "#steel_block"
+        }
+      }
+    },
+    {
+      "from": [
+        7.5,
+        3,
+        11
+      ],
+      "to": [
+        8.5,
+        6,
+        12.1
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            7.5,
+            10,
+            8.5,
+            13
+          ],
+          "texture": "#crusher_roller"
+        },
+        "south": {
+          "uv": [
+            7.5,
+            10,
+            8.5,
+            13
+          ],
+          "texture": "#crusher_roller"
+        },
+        "west": {
+          "uv": [
+            11,
+            10,
+            12.1,
+            13
+          ],
+          "texture": "#crusher_roller"
+        },
+        "east": {
+          "uv": [
+            3.9,
+            10,
+            5,
+            13
+          ],
+          "texture": "#crusher_roller"
+        },
+        "up": {
+          "uv": [
+            7.5,
+            11,
+            8.5,
+            12.1
+          ],
+          "texture": "#crusher_roller"
+        },
+        "down": {
+          "uv": [
+            7.5,
+            3.9,
+            8.5,
+            5
+          ],
+          "texture": "#crusher_roller"
+        }
+      }
+    },
+    {
+      "from": [
+        7.5,
+        3,
+        11
+      ],
+      "to": [
+        8.5,
+        6,
+        12.1
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "axis": "y",
+        "angle": 90.0
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            7.5,
+            10,
+            8.5,
+            13
+          ],
+          "texture": "#crusher_roller"
+        },
+        "south": {
+          "uv": [
+            7.5,
+            10,
+            8.5,
+            13
+          ],
+          "texture": "#crusher_roller"
+        },
+        "west": {
+          "uv": [
+            11,
+            10,
+            12.1,
+            13
+          ],
+          "texture": "#crusher_roller"
+        },
+        "east": {
+          "uv": [
+            3.9,
+            10,
+            5,
+            13
+          ],
+          "texture": "#crusher_roller"
+        },
+        "up": {
+          "uv": [
+            7.5,
+            11,
+            8.5,
+            12.1
+          ],
+          "texture": "#crusher_roller"
+        },
+        "down": {
+          "uv": [
+            7.5,
+            3.9,
+            8.5,
+            5
+          ],
+          "texture": "#crusher_roller"
+        }
+      }
+    },
+    {
+      "from": [
+        7.5,
+        3,
+        11
+      ],
+      "to": [
+        8.5,
+        6,
+        12.1
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "axis": "y",
+        "angle": -180.0
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            7.5,
+            10,
+            8.5,
+            13
+          ],
+          "texture": "#crusher_roller"
+        },
+        "south": {
+          "uv": [
+            7.5,
+            10,
+            8.5,
+            13
+          ],
+          "texture": "#crusher_roller"
+        },
+        "west": {
+          "uv": [
+            11,
+            10,
+            12.1,
+            13
+          ],
+          "texture": "#crusher_roller"
+        },
+        "east": {
+          "uv": [
+            3.9,
+            10,
+            5,
+            13
+          ],
+          "texture": "#crusher_roller"
+        },
+        "up": {
+          "uv": [
+            7.5,
+            11,
+            8.5,
+            12.1
+          ],
+          "texture": "#crusher_roller"
+        },
+        "down": {
+          "uv": [
+            7.5,
+            3.9,
+            8.5,
+            5
+          ],
+          "texture": "#crusher_roller"
+        }
+      }
+    },
+    {
+      "from": [
+        7.5,
+        3,
+        11
+      ],
+      "to": [
+        8.5,
+        6,
+        12.1
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "axis": "y",
+        "angle": -90.0
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            7.5,
+            10,
+            8.5,
+            13
+          ],
+          "texture": "#crusher_roller"
+        },
+        "south": {
+          "uv": [
+            7.5,
+            10,
+            8.5,
+            13
+          ],
+          "texture": "#crusher_roller"
+        },
+        "west": {
+          "uv": [
+            11,
+            10,
+            12.1,
+            13
+          ],
+          "texture": "#crusher_roller"
+        },
+        "east": {
+          "uv": [
+            3.9,
+            10,
+            5,
+            13
+          ],
+          "texture": "#crusher_roller"
+        },
+        "up": {
+          "uv": [
+            7.5,
+            11,
+            8.5,
+            12.1
+          ],
+          "texture": "#crusher_roller"
+        },
+        "down": {
+          "uv": [
+            7.5,
+            3.9,
+            8.5,
+            5
+          ],
+          "texture": "#crusher_roller"
+        }
+      }
+    },
+    {
+      "from": [
+        7.5,
+        8,
+        11
+      ],
+      "to": [
+        8.5,
+        11,
+        12.1
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "axis": "y",
+        "angle": 45.0
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            7.5,
+            5,
+            8.5,
+            8
+          ],
+          "texture": "#crusher_roller"
+        },
+        "south": {
+          "uv": [
+            7.5,
+            5,
+            8.5,
+            8
+          ],
+          "texture": "#crusher_roller"
+        },
+        "west": {
+          "uv": [
+            11,
+            5,
+            12.1,
+            8
+          ],
+          "texture": "#crusher_roller"
+        },
+        "east": {
+          "uv": [
+            3.9,
+            5,
+            5,
+            8
+          ],
+          "texture": "#crusher_roller"
+        },
+        "up": {
+          "uv": [
+            7.5,
+            11,
+            8.5,
+            12.1
+          ],
+          "texture": "#crusher_roller"
+        },
+        "down": {
+          "uv": [
+            7.5,
+            3.9,
+            8.5,
+            5
+          ],
+          "texture": "#crusher_roller"
+        }
+      }
+    },
+    {
+      "from": [
+        7.5,
+        8,
+        11
+      ],
+      "to": [
+        8.5,
+        11,
+        12.1
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "axis": "y",
+        "angle": 135.0
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            7.5,
+            5,
+            8.5,
+            8
+          ],
+          "texture": "#crusher_roller"
+        },
+        "south": {
+          "uv": [
+            7.5,
+            5,
+            8.5,
+            8
+          ],
+          "texture": "#crusher_roller"
+        },
+        "west": {
+          "uv": [
+            11,
+            5,
+            12.1,
+            8
+          ],
+          "texture": "#crusher_roller"
+        },
+        "east": {
+          "uv": [
+            3.9,
+            5,
+            5,
+            8
+          ],
+          "texture": "#crusher_roller"
+        },
+        "up": {
+          "uv": [
+            7.5,
+            11,
+            8.5,
+            12.1
+          ],
+          "texture": "#crusher_roller"
+        },
+        "down": {
+          "uv": [
+            7.5,
+            3.9,
+            8.5,
+            5
+          ],
+          "texture": "#crusher_roller"
+        }
+      }
+    },
+    {
+      "from": [
+        7.5,
+        8,
+        11
+      ],
+      "to": [
+        8.5,
+        11,
+        12.1
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "axis": "y",
+        "angle": -135.0
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            7.5,
+            5,
+            8.5,
+            8
+          ],
+          "texture": "#crusher_roller"
+        },
+        "south": {
+          "uv": [
+            7.5,
+            5,
+            8.5,
+            8
+          ],
+          "texture": "#crusher_roller"
+        },
+        "west": {
+          "uv": [
+            11,
+            5,
+            12.1,
+            8
+          ],
+          "texture": "#crusher_roller"
+        },
+        "east": {
+          "uv": [
+            3.9,
+            5,
+            5,
+            8
+          ],
+          "texture": "#crusher_roller"
+        },
+        "up": {
+          "uv": [
+            7.5,
+            11,
+            8.5,
+            12.1
+          ],
+          "texture": "#crusher_roller"
+        },
+        "down": {
+          "uv": [
+            7.5,
+            3.9,
+            8.5,
+            5
+          ],
+          "texture": "#crusher_roller"
+        }
+      }
+    },
+    {
+      "from": [
+        7.5,
+        8,
+        11
+      ],
+      "to": [
+        8.5,
+        11,
+        12.1
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "axis": "y",
+        "angle": -45.0
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            7.5,
+            5,
+            8.5,
+            8
+          ],
+          "texture": "#crusher_roller"
+        },
+        "south": {
+          "uv": [
+            7.5,
+            5,
+            8.5,
+            8
+          ],
+          "texture": "#crusher_roller"
+        },
+        "west": {
+          "uv": [
+            11,
+            5,
+            12.1,
+            8
+          ],
+          "texture": "#crusher_roller"
+        },
+        "east": {
+          "uv": [
+            3.9,
+            5,
+            5,
+            8
+          ],
+          "texture": "#crusher_roller"
+        },
+        "up": {
+          "uv": [
+            7.5,
+            11,
+            8.5,
+            12.1
+          ],
+          "texture": "#crusher_roller"
+        },
+        "down": {
+          "uv": [
+            7.5,
+            3.9,
+            8.5,
+            5
+          ],
+          "texture": "#crusher_roller"
+        }
+      }
+    }
+  ]
+}

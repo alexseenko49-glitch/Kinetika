@@ -1,0 +1,899 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "kinetika:block/windmill_sail",
+    "windmill_hub": "kinetika:block/windmill_hub",
+    "crank_handle": "kinetika:block/crank_handle",
+    "windmill_sail": "kinetika:block/windmill_sail"
+  },
+  "elements": [
+    {
+      "from": [
+        6.7574,
+        7,
+        5
+      ],
+      "to": [
+        9.2426,
+        13,
+        11
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            6.7574,
+            3,
+            9.2426,
+            9
+          ],
+          "texture": "#windmill_hub"
+        },
+        "south": {
+          "uv": [
+            6.7574,
+            3,
+            9.2426,
+            9
+          ],
+          "texture": "#windmill_hub"
+        },
+        "west": {
+          "uv": [
+            5,
+            3,
+            11,
+            9
+          ],
+          "texture": "#windmill_hub"
+        },
+        "east": {
+          "uv": [
+            5,
+            3,
+            11,
+            9
+          ],
+          "texture": "#windmill_hub"
+        },
+        "up": {
+          "uv": [
+            5.5147,
+            2,
+            10.4853,
+            14
+          ],
+          "texture": "#windmill_hub"
+        },
+        "down": {
+          "uv": [
+            5.5147,
+            2,
+            10.4853,
+            14
+          ],
+          "texture": "#windmill_hub"
+        }
+      }
+    },
+    {
+      "from": [
+        5,
+        7.012,
+        6.7574
+      ],
+      "to": [
+        11,
+        12.988,
+        9.2426
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            5,
+            3.012,
+            11,
+            8.988
+          ],
+          "texture": "#windmill_hub"
+        },
+        "south": {
+          "uv": [
+            5,
+            3.012,
+            11,
+            8.988
+          ],
+          "texture": "#windmill_hub"
+        },
+        "west": {
+          "uv": [
+            6.7574,
+            3.012,
+            9.2426,
+            8.988
+          ],
+          "texture": "#windmill_hub"
+        },
+        "east": {
+          "uv": [
+            6.7574,
+            3.012,
+            9.2426,
+            8.988
+          ],
+          "texture": "#windmill_hub"
+        },
+        "up": {
+          "uv": [
+            2,
+            5.5147,
+            14,
+            10.4853
+          ],
+          "texture": "#windmill_hub"
+        },
+        "down": {
+          "uv": [
+            2,
+            5.5147,
+            14,
+            10.4853
+          ],
+          "texture": "#windmill_hub"
+        }
+      }
+    },
+    {
+      "from": [
+        6.7574,
+        7.024,
+        5
+      ],
+      "to": [
+        9.2426,
+        12.976,
+        11
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "axis": "y",
+        "angle": 45
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            6.7574,
+            3.024,
+            9.2426,
+            8.976
+          ],
+          "texture": "#windmill_hub"
+        },
+        "south": {
+          "uv": [
+            6.7574,
+            3.024,
+            9.2426,
+            8.976
+          ],
+          "texture": "#windmill_hub"
+        },
+        "west": {
+          "uv": [
+            5,
+            3.024,
+            11,
+            8.976
+          ],
+          "texture": "#windmill_hub"
+        },
+        "east": {
+          "uv": [
+            5,
+            3.024,
+            11,
+            8.976
+          ],
+          "texture": "#windmill_hub"
+        },
+        "up": {
+          "uv": [
+            5.5147,
+            2,
+            10.4853,
+            14
+          ],
+          "texture": "#windmill_hub"
+        },
+        "down": {
+          "uv": [
+            5.5147,
+            2,
+            10.4853,
+            14
+          ],
+          "texture": "#windmill_hub"
+        }
+      }
+    },
+    {
+      "from": [
+        5,
+        7.036,
+        6.7574
+      ],
+      "to": [
+        11,
+        12.964,
+        9.2426
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "axis": "y",
+        "angle": 45
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            5,
+            3.036,
+            11,
+            8.964
+          ],
+          "texture": "#windmill_hub"
+        },
+        "south": {
+          "uv": [
+            5,
+            3.036,
+            11,
+            8.964
+          ],
+          "texture": "#windmill_hub"
+        },
+        "west": {
+          "uv": [
+            6.7574,
+            3.036,
+            9.2426,
+            8.964
+          ],
+          "texture": "#windmill_hub"
+        },
+        "east": {
+          "uv": [
+            6.7574,
+            3.036,
+            9.2426,
+            8.964
+          ],
+          "texture": "#windmill_hub"
+        },
+        "up": {
+          "uv": [
+            2,
+            5.5147,
+            14,
+            10.4853
+          ],
+          "texture": "#windmill_hub"
+        },
+        "down": {
+          "uv": [
+            2,
+            5.5147,
+            14,
+            10.4853
+          ],
+          "texture": "#windmill_hub"
+        }
+      }
+    },
+    {
+      "from": [
+        7.4,
+        9,
+        10
+      ],
+      "to": [
+        8.6,
+        10.2,
+        31.5
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            7.4,
+            5.8,
+            8.6,
+            7
+          ],
+          "texture": "#crank_handle"
+        },
+        "south": {
+          "uv": [
+            7.4,
+            5.8,
+            8.6,
+            7
+          ],
+          "texture": "#crank_handle"
+        },
+        "west": {
+          "uv": [
+            0,
+            5.8,
+            16,
+            7
+          ],
+          "texture": "#crank_handle"
+        },
+        "east": {
+          "uv": [
+            0,
+            5.8,
+            16,
+            7
+          ],
+          "texture": "#crank_handle"
+        },
+        "up": {
+          "uv": [
+            7.4,
+            0,
+            8.6,
+            16
+          ],
+          "texture": "#crank_handle"
+        },
+        "down": {
+          "uv": [
+            7.4,
+            0,
+            8.6,
+            16
+          ],
+          "texture": "#crank_handle"
+        }
+      }
+    },
+    {
+      "from": [
+        8.6,
+        9.4,
+        13
+      ],
+      "to": [
+        13.6,
+        9.8,
+        31
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            2.4,
+            6.2,
+            7.4,
+            6.6
+          ],
+          "texture": "#windmill_sail"
+        },
+        "south": {
+          "uv": [
+            8.6,
+            6.2,
+            13.6,
+            6.6
+          ],
+          "texture": "#windmill_sail"
+        },
+        "west": {
+          "uv": [
+            0,
+            6.2,
+            16,
+            6.6
+          ],
+          "texture": "#windmill_sail"
+        },
+        "east": {
+          "uv": [
+            0,
+            6.2,
+            16,
+            6.6
+          ],
+          "texture": "#windmill_sail"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#windmill_sail"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#windmill_sail"
+        }
+      }
+    },
+    {
+      "from": [
+        7.4,
+        9,
+        10
+      ],
+      "to": [
+        8.6,
+        10.2,
+        31.5
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "axis": "y",
+        "angle": 90
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            7.4,
+            5.8,
+            8.6,
+            7
+          ],
+          "texture": "#crank_handle"
+        },
+        "south": {
+          "uv": [
+            7.4,
+            5.8,
+            8.6,
+            7
+          ],
+          "texture": "#crank_handle"
+        },
+        "west": {
+          "uv": [
+            0,
+            5.8,
+            16,
+            7
+          ],
+          "texture": "#crank_handle"
+        },
+        "east": {
+          "uv": [
+            0,
+            5.8,
+            16,
+            7
+          ],
+          "texture": "#crank_handle"
+        },
+        "up": {
+          "uv": [
+            7.4,
+            0,
+            8.6,
+            16
+          ],
+          "texture": "#crank_handle"
+        },
+        "down": {
+          "uv": [
+            7.4,
+            0,
+            8.6,
+            16
+          ],
+          "texture": "#crank_handle"
+        }
+      }
+    },
+    {
+      "from": [
+        8.6,
+        9.4,
+        13
+      ],
+      "to": [
+        13.6,
+        9.8,
+        31
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "axis": "y",
+        "angle": 90
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            2.4,
+            6.2,
+            7.4,
+            6.6
+          ],
+          "texture": "#windmill_sail"
+        },
+        "south": {
+          "uv": [
+            8.6,
+            6.2,
+            13.6,
+            6.6
+          ],
+          "texture": "#windmill_sail"
+        },
+        "west": {
+          "uv": [
+            0,
+            6.2,
+            16,
+            6.6
+          ],
+          "texture": "#windmill_sail"
+        },
+        "east": {
+          "uv": [
+            0,
+            6.2,
+            16,
+            6.6
+          ],
+          "texture": "#windmill_sail"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#windmill_sail"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#windmill_sail"
+        }
+      }
+    },
+    {
+      "from": [
+        7.4,
+        9,
+        10
+      ],
+      "to": [
+        8.6,
+        10.2,
+        31.5
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "axis": "y",
+        "angle": -180
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            7.4,
+            5.8,
+            8.6,
+            7
+          ],
+          "texture": "#crank_handle"
+        },
+        "south": {
+          "uv": [
+            7.4,
+            5.8,
+            8.6,
+            7
+          ],
+          "texture": "#crank_handle"
+        },
+        "west": {
+          "uv": [
+            0,
+            5.8,
+            16,
+            7
+          ],
+          "texture": "#crank_handle"
+        },
+        "east": {
+          "uv": [
+            0,
+            5.8,
+            16,
+            7
+          ],
+          "texture": "#crank_handle"
+        },
+        "up": {
+          "uv": [
+            7.4,
+            0,
+            8.6,
+            16
+          ],
+          "texture": "#crank_handle"
+        },
+        "down": {
+          "uv": [
+            7.4,
+            0,
+            8.6,
+            16
+          ],
+          "texture": "#crank_handle"
+        }
+      }
+    },
+    {
+      "from": [
+        8.6,
+        9.4,
+        13
+      ],
+      "to": [
+        13.6,
+        9.8,
+        31
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "axis": "y",
+        "angle": -180
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            2.4,
+            6.2,
+            7.4,
+            6.6
+          ],
+          "texture": "#windmill_sail"
+        },
+        "south": {
+          "uv": [
+            8.6,
+            6.2,
+            13.6,
+            6.6
+          ],
+          "texture": "#windmill_sail"
+        },
+        "west": {
+          "uv": [
+            0,
+            6.2,
+            16,
+            6.6
+          ],
+          "texture": "#windmill_sail"
+        },
+        "east": {
+          "uv": [
+            0,
+            6.2,
+            16,
+            6.6
+          ],
+          "texture": "#windmill_sail"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#windmill_sail"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#windmill_sail"
+        }
+      }
+    },
+    {
+      "from": [
+        7.4,
+        9,
+        10
+      ],
+      "to": [
+        8.6,
+        10.2,
+        31.5
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "axis": "y",
+        "angle": -90
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            7.4,
+            5.8,
+            8.6,
+            7
+          ],
+          "texture": "#crank_handle"
+        },
+        "south": {
+          "uv": [
+            7.4,
+            5.8,
+            8.6,
+            7
+          ],
+          "texture": "#crank_handle"
+        },
+        "west": {
+          "uv": [
+            0,
+            5.8,
+            16,
+            7
+          ],
+          "texture": "#crank_handle"
+        },
+        "east": {
+          "uv": [
+            0,
+            5.8,
+            16,
+            7
+          ],
+          "texture": "#crank_handle"
+        },
+        "up": {
+          "uv": [
+            7.4,
+            0,
+            8.6,
+            16
+          ],
+          "texture": "#crank_handle"
+        },
+        "down": {
+          "uv": [
+            7.4,
+            0,
+            8.6,
+            16
+          ],
+          "texture": "#crank_handle"
+        }
+      }
+    },
+    {
+      "from": [
+        8.6,
+        9.4,
+        13
+      ],
+      "to": [
+        13.6,
+        9.8,
+        31
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "axis": "y",
+        "angle": -90
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            2.4,
+            6.2,
+            7.4,
+            6.6
+          ],
+          "texture": "#windmill_sail"
+        },
+        "south": {
+          "uv": [
+            8.6,
+            6.2,
+            13.6,
+            6.6
+          ],
+          "texture": "#windmill_sail"
+        },
+        "west": {
+          "uv": [
+            0,
+            6.2,
+            16,
+            6.6
+          ],
+          "texture": "#windmill_sail"
+        },
+        "east": {
+          "uv": [
+            0,
+            6.2,
+            16,
+            6.6
+          ],
+          "texture": "#windmill_sail"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#windmill_sail"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#windmill_sail"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "parent": "kinetika:steel",
+  "display": {
+    "icon": {
+      "id": "kinetika:steam_engine"
+    },
+    "title": {
+      "translate": "advancements.kinetika.steam_engine.title"
+    },
+    "description": {
+      "translate": "advancements.kinetika.steam_engine.description"
+    },
+    "frame": "goal"
+  },
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:steam_engine"
+          }
+        ]
+      }
+    }
+  }
+}

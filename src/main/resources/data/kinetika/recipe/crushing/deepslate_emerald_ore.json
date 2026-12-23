@@ -1,0 +1,21 @@
+{
+  "type": "kinetika:crushing",
+  "inputs": [
+    {
+      "ingredient": "minecraft:deepslate_emerald_ore",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "minecraft:emerald",
+      "count": 2
+    },
+    {
+      "id": "minecraft:emerald",
+      "count": 1,
+      "chance": 0.5
+    }
+  ],
+  "time": 250
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "kinetika:bronze_ingot"
+  ],
+  "result": {
+    "id": "kinetika:bronze_nugget",
+    "count": 9
+  }
+}

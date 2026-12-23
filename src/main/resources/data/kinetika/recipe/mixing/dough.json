@@ -1,0 +1,18 @@
+{
+  "type": "kinetika:mixing",
+  "inputs": [
+    {
+      "ingredient": "kinetika:wheat_flour",
+      "count": 2
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:dough",
+      "count": 2
+    }
+  ],
+  "time": 80,
+  "fluid": "minecraft:water",
+  "fluid_amount": 250
+}

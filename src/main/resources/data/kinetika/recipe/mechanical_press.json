@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "S",
+    "C",
+    "I"
+  ],
+  "key": {
+    "S": "kinetika:shaft",
+    "C": "kinetika:tuff_casing",
+    "I": "minecraft:iron_block"
+  },
+  "result": {
+    "id": "kinetika:mechanical_press",
+    "count": 1
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": "kinetika:raw_tin"
+  },
+  "result": {
+    "id": "kinetika:raw_tin_block",
+    "count": 1
+  }
+}

@@ -1,0 +1,298 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "kinetika:block/steam_engine_front",
+    "steam_engine_front": "kinetika:block/steam_engine_front",
+    "steam_engine_side": "kinetika:block/steam_engine_side",
+    "copper_port": "kinetika:block/copper_port",
+    "steam_engine_top": "kinetika:block/steam_engine_top",
+    "copper_casing": "kinetika:block/copper_casing",
+    "shaft": "kinetika:block/shaft",
+    "bronze_casing": "kinetika:block/bronze_casing"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#steam_engine_front"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#steam_engine_side"
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#copper_port"
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#copper_port"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#steam_engine_top"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#copper_casing"
+        }
+      }
+    },
+    {
+      "from": [
+        6.5,
+        12,
+        6.5
+      ],
+      "to": [
+        9.5,
+        20,
+        9.5
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            6.5,
+            0,
+            9.5,
+            8
+          ],
+          "texture": "#shaft"
+        },
+        "south": {
+          "uv": [
+            6.5,
+            0,
+            9.5,
+            8
+          ],
+          "texture": "#shaft"
+        },
+        "west": {
+          "uv": [
+            6.5,
+            0,
+            9.5,
+            8
+          ],
+          "texture": "#shaft"
+        },
+        "east": {
+          "uv": [
+            6.5,
+            0,
+            9.5,
+            8
+          ],
+          "texture": "#shaft"
+        },
+        "up": {
+          "uv": [
+            6.5,
+            6.5,
+            9.5,
+            9.5
+          ],
+          "texture": "#shaft"
+        },
+        "down": {
+          "uv": [
+            6.5,
+            6.5,
+            9.5,
+            9.5
+          ],
+          "texture": "#shaft"
+        }
+      }
+    },
+    {
+      "from": [
+        5,
+        18,
+        5
+      ],
+      "to": [
+        11,
+        20.5,
+        11
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            5,
+            0,
+            11,
+            2.5
+          ],
+          "texture": "#bronze_casing"
+        },
+        "south": {
+          "uv": [
+            5,
+            0,
+            11,
+            2.5
+          ],
+          "texture": "#bronze_casing"
+        },
+        "west": {
+          "uv": [
+            5,
+            0,
+            11,
+            2.5
+          ],
+          "texture": "#bronze_casing"
+        },
+        "east": {
+          "uv": [
+            5,
+            0,
+            11,
+            2.5
+          ],
+          "texture": "#bronze_casing"
+        },
+        "up": {
+          "uv": [
+            5,
+            5,
+            11,
+            11
+          ],
+          "texture": "#bronze_casing"
+        },
+        "down": {
+          "uv": [
+            5,
+            5,
+            11,
+            11
+          ],
+          "texture": "#bronze_casing"
+        }
+      }
+    }
+  ],
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.56,
+        0.56,
+        0.56
+      ]
+    },
+    "ground": {
+      "translation": [
+        0,
+        3,
+        0
+      ],
+      "scale": [
+        0.22400000000000003,
+        0.22400000000000003,
+        0.22400000000000003
+      ]
+    },
+    "fixed": {
+      "scale": [
+        0.44800000000000006,
+        0.44800000000000006,
+        0.44800000000000006
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        75,
+        45,
+        0
+      ],
+      "translation": [
+        0,
+        2.5,
+        0
+      ],
+      "scale": [
+        0.336,
+        0.336,
+        0.336
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        45,
+        0
+      ],
+      "scale": [
+        0.36400000000000005,
+        0.36400000000000005,
+        0.36400000000000005
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        225,
+        0
+      ],
+      "scale": [
+        0.36400000000000005,
+        0.36400000000000005,
+        0.36400000000000005
+      ]
+    }
+  }
+}

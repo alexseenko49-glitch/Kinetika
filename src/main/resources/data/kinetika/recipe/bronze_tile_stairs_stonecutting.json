@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "kinetika:bronze_tiles",
+  "result": {
+    "id": "kinetika:bronze_tile_stairs",
+    "count": 1
+  }
+}

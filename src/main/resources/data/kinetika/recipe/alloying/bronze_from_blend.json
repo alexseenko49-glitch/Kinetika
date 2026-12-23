@@ -1,0 +1,16 @@
+{
+  "type": "kinetika:alloying",
+  "inputs": [
+    {
+      "ingredient": "kinetika:bronze_blend",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:bronze_ingot",
+      "count": 1
+    }
+  ],
+  "time": 50
+}

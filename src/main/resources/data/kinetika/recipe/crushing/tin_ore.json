@@ -1,0 +1,26 @@
+{
+  "type": "kinetika:crushing",
+  "inputs": [
+    {
+      "ingredient": "kinetika:tin_ore",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:crushed_tin",
+      "count": 2
+    },
+    {
+      "id": "kinetika:crushed_tin",
+      "count": 1,
+      "chance": 0.5
+    },
+    {
+      "id": "minecraft:cobblestone",
+      "count": 1,
+      "chance": 0.15
+    }
+  ],
+  "time": 200
+}

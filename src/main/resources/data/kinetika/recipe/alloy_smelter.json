@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CFC",
+    "GTG"
+  ],
+  "key": {
+    "C": "kinetika:copper_sheet",
+    "F": "minecraft:furnace",
+    "G": "kinetika:small_gear",
+    "T": "kinetika:tuff_casing"
+  },
+  "result": {
+    "id": "kinetika:alloy_smelter",
+    "count": 1
+  }
+}

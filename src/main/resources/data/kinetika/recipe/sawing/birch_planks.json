@@ -1,0 +1,16 @@
+{
+  "type": "kinetika:sawing",
+  "inputs": [
+    {
+      "ingredient": "#minecraft:birch_logs",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "minecraft:birch_planks",
+      "count": 6
+    }
+  ],
+  "time": 60
+}

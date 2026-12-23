@@ -1,0 +1,673 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "kinetika:block/harvester_side",
+    "harvester_side": "kinetika:block/harvester_side",
+    "tuff_port": "kinetika:block/tuff_port",
+    "tuff_casing": "kinetika:block/tuff_casing",
+    "shaft": "kinetika:block/shaft",
+    "harvester_blade": "kinetika:block/harvester_blade"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        5
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#harvester_side"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#harvester_side"
+        },
+        "west": {
+          "uv": [
+            5,
+            0,
+            16,
+            16
+          ],
+          "texture": "#tuff_port"
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            11,
+            16
+          ],
+          "texture": "#tuff_port"
+        },
+        "up": {
+          "uv": [
+            0,
+            5,
+            16,
+            16
+          ],
+          "texture": "#tuff_casing"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            11
+          ],
+          "texture": "#tuff_casing"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        4,
+        0
+      ],
+      "to": [
+        1.2,
+        9,
+        5
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            14.8,
+            7,
+            16,
+            12
+          ],
+          "texture": "#tuff_casing"
+        },
+        "south": {
+          "uv": [
+            0,
+            7,
+            1.2,
+            12
+          ],
+          "texture": "#tuff_casing"
+        },
+        "west": {
+          "uv": [
+            0,
+            7,
+            5,
+            12
+          ],
+          "texture": "#tuff_casing"
+        },
+        "east": {
+          "uv": [
+            11,
+            7,
+            16,
+            12
+          ],
+          "texture": "#tuff_casing"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            1.2,
+            5
+          ],
+          "texture": "#tuff_casing"
+        },
+        "down": {
+          "uv": [
+            0,
+            11,
+            1.2,
+            16
+          ],
+          "texture": "#tuff_casing"
+        }
+      }
+    },
+    {
+      "from": [
+        14.8,
+        4,
+        0
+      ],
+      "to": [
+        16,
+        9,
+        5
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            7,
+            1.2,
+            12
+          ],
+          "texture": "#tuff_casing"
+        },
+        "south": {
+          "uv": [
+            14.8,
+            7,
+            16,
+            12
+          ],
+          "texture": "#tuff_casing"
+        },
+        "west": {
+          "uv": [
+            0,
+            7,
+            5,
+            12
+          ],
+          "texture": "#tuff_casing"
+        },
+        "east": {
+          "uv": [
+            11,
+            7,
+            16,
+            12
+          ],
+          "texture": "#tuff_casing"
+        },
+        "up": {
+          "uv": [
+            14.8,
+            0,
+            16,
+            5
+          ],
+          "texture": "#tuff_casing"
+        },
+        "down": {
+          "uv": [
+            14.8,
+            11,
+            16,
+            16
+          ],
+          "texture": "#tuff_casing"
+        }
+      }
+    },
+    {
+      "from": [
+        0.5,
+        5.4,
+        0
+      ],
+      "to": [
+        15.5,
+        7.4,
+        2
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            7,
+            0.5,
+            9,
+            15.5
+          ],
+          "texture": "#shaft",
+          "rotation": 90
+        },
+        "south": {
+          "uv": [
+            7,
+            0.5,
+            9,
+            15.5
+          ],
+          "texture": "#shaft",
+          "rotation": 90
+        },
+        "down": {
+          "uv": [
+            7,
+            0.5,
+            9,
+            15.5
+          ],
+          "texture": "#shaft"
+        },
+        "up": {
+          "uv": [
+            7,
+            0.5,
+            9,
+            15.5
+          ],
+          "texture": "#shaft"
+        },
+        "east": {
+          "uv": [
+            7,
+            7,
+            9,
+            9
+          ],
+          "texture": "#shaft"
+        },
+        "west": {
+          "uv": [
+            7,
+            7,
+            9,
+            9
+          ],
+          "texture": "#shaft"
+        }
+      }
+    },
+    {
+      "from": [
+        1,
+        5.9,
+        2
+      ],
+      "to": [
+        15,
+        6.9,
+        5.5
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            7.5,
+            1,
+            8.5,
+            15
+          ],
+          "texture": "#harvester_blade",
+          "rotation": 90
+        },
+        "south": {
+          "uv": [
+            7.5,
+            1,
+            8.5,
+            15
+          ],
+          "texture": "#harvester_blade",
+          "rotation": 90
+        },
+        "down": {
+          "uv": [
+            9,
+            1,
+            12.5,
+            15
+          ],
+          "texture": "#harvester_blade"
+        },
+        "up": {
+          "uv": [
+            3.5,
+            1,
+            7,
+            15
+          ],
+          "texture": "#harvester_blade"
+        },
+        "east": {
+          "uv": [
+            7.5,
+            9,
+            8.5,
+            12.5
+          ],
+          "texture": "#harvester_blade"
+        },
+        "west": {
+          "uv": [
+            7.5,
+            3.5,
+            8.5,
+            7
+          ],
+          "texture": "#harvester_blade"
+        }
+      }
+    },
+    {
+      "from": [
+        1,
+        5.9,
+        2
+      ],
+      "to": [
+        15,
+        6.9,
+        5.5
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          6.4,
+          1
+        ],
+        "axis": "x",
+        "angle": -90
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            7.5,
+            1,
+            8.5,
+            15
+          ],
+          "texture": "#harvester_blade",
+          "rotation": 90
+        },
+        "south": {
+          "uv": [
+            7.5,
+            1,
+            8.5,
+            15
+          ],
+          "texture": "#harvester_blade",
+          "rotation": 90
+        },
+        "down": {
+          "uv": [
+            9,
+            1,
+            12.5,
+            15
+          ],
+          "texture": "#harvester_blade"
+        },
+        "up": {
+          "uv": [
+            3.5,
+            1,
+            7,
+            15
+          ],
+          "texture": "#harvester_blade"
+        },
+        "east": {
+          "uv": [
+            7.5,
+            9,
+            8.5,
+            12.5
+          ],
+          "texture": "#harvester_blade"
+        },
+        "west": {
+          "uv": [
+            7.5,
+            3.5,
+            8.5,
+            7
+          ],
+          "texture": "#harvester_blade"
+        }
+      }
+    },
+    {
+      "from": [
+        1,
+        5.9,
+        2
+      ],
+      "to": [
+        15,
+        6.9,
+        5.5
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          6.4,
+          1
+        ],
+        "axis": "x",
+        "angle": 180
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            7.5,
+            1,
+            8.5,
+            15
+          ],
+          "texture": "#harvester_blade",
+          "rotation": 90
+        },
+        "south": {
+          "uv": [
+            7.5,
+            1,
+            8.5,
+            15
+          ],
+          "texture": "#harvester_blade",
+          "rotation": 90
+        },
+        "down": {
+          "uv": [
+            9,
+            1,
+            12.5,
+            15
+          ],
+          "texture": "#harvester_blade"
+        },
+        "up": {
+          "uv": [
+            3.5,
+            1,
+            7,
+            15
+          ],
+          "texture": "#harvester_blade"
+        },
+        "east": {
+          "uv": [
+            7.5,
+            9,
+            8.5,
+            12.5
+          ],
+          "texture": "#harvester_blade"
+        },
+        "west": {
+          "uv": [
+            7.5,
+            3.5,
+            8.5,
+            7
+          ],
+          "texture": "#harvester_blade"
+        }
+      }
+    },
+    {
+      "from": [
+        1,
+        5.9,
+        2
+      ],
+      "to": [
+        15,
+        6.9,
+        5.5
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          6.4,
+          1
+        ],
+        "axis": "x",
+        "angle": 90
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            7.5,
+            1,
+            8.5,
+            15
+          ],
+          "texture": "#harvester_blade",
+          "rotation": 90
+        },
+        "south": {
+          "uv": [
+            7.5,
+            1,
+            8.5,
+            15
+          ],
+          "texture": "#harvester_blade",
+          "rotation": 90
+        },
+        "down": {
+          "uv": [
+            9,
+            1,
+            12.5,
+            15
+          ],
+          "texture": "#harvester_blade"
+        },
+        "up": {
+          "uv": [
+            3.5,
+            1,
+            7,
+            15
+          ],
+          "texture": "#harvester_blade"
+        },
+        "east": {
+          "uv": [
+            7.5,
+            9,
+            8.5,
+            12.5
+          ],
+          "texture": "#harvester_blade"
+        },
+        "west": {
+          "uv": [
+            7.5,
+            3.5,
+            8.5,
+            7
+          ],
+          "texture": "#harvester_blade"
+        }
+      }
+    }
+  ],
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.55,
+        0.55,
+        0.55
+      ]
+    },
+    "ground": {
+      "translation": [
+        0,
+        3,
+        0
+      ],
+      "scale": [
+        0.22000000000000003,
+        0.22000000000000003,
+        0.22000000000000003
+      ]
+    },
+    "fixed": {
+      "scale": [
+        0.44000000000000006,
+        0.44000000000000006,
+        0.44000000000000006
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        75,
+        45,
+        0
+      ],
+      "translation": [
+        0,
+        2.5,
+        0
+      ],
+      "scale": [
+        0.33,
+        0.33,
+        0.33
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        45,
+        0
+      ],
+      "scale": [
+        0.35750000000000004,
+        0.35750000000000004,
+        0.35750000000000004
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        225,
+        0
+      ],
+      "scale": [
+        0.35750000000000004,
+        0.35750000000000004,
+        0.35750000000000004
+      ]
+    }
+  }
+}
