@@ -1,0 +1,36 @@
+{
+  "type": "kinetika:separating",
+  "inputs": [
+    {
+      "ingredient": "kinetika:sulfur_ore",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:element_sulfur",
+      "count": 2
+    },
+    {
+      "id": "kinetika:element_sulfur",
+      "count": 1,
+      "chance": 0.5
+    },
+    {
+      "id": "kinetika:element_selenium",
+      "count": 1,
+      "chance": 0.25
+    },
+    {
+      "id": "kinetika:element_tellurium",
+      "count": 1,
+      "chance": 0.12
+    },
+    {
+      "id": "kinetika:element_arsenic",
+      "count": 1,
+      "chance": 0.1
+    }
+  ],
+  "time": 160
+}

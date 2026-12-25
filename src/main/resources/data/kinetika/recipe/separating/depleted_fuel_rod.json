@@ -1,0 +1,51 @@
+{
+  "type": "kinetika:separating",
+  "inputs": [
+    {
+      "ingredient": "kinetika:depleted_fuel_rod",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:element_uranium",
+      "count": 1
+    },
+    {
+      "id": "kinetika:element_plutonium",
+      "count": 1,
+      "chance": 0.5
+    },
+    {
+      "id": "kinetika:element_technetium",
+      "count": 1,
+      "chance": 0.35
+    },
+    {
+      "id": "kinetika:element_caesium",
+      "count": 1,
+      "chance": 0.3
+    },
+    {
+      "id": "kinetika:element_strontium",
+      "count": 1,
+      "chance": 0.3
+    },
+    {
+      "id": "kinetika:element_xenon",
+      "count": 1,
+      "chance": 0.25
+    },
+    {
+      "id": "kinetika:element_neptunium",
+      "count": 1,
+      "chance": 0.2
+    },
+    {
+      "id": "kinetika:element_promethium",
+      "count": 1,
+      "chance": 0.12
+    }
+  ],
+  "time": 400
+}

@@ -1,0 +1,21 @@
+{
+  "type": "kinetika:separating",
+  "inputs": [
+    {
+      "ingredient": "minecraft:bone_meal",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:element_calcium",
+      "count": 1
+    },
+    {
+      "id": "kinetika:element_phosphorus",
+      "count": 1,
+      "chance": 0.5
+    }
+  ],
+  "time": 60
+}

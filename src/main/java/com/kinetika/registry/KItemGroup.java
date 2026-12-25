@@ -15,7 +15,7 @@ import net.minecraft.text.Text;
 import java.util.List;
 import java.util.function.Supplier;
 
-/** Three creative tabs: machines, building blocks, items. */
+/** Four creative tabs: machines, building blocks, items, chemistry. */
 public final class KItemGroup {
 	private KItemGroup() {
 	}
@@ -28,7 +28,8 @@ public final class KItemGroup {
 	public static void init() {
 		register("main", "itemGroup.kinetika", () -> KBlocks.COGWHEEL, () -> KBlocks.ALL.stream().filter(KItemGroup::isMachine).toList(), true);
 		register("decor", "itemGroup.kinetika.decor", () -> KBlocks.GEAR_PANEL, () -> KBlocks.ALL.stream().filter(b -> !isMachine(b)).toList(), false);
-		register("items", "itemGroup.kinetika.items", () -> KItems.PRECISION_MECHANISM, () -> KItems.ALL.stream().skip(2).toList(), false);
+		register("items", "itemGroup.kinetika.items", () -> KItems.PRECISION_MECHANISM, () -> KItems.ALL.subList(2, KItems.BEFORE_CHEMISTRY), false);
+		register("chemistry", "itemGroup.kinetika.chemistry", () -> KItems.ELEMENTS.get(91), () -> KItems.ALL.subList(KItems.BEFORE_CHEMISTRY, KItems.ALL.size()), false);
 	}
 
 	private static void register(String id, String title, Supplier<ItemConvertible> icon, Supplier<List<? extends ItemConvertible>> content, boolean tools) {

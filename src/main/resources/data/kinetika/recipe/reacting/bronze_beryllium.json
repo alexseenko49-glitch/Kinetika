@@ -1,0 +1,20 @@
+{
+  "type": "kinetika:reacting",
+  "inputs": [
+    {
+      "ingredient": "kinetika:element_copper",
+      "count": 8
+    },
+    {
+      "ingredient": "kinetika:element_beryllium",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:bronze_ingot",
+      "count": 10
+    }
+  ],
+  "time": 160
+}

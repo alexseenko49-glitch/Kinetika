@@ -6,6 +6,7 @@ import com.kinetika.block.CurvedShaftBlock.Bend;
 import com.kinetika.block.FacingBlockBase;
 import com.kinetika.block.HorizontalBlockBase;
 import com.kinetika.client.GuideScreen;
+import com.kinetika.client.PeriodicTableScreen;
 import com.kinetika.fluid.FluidHolder;
 import com.kinetika.generator.CreativeMotorEntity;
 import com.kinetika.logistics.FacingEntityBlock;
@@ -76,6 +77,7 @@ public class KinetikaClientGameTest implements FabricClientGameTest {
 			build(game, 400, this::workshop);
 			build(game, 440, this::farm);
 			build(game, 480, this::city);
+			build(game, 520, this::laboratory);
 			build(game, 160, this::newMachines);
 			build(game, 300, this::cafe);
 			build(game, 40, this::gears);
@@ -83,7 +85,7 @@ public class KinetikaClientGameTest implements FabricClientGameTest {
 			build(game, 100, this::factory);
 			build(game, 130, this::tools);
 
-			for (int i = 0; i < 20; i++) {
+			for (int i = 0; i < 21; i++) {
 				shot(context, game, 700, new Vec3d(14, 6.5, i * 8 + 10), new Vec3d(14, 1, i * 8 + 1.5), "gallery_" + (i + 1), i == 0 ? 60 : 15);
 			}
 			shot(context, game, 400, new Vec3d(6.5, 4.6, 5.8), new Vec3d(6.5, 1.9, 0), "workshop", 60);
@@ -96,6 +98,9 @@ public class KinetikaClientGameTest implements FabricClientGameTest {
 			shot(context, game, 480, new Vec3d(8, 4.4, 9), new Vec3d(8, 2.6, 0), "city", 40);
 			shot(context, game, 480, new Vec3d(2.5, 3, 6.5), new Vec3d(3, 2.2, 0), "city_left", 5);
 			shot(context, game, 480, new Vec3d(14, 3, 6.5), new Vec3d(13, 2.2, 0), "city_right", 5);
+			shot(context, game, 520, new Vec3d(6, 3.8, 5), new Vec3d(6, 1.9, 0), "laboratory", 60);
+			shot(context, game, 520, new Vec3d(3, 3, 3), new Vec3d(3, 1.4, 0), "laboratory_left", 5);
+			shot(context, game, 520, new Vec3d(9, 3, 3), new Vec3d(9, 1.4, 0), "laboratory_right", 5);
 			game.getServer().runCommand("time set 15500");
 			shot(context, game, 480, new Vec3d(8, 4.4, 9), new Vec3d(8, 2.6, 0), "city_night", 40);
 			game.getServer().runCommand("time set 4000");
@@ -120,7 +125,7 @@ public class KinetikaClientGameTest implements FabricClientGameTest {
 			shot(context, game, 300, new Vec3d(6, 3.2, 10.5), new Vec3d(6, 2, 0), "cafe", 40);
 			shot(context, game, 300, new Vec3d(12, 3, 5), new Vec3d(4, 1.6, 0), "cafe_side", 10);
 
-			for (String page : new String[]{"start", "curve", "oil", "soda", "stress", "kinetika:solar_panel", "kinetika:diesel_generator", "kinetika:sweet_soda", "kinetika:painted_plating_red", "kinetika:crusher", "kinetika:assembler", "kinetika:tungsten_ingot", "kinetika:syrniki", "kinetika:tunnel_borer"}) {
+			for (String page : new String[]{"start", "curve", "oil", "soda", "stress", "kinetika:solar_panel", "kinetika:diesel_generator", "kinetika:sweet_soda", "kinetika:painted_plating_red", "kinetika:crusher", "kinetika:assembler", "kinetika:tungsten_ingot", "kinetika:syrniki", "kinetika:tunnel_borer", "chemistry", "nuclear", "kinetika:monazite_ore", "kinetika:light_rare_earths", "kinetika:element_uranium", "kinetika:element_oganesson"}) {
 				context.setScreen(() -> new GuideScreen().show(page));
 				context.waitTicks(3);
 				capture(context, "guide_" + page.replace("kinetika:", ""));
@@ -129,17 +134,22 @@ public class KinetikaClientGameTest implements FabricClientGameTest {
 			context.runOnClient(client -> client.reloadResources());
 			context.waitTicks(40);
 			context.waitFor(client -> client.getOverlay() == null);
-			for (String page : new String[]{"oil", "soda", "kinetika:solar_panel", "kinetika:fluid_mixer"}) {
+			for (String page : new String[]{"oil", "soda", "chemistry", "nuclear", "kinetika:element_iron"}) {
 				context.setScreen(() -> new GuideScreen().show(page));
 				context.waitTicks(3);
 				capture(context, "guide_ru_" + page.replace("kinetika:", ""));
 			}
+			periodicTable(context, "table_ru");
 			context.setScreen(() -> null);
 			context.runOnClient(client -> client.getLanguageManager().setLanguage("en_us"));
 			context.runOnClient(client -> client.reloadResources());
 			context.waitTicks(40);
 			context.waitFor(client -> client.getOverlay() == null);
 
+			game.getServer().runCommand("give @a kinetika:element_iron");
+			game.getServer().runCommand("give @a kinetika:element_gold");
+			context.waitTicks(5);
+			periodicTable(context, "table");
 			context.runOnClient(client -> client.options.hudHidden = false);
 			game.getServer().runCommand("clear @a");
 			game.getServer().runCommand("give @a kinetika:wrench");
@@ -156,7 +166,7 @@ public class KinetikaClientGameTest implements FabricClientGameTest {
 			context.setScreen(() -> null);
 			context.runOnClient(client -> client.setScreen(new CreativeInventoryScreen(client.player, client.player.networkHandler.getEnabledFeatures(), false)));
 			context.waitTicks(3);
-			for (String tab : new String[]{"main", "decor", "items"}) {
+			for (String tab : new String[]{"main", "decor", "items", "chemistry"}) {
 				context.runOnClient(client -> ((CreativeInventoryScreen) client.currentScreen).setSelectedItemGroup(Registries.ITEM_GROUP.get(Identifier.of("kinetika", tab))));
 				for (int page = 0; page < 5; page++) {
 					context.waitTicks(3);
@@ -170,10 +180,22 @@ public class KinetikaClientGameTest implements FabricClientGameTest {
 		}
 	}
 
+	private static void periodicTable(ClientGameTestContext context, String name) {
+		context.setScreen(PeriodicTableScreen::new);
+		context.getInput().setCursorPos(3, 3);
+		context.waitTicks(3);
+		capture(context, name);
+		// iron stands a little left of the middle
+		context.getInput().setCursorPos(context.computeOnClient(c -> c.getWindow().getWidth() * 0.45), context.computeOnClient(c -> c.getWindow().getHeight() * 0.45));
+		context.waitTicks(3);
+		capture(context, name + "_hover");
+		context.setScreen(() -> null);
+	}
+
 	// ---- scenes; coordinates are relative to the scene, y = 1 stands on the floor
 
 	private void gallery(ServerWorld w) {
-		floor(-2, -2, 31, 160);
+		floor(-2, -2, 31, 170);
 		for (int i = 0; i < KBlocks.ALL.size(); i++) {
 			BlockState state = KBlocks.ALL.get(i).getDefaultState();
 			if (state.contains(Properties.HORIZONTAL_FACING)) {
@@ -276,6 +298,48 @@ public class KinetikaClientGameTest implements FabricClientGameTest {
 		motor(26, 2, 0, Direction.EAST, 48);
 		set(27, 2, 0, facing(KBlocks.TUNNEL_BORER, Direction.EAST));
 		set(27, 1, 0, KBlocks.WOODEN_CRATE.getDefaultState());
+	}
+
+	private void laboratory(ServerWorld w) {
+		for (int x = -3; x <= 16; x++) {
+			for (int z = -3; z <= 8; z++) {
+				set(x, 0, z, KBlocks.LAB_TILES.getDefaultState());
+			}
+		}
+		Block[] wall = {KBlocks.HELIUM_LAMP, KBlocks.NEON_GAS_LAMP, KBlocks.ARGON_LAMP, KBlocks.KRYPTON_LAMP, KBlocks.XENON_LAMP};
+		for (int x = 0; x < 13; x++) {
+			set(x, 1, -2, KBlocks.LEAD_BRICKS.getDefaultState());
+			set(x, 2, -2, (x % 4 == 2 ? KBlocks.LEAD_GLASS : KBlocks.TITANIUM_PLATING).getDefaultState());
+			set(x, 3, -2, (x % 4 == 2 ? KBlocks.LEAD_GLASS : KBlocks.TITANIUM_PLATING).getDefaultState());
+			set(x, 4, -2, wall[x % 5].getDefaultState());
+		}
+		for (int x : new int[]{4, 8}) {
+			set(x, 3, -1, KBlocks.PERIODIC_TABLE.getDefaultState().with(Properties.HORIZONTAL_FACING, Direction.SOUTH));
+		}
+		motor(0, 1, 0, Direction.EAST, 64);
+		Block[] row = {KBlocks.ELEMENT_SEPARATOR, KBlocks.AIR_SEPARATOR, KBlocks.ELECTROLYZER, KBlocks.CHEMICAL_REACTOR, KBlocks.PARTICLE_ACCELERATOR};
+		for (int i = 0; i < row.length; i++) {
+			set(1 + i, 1, 0, horizontal(row[i], Direction.SOUTH));
+		}
+		put(1, 1, 0, 0, KBlocks.MONAZITE_ORE.asItem(), 64);
+		put(2, 1, 0, 0, KItems.ELEMENT_CAPSULE, 64);
+		put(3, 1, 0, 0, KItems.ELEMENT_CAPSULE, 64);
+		water(3, 1, 0, 4);
+		put(4, 1, 0, 0, KItems.ELEMENTS.get(10), 64);
+		put(4, 1, 0, 1, KItems.ELEMENTS.get(16), 64);
+		put(5, 1, 0, 0, KItems.ELEMENTS.get(97), 64);
+		put(5, 1, 0, 1, KItems.ELEMENTS.get(19), 64);
+		set(7, 1, 0, horizontal(KBlocks.NUCLEAR_REACTOR, Direction.SOUTH));
+		water(7, 1, 0, 8);
+		put(7, 1, 0, 0, KItems.FUEL_ROD, 4);
+		set(9, 1, 0, horizontal(KBlocks.RADIOISOTOPE_GENERATOR, Direction.SOUTH));
+		put(9, 1, 0, 0, KItems.RADIOISOTOPE_BATTERY, 1);
+		Block[] ores = {KBlocks.URANIUM_ORE, KBlocks.SULFUR_ORE, KBlocks.CINNABAR_ORE};
+		for (int i = 0; i < 3; i++) {
+			set(11, 1 + i, 0, ores[i].getDefaultState());
+		}
+		set(12, 1, 0, KBlocks.FLUORITE_ORE.getDefaultState());
+		set(12, 2, 0, KBlocks.ROCK_SALT.getDefaultState());
 	}
 
 	/** A street of the new decorative blocks. */

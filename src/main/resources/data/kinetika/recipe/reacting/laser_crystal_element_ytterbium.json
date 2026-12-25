@@ -1,0 +1,28 @@
+{
+  "type": "kinetika:reacting",
+  "inputs": [
+    {
+      "ingredient": "kinetika:element_yttrium",
+      "count": 3
+    },
+    {
+      "ingredient": "kinetika:element_aluminium",
+      "count": 5
+    },
+    {
+      "ingredient": "kinetika:element_oxygen",
+      "count": 12
+    },
+    {
+      "ingredient": "kinetika:element_ytterbium",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:laser_crystal",
+      "count": 2
+    }
+  ],
+  "time": 300
+}

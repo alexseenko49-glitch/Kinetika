@@ -1,0 +1,27 @@
+{
+  "parent": "kinetika:separator",
+  "display": {
+    "icon": {
+      "id": "kinetika:sulfuric_acid"
+    },
+    "title": {
+      "translate": "advancements.kinetika.chemist.title"
+    },
+    "description": {
+      "translate": "advancements.kinetika.chemist.description"
+    },
+    "frame": "task"
+  },
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:sulfuric_acid"
+          }
+        ]
+      }
+    }
+  }
+}

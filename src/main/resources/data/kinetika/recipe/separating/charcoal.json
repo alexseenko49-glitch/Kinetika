@@ -1,0 +1,21 @@
+{
+  "type": "kinetika:separating",
+  "inputs": [
+    {
+      "ingredient": "minecraft:charcoal",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:element_carbon",
+      "count": 2
+    },
+    {
+      "id": "kinetika:element_potassium",
+      "count": 1,
+      "chance": 0.15
+    }
+  ],
+  "time": 80
+}

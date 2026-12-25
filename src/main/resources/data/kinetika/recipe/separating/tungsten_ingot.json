@@ -1,0 +1,16 @@
+{
+  "type": "kinetika:separating",
+  "inputs": [
+    {
+      "ingredient": "kinetika:tungsten_ingot",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:element_tungsten",
+      "count": 1
+    }
+  ],
+  "time": 60
+}

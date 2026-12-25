@@ -1,0 +1,31 @@
+{
+  "type": "kinetika:separating",
+  "inputs": [
+    {
+      "ingredient": "minecraft:coal",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:element_carbon",
+      "count": 2
+    },
+    {
+      "id": "kinetika:element_sulfur",
+      "count": 1,
+      "chance": 0.15
+    },
+    {
+      "id": "kinetika:element_hydrogen",
+      "count": 1,
+      "chance": 0.3
+    },
+    {
+      "id": "kinetika:element_germanium",
+      "count": 1,
+      "chance": 0.03
+    }
+  ],
+  "time": 80
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "GCG",
+    "KLK",
+    "PMP"
+  ],
+  "key": {
+    "G": "minecraft:glass",
+    "C": "kinetika:element_capsule",
+    "K": "kinetika:copper_coil",
+    "L": "kinetika:lens",
+    "P": "kinetika:steel_sheet",
+    "M": "kinetika:steel_casing"
+  },
+  "result": {
+    "id": "kinetika:element_separator",
+    "count": 1
+  }
+}

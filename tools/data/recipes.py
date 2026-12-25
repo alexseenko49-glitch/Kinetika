@@ -618,3 +618,202 @@ for c in v11.COLORS:
     machine("painting", c + "_concrete", [(MC + "smooth_stone", 16), (dye, 1)], [(f"{MC}{c}_concrete", 16)], 100)
     machine("painting", c + "_terracotta", [(MC + "terracotta", 16), (dye, 1)], [(f"{MC}{c}_terracotta", 16)], 100)
     machine("painting", c + "_wool", [("#minecraft:wool", 16), (dye, 1)], [(f"{MC}{c}_wool", 16)], 100)
+
+# ================================================================ version 1.3: chemistry
+from elements import SYMBOL
+
+
+def el(spec):
+    """'Na2 Cl NaOH' style lists: 'Fe2' -> two iron; anything that is no symbol stays an id, 'glass*3' -> three."""
+    out = []
+    for word in spec.split():
+        parts = word.split("@")
+        name, count = parts[0].split("*") if "*" in parts[0] else (parts[0], None)
+        if count is None:
+            symbol = name.rstrip("0123456789")
+            if symbol in SYMBOL:
+                name, count = SYMBOL[symbol], name[len(symbol):] or 1
+        elif name in SYMBOL:
+            name = SYMBOL[name]
+        entry = (name, int(count or 1))
+        out.append(entry + (float(parts[1]),) if len(parts) > 1 else entry)
+    return out
+
+
+def react(name, inputs, outputs, time=120, water=0):
+    machine("reacting", name, el(inputs), el(outputs), time, water)
+
+
+def separate(source, outputs, time=160, count=1):
+    machine("separating", source.split(":")[-1].lstrip("#"), [(source, count)], el(outputs), time)
+
+
+separate("rock_salt", "Na Cl K@.4 Mg@.3 Br@.2 I@.08")
+separate("sulfur_ore", "S2 S@.5 Se@.25 Te@.12 As@.1")
+separate("fluorite_ore", "F2 Ca Sr@.25 Y@.1 Ce@.08")
+separate("sphalerite_ore", "Zn2 Pb@.6 S@.5 Cd@.25 Ag@.25 In@.15 Ga@.15 Ge@.12", 200)
+separate("cinnabar_ore", "Hg2 S@.6 Sb@.35 Bi@.3 As@.3 Tl@.12", 200)
+separate("titanium_ore", "Ti2 Fe@.6 Zr@.35 V@.3 Nb@.2 Ta@.15 Sc@.12 Hf@.08", 240)
+separate("pegmatite_ore", "Li Si@.6 Al@.5 Be@.3 B@.35 K@.4 Rb@.15 Cs@.1", 200)
+separate("monazite_ore", "light_rare_earths*2 heavy_rare_earths P@.6 Th@.4 Sc@.1", 240)
+separate("light_rare_earths", "La@.5 Ce@.7 Pr@.3 Nd@.5 Sm@.25 Eu@.2 Gd@.25", 160)
+separate("heavy_rare_earths", "Tb@.2 Dy@.35 Ho@.2 Er@.3 Tm@.15 Yb@.25 Lu@.15 Y@.7", 160)
+separate("platinum_ore", "Pt Pd@.5 Rh@.2 Ru@.2 Os@.12 Ir@.12 Ni@.6 Au@.2", 300)
+separate("uranium_ore", "U Pb@.5 Th@.25 Ra@.12 Rn@.12 Ac@.06 Pa@.06 Po@.05", 300)
+separate("depleted_fuel_rod", "U Pu@.5 Tc@.35 Cs@.3 Sr@.3 Xe@.25 Np@.2 Pm@.12", 400)
+separate("crushed_tungsten", "W Mo@.35 Re@.12 Sn@.2 Fe@.3", 160)
+separate(MC + "raw_copper", "Cu2 Co@.25 Ni@.2 As@.1 Se@.1 Ag@.05", 160)
+separate(MC + "raw_iron", "Fe2 Mn@.3 Cr@.25 Ni@.15 V@.08 P@.1", 160)
+separate(MC + "coal", "C2 S@.15 H@.3 Ge@.03", 80)
+separate(MC + "charcoal", "C2 K@.15", 80)
+separate(MC + "diamond", "C*8", 200)
+separate(MC + "bone_meal", "Ca P@.5", 60)
+separate(MC + "emerald", "Be Al Si2 Cr@.5 V@.2", 200)
+separate(MC + "lapis_lazuli", "Na@.6 Al@.6 Si@.6 S@.3", 80)
+separate(MC + "quartz", "Si O2", 80)
+separate(MC + "sand", "Si@.5 O", 60)
+separate(MC + "clay_ball", "Al@.4 Si@.5 O", 60)
+separate(MC + "calcite", "Ca C O3", 80)
+separate(MC + "dripstone_block", "Ca C O3", 80)
+separate(MC + "kelp", "I@.08 K@.3 Na@.2", 60)
+separate(MC + "amethyst_shard", "Si O2 Mn@.2 Fe@.1", 80)
+separate(MC + "prismarine_crystals", "Mg@.4 Br@.2 Co@.1 Si@.5", 80)
+separate(MC + "redstone", "Cu@.2 Hg@.08 Fe@.3", 60)
+separate(MC + "netherite_scrap", "W Ir@.4 Os@.4 Re@.4 Hf@.3", 300)
+separate(MC + "blackstone", "Mg@.5 Fe@.3 Mn@.1 Cr@.1 Ti@.05", 80)
+separate(MC + "tuff", "Mg@.2 K@.15 Ba@.15 Si@.4", 80)
+separate(MC + "granite", "Si@.5 K@.2 Ba@.1 Li@.04 B@.04", 80)
+separate("bauxite", "Al O Ga@.08 Ti@.1 Fe@.2", 100)
+METALS = {"iron": "Fe", "gold": "Au", "copper": "Cu", "tin": "Sn", "tungsten": "W", "aluminium": "Al"}
+for m, s in METALS.items():
+    ingot = (MC if m in ("iron", "gold", "copper") else "") + m + "_ingot"
+    separate(ingot, s, 60)
+    machine("compacting", m + "_ingot", el(s), [(ingot, 1)], 40)  # not in the reactor: there it would steal the metal from alloys
+separate("silicon", "Si", 60)
+machine("compacting", "silicon", el("Si"), [("silicon", 1)], 40)
+machine("compacting", "coal", el("C2"), [(MC + "coal", 1)], 40)
+
+machine("distilling", "air", [("element_capsule", 4)], el("N3 O Ar@.4 Ne@.12 He@.1 Kr@.08 Xe@.04"), 160)
+machine("electrolyzing", "water", [("element_capsule", 3)], el("H2 O"), 100, 250)
+machine("electrolyzing", "rock_salt", [("rock_salt", 1)], el("Na2 Cl2 K@.3 H"), 120, 250)
+machine("electrolyzing", "table_salt", [("table_salt", 1)], el("Na Cl"), 80, 250)
+machine("electrolyzing", "alumina", [("alumina", 1)], el("Al O"), 120, 250)
+machine("electrolyzing", "fluorite", [("fluorite_ore", 1)], el("Ca2 F3"), 160, 250)
+shaped("element_capsule", [" T ", "G G", " T "], 8, T="tin_nugget", G=MC + "glass")
+
+# ---- compounds, by their real formulas
+react("table_salt", "Na Cl", "table_salt*2")
+react("hydrochloric_acid", "H Cl", "hydrochloric_acid*1")
+react("sulfuric_acid", "S H2 O4", "sulfuric_acid*2", 200)
+react("sulfuric_acid_bulk", "S4 H8 O*16 catalyst*1", "sulfuric_acid*12 catalyst*1", 400)
+react("ammonia", "N H3", "ammonia*1")
+react("ammonia_bulk", "N4 H*12 catalyst*1", "ammonia*6 catalyst*1", 300)
+react("ammonia_ruthenium", "N4 H*12 Ru", "ammonia*12", 300)
+react("nitric_acid", "ammonia*1 O2", "nitric_acid*1")
+react("sodium_hydroxide", "Na O H", "sodium_hydroxide*1", 100)
+react("sodium_hydroxide_in_water", "Na2", "sodium_hydroxide*2 H", 100, 250)
+react("carbon_dioxide", "C O2", "carbon_dioxide*1", 80)
+react("methane", "C H4", "methane*1")
+react("hydrogen_peroxide", "H2 O2", "hydrogen_peroxide*1")
+react("baking_soda", "sodium_hydroxide*1 carbon_dioxide*1", "baking_soda*2")
+react("fertilizer", "ammonia*1 P K", "fertilizer*4")
+react("fertilizer_from_bone_meal", f"nitric_acid*1 {MC}bone_meal*4 K", "fertilizer*6")
+react("soap", "sodium_hydroxide*1 butter*2", "soap*3", 160, 250)
+react("medicine", "C4 H4 O2 I", "medicine*2", 200, 250)
+for isotope in ("Tc", "At", "Lu", "Ac", "Ra", "Gd", "Rn"):
+    react("medicine_with_" + SYMBOL[isotope], f"C4 H4 O2 {isotope}", "medicine*8", 200, 250)
+react("thermoelement", "Bi2 Te3", "thermoelement*2", 160)
+react("thermoelement_antimony", "Sb2 Te3", "thermoelement*2", 160)
+react("thermoelement_selenium", "Bi2 Se3", "thermoelement*1", 160)
+react("semiconductor", "Ga As", "semiconductor*1", 200)
+react("semiconductor_phosphide", "In P", "semiconductor*1", 200)
+react("semiconductor_germanium", "Ge2 Sb", "semiconductor*1", 200)
+react("neodymium_magnet", "Nd2 Fe*14 B", "neodymium_magnet*3", 240)
+react("samarium_magnet", "Sm Co5", "neodymium_magnet*2", 240)
+react("magnet_dysprosium", "Nd2 Fe*14 B Dy", "neodymium_magnet*6", 240)
+react("magnet_terbium", "Nd2 Fe*14 B Tb", "neodymium_magnet*6", 240)
+react("lithium_battery", "Li Co O2", "lithium_battery*1", 160)
+react("lithium_battery_phosphate", "Li Fe P O4", "lithium_battery*1", 160)
+react("superconductor", "Y Ba2 Cu3 O7", "superconductor*1", 300)
+react("superconductor_thallium", "Tl2 Ba2 Ca2 Cu3 O*10", "superconductor*3", 300)
+react("superconductor_niobium", "Nb3 Sn", "superconductor*1", 300)
+react("superconductor_lanthanum", "La2 Sr Cu O4", "superconductor*1", 300)
+for doping in ("Nd", "Er", "Ho", "Tm", "Yb"):
+    react("laser_crystal_" + SYMBOL[doping], f"Y3 Al5 O*12 {doping}", "laser_crystal*2", 300)
+react("ruby_laser_crystal", "Al4 O6 Cr", "laser_crystal*1", 300)
+react("glow_powder", "Sr Al2 O4 Eu Dy", "glow_stick*8", 200)
+react("glow_powder_zinc", "Zn S Cu", "glow_stick*2", 200)
+react("catalyst", "Pt Pd Rh", "catalyst*2", 200)
+react("catalyst_cerium", "Pt Ce2 O4", "catalyst*1", 200)
+react("titanium_ingot", "Ti6 Al V", "titanium_ingot*6", 200)
+react("titanium_scandium", "Ti6 Al Sc", "titanium_ingot*8", 200)
+for heavy in ("Re", "Ta", "Hf", "Mo", "Nb", "W"):
+    react("superalloy_" + SYMBOL[heavy], f"Ni4 Co Cr {heavy}", "superalloy_ingot*4", 240)
+react("steel_alloy", "Fe8 C Mn", "steel_ingot*9", 160)
+react("stainless_steel", "Fe8 Cr Ni C", "steel_ingot*12", 160)
+react("bronze_beryllium", "Cu8 Be", "bronze_ingot*10", 160)
+react("bronze_ingot", "Cu3 Sn", "bronze_ingot*4", 100)
+for clock in ("Cs", "Rb"):
+    react("precision_mechanism_" + SYMBOL[clock], f"bronze_gear*1 gold_sheet*1 copper_wire*2 {clock}", "precision_mechanism*3", 200)
+for hard in ("Os", "Ir", "Ru"):
+    react("bearing_" + SYMBOL[hard], f"steel_ingot*2 {hard}", "bearing*8", 160)
+
+# ---- what compounds are good for
+for m in ("iron", "gold", "copper"):
+    react(f"leached_{m}", f"{MC}raw_{m}*4 sulfuric_acid*1", f"crushed_{m}*12", 160)
+react("leached_tin", "raw_tin*4 sulfuric_acid*1", "crushed_tin*12", 160)
+react("leached_tungsten", "raw_tungsten*2 sulfuric_acid*1", "crushed_tungsten*6", 160)
+react("alumina", "bauxite*4 sodium_hydroxide*1", "alumina*10", 160, 250)
+react("circuit_board", "copper_sheet*1 plastic*1 hydrochloric_acid*1", "circuit_board*3", 160)
+react("lens", f"nitric_acid*1 Ag {MC}glass*4", "lens*6", 160)
+react("crown_glass", f"B {MC}sand*8", MC + "glass*12", 160)
+react("plastic", "methane*2", "plastic*3", 120)
+react("plastic_fluorine", "C2 F4", "plastic*6", 120)
+react("rubber", "methane*2 S", "rubber*4", 120)
+react("bleached_wool", "hydrogen_peroxide*1 #minecraft:wool*16", MC + "white_wool*16", 100)
+react("gunpowder", f"S K {MC}charcoal*2", MC + "gunpowder*4", 100)
+react("glowstone_dust", "Kr P", MC + "glowstone_dust*4", 100)
+machine("blending", "carbonated_water_bulk", [(BOTTLE, 3), ("carbon_dioxide", 1)], [("carbonated_water", 3)], 80, 750)
+machine("frying", "salted_chips", [(MC + "potato", 1), ("aluminium_nugget", 1), ("table_salt", 1)], [("potato_chips", 4)], 60)
+machine("frying", "salted_fries", [(MC + "potato", 1), ("table_salt", 1)], [("french_fries", 4)], 60)
+react("raised_dough", "wheat_flour*3 baking_soda*1", "dough*5", 80, 250)
+machine("assembling", "processor_chip_semiconductor", [("circuit_board", 1), ("semiconductor", 1), ("gold_sheet", 1), (MC + "redstone", 1)], [("processor_chip", 2)], 300)
+machine("assembling", "drive_unit_magnet", [("copper_coil", 1), ("neodymium_magnet", 1), ("aluminium_sheet", 1), ("cable", 1)], [("drive_unit", 3)], 240)
+for name, spec, dye, n in (("cobalt", "Co Al2 O4", "blue", 16), ("chromium", "Cr2 O3", "green", 12), ("cadmium", "Cd S", "yellow", 12), ("cadmium_selenide", "Cd Se", "red", 12), ("titanium", "Ti O2", "white", 16),
+                           ("manganese", "Mn Ba P", "purple", 12), ("copper", "Cu Ba Si4", "cyan", 12), ("praseodymium", "Pr Zr Si", "lime", 16), ("carbon", "C2 O", "black", 4), ("iron", "Fe2 O3", "brown", 8),
+                           ("lead", "Pb3 Cr", "orange", 16), ("neodymium", "Nd Si O2", "magenta", 16), ("bromine", "Br C2 Cu", "light_blue", 12), ("erbium", "Er O3", "pink", 16), ("magnesium", "Mg C", "gray", 8), ("zinc", "Zn O C", "light_gray", 8)):
+    react(f"{dye}_dye", spec, f"{MC}{dye}_dye*{n}", 100)
+
+# ---- the nuclear part; every fusion is a reaction that has been used for real
+react("fuel_rod", "U3 Zr", "fuel_rod*1", 300)
+react("fuel_rod_thorium", "Th4 Zr", "fuel_rod*1", 300)
+react("fuel_rod_plutonium", "Pu Zr", "fuel_rod*2", 300)
+react("fuel_rod_hafnium", "U3 Zr Hf", "fuel_rod*2", 300)
+for isotope, n in (("Pu", 2), ("Po", 1), ("Am", 2), ("Cm", 3), ("Sr", 1), ("Pm", 1), ("Np", 1)):
+    react("radioisotope_battery_" + SYMBOL[isotope], f"thermoelement*2 {isotope}{2 if isotope == 'Sr' else ''} Pb", f"radioisotope_battery*{n}", 300)
+for made, parts in {"Tc": "Mo H", "Pm": "Nd H", "Po": "Bi H", "At": "Bi He", "Fr": "Au O", "Au": "Hg H", "Np": "U H", "Pu": "U He", "Am": "Pu H", "Cm": "Pu He", "Bk": "Am He", "Cf": "Cm He", "Es": "U N", "Fm": "U O",
+                    "Md": "Es He", "No": "Cm C", "Lr": "Cf B", "Rf": "Cf C", "Db": "Cf N", "Sg": "Cf O", "Bh": "Bi Cr", "Hs": "Pb Fe", "Mt": "Bi Fe", "Ds": "Pb Ni", "Rg": "Bi Ni", "Cn": "Pb Zn", "Nh": "Bi Zn",
+                    "Fl": "Pu Ca", "Mc": "Am Ca", "Lv": "Cm Ca", "Ts": "Bk Ca", "Og": "Cf Ca"}.items():
+    machine("fusing", SYMBOL[made], el(parts), el(made), 400 if made == "Au" else 200 + 4 * max(0, list(SYMBOL).index(made) - 60))
+
+# ---- crafting
+C_ = "element_capsule"
+shaped("element_separator", ["GCG", "KLK", "PMP"], G=MC + "glass", C=C_, K="copper_coil", L="lens", P="steel_sheet", M="steel_casing")
+shaped("air_separator", ["FCF", "SMS"], F="propeller", C=C_, S="aluminium_sheet", M="aluminium_casing")
+shaped("electrolyzer", ["CKC", "RMR", "SSS"], C=C_, K="copper_coil", R=MC + "coal_block", M="copper_casing", S="copper_sheet")
+shaped("chemical_reactor", ["CGC", "HMH", "PPP"], C=C_, G=MC + "glass", H="heating_element", M="aluminium_casing", P="ceramic_plate")
+shaped("particle_accelerator", ["NSN", "LMP", "NSN"], N="neodymium_magnet", S="superconductor", L="laser_crystal", M="tungsten_casing", P="processor_chip")
+shaped("nuclear_reactor", ["ALA", "GMP", "ALA"], A="superalloy_ingot", L="lead_bricks", G="lead_glass", M="tungsten_casing", P="processor_chip")
+shaped("radioisotope_generator", ["LTL", "KMK", "LTL"], L=SYMBOL["Pb"], T="thermoelement", K="copper_coil", M="tungsten_casing")
+shaped("periodic_table", ["SSS", "PPP", "SSS"], S=MC + "stick", P=MC + "paper")
+shaped("lead_box", ["LLL", "LCL", "LLL"], L=SYMBOL["Pb"], C=MC + "chest")
+shaped("geiger_counter", [" C ", "TBT", " P "], C=C_, T="aluminium_sheet", B="lithium_battery", P="circuit_board")
+shaped("helium_balloon", ["RRR", "RHR", " S "], 3, R="rubber", H=SYMBOL["He"], S=MC + "string")
+for gas, lamp in (("He", "helium_lamp"), ("Ne", "neon_gas_lamp"), ("Ar", "argon_lamp"), ("Kr", "krypton_lamp"), ("Xe", "xenon_lamp")):
+    shaped(lamp, ["GNG", "NEN", "GNG"], 8, G=MC + "glass", N="aluminium_nugget", E=SYMBOL[gas])
+shaped("titanium_block", ["###"] * 3, **{"#": "titanium_ingot"})
+shapeless("titanium_ingot", ["titanium_block"], 9, name="titanium_ingot_from_block")
+shaped("titanium_plating", ["##", "##"], 16, **{"#": "titanium_ingot"})
+shaped("lead_bricks", ["BLB", "LBL", "BLB"], 5, B=MC + "stone_bricks", L=SYMBOL["Pb"])
+shaped("lead_glass", ["GLG", "LGL", "GLG"], 5, G=MC + "glass", L=SYMBOL["Pb"])
+shaped("lab_tiles", ["CQ", "QC"], 8, C="ceramic_plate", Q=MC + "quartz")

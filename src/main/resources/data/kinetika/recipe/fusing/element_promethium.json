@@ -1,0 +1,20 @@
+{
+  "type": "kinetika:fusing",
+  "inputs": [
+    {
+      "ingredient": "kinetika:element_neodymium",
+      "count": 1
+    },
+    {
+      "ingredient": "kinetika:element_hydrogen",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:element_promethium",
+      "count": 1
+    }
+  ],
+  "time": 200
+}

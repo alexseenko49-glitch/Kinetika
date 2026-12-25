@@ -311,10 +311,13 @@ public class Version12Tests {
 		motor(t, at(1, 1, 1), Direction.EAST, 128);
 		t.setBlockState(at(2, 1, 1), horizontal(KBlocks.XP_COLLECTOR, Direction.SOUTH));
 		ExperienceOrbEntity.spawn(t.getWorld(), t.getAbsolutePos(at(5, 1, 4)).toCenterPos(), 50);
+		for (int i = 0; i < 40; i++) {
+			ExperienceOrbEntity.spawn(t.getWorld(), t.getAbsolutePos(at(5, 1, 4)).toCenterPos(), 3);
+		}
 		PlayerEntity player = t.createMockPlayer(GameMode.SURVIVAL);
 		t.waitAndRun(120, () -> {
 			t.useBlock(at(2, 1, 1), player);
-			t.assertTrue(player.totalExperience == 50, "fifty points, got " + player.totalExperience);
+			t.assertTrue(player.totalExperience == 170, "170 points, got " + player.totalExperience);
 			t.complete();
 		});
 	}

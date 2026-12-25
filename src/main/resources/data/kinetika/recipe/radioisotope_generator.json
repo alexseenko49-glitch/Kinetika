@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "LTL",
+    "KMK",
+    "LTL"
+  ],
+  "key": {
+    "L": "kinetika:element_lead",
+    "T": "kinetika:thermoelement",
+    "K": "kinetika:copper_coil",
+    "M": "kinetika:tungsten_casing"
+  },
+  "result": {
+    "id": "kinetika:radioisotope_generator",
+    "count": 1
+  }
+}

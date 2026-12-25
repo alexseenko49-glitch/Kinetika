@@ -1,0 +1,20 @@
+{
+  "type": "kinetika:reacting",
+  "inputs": [
+    {
+      "ingredient": "kinetika:element_samarium",
+      "count": 1
+    },
+    {
+      "ingredient": "kinetika:element_cobalt",
+      "count": 5
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:neodymium_magnet",
+      "count": 2
+    }
+  ],
+  "time": 240
+}

@@ -1,0 +1,32 @@
+{
+  "type": "kinetika:reacting",
+  "inputs": [
+    {
+      "ingredient": "kinetika:element_sulfur",
+      "count": 4
+    },
+    {
+      "ingredient": "kinetika:element_hydrogen",
+      "count": 8
+    },
+    {
+      "ingredient": "kinetika:element_oxygen",
+      "count": 16
+    },
+    {
+      "ingredient": "kinetika:catalyst",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:sulfuric_acid",
+      "count": 12
+    },
+    {
+      "id": "kinetika:catalyst",
+      "count": 1
+    }
+  ],
+  "time": 400
+}

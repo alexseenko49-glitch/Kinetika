@@ -1,6 +1,7 @@
 package com.kinetika.client;
 
 import com.kinetika.Kinetika;
+import com.kinetika.chemistry.PeriodicTableBlock;
 import com.kinetika.item.BlueprintGuideItem;
 import com.kinetika.registry.KBlockEntities;
 import com.kinetika.registry.KBlocks;
@@ -26,7 +27,7 @@ public class KinetikaClient implements ClientModInitializer {
 			KBlocks.BRONZE_LADDER, KBlocks.ALUMINIUM_LANTERN, KBlocks.PALLET, KBlocks.LIFT_CHUTE, KBlocks.RAIN_COLLECTOR, KBlocks.TESLA_COIL);
 		BlockRenderLayerMap.putBlocks(BlockRenderLayer.TRANSLUCENT, KBlocks.FLUID_TANK, KBlocks.INDUSTRIAL_GLASS, KBlocks.FRAMED_BRONZE_GLASS, KBlocks.STEEL_FLUID_TANK,
 			KBlocks.STEEL_FRAMED_GLASS, KBlocks.INDUSTRIAL_GLASS_PANE, KBlocks.FRAMED_BRONZE_GLASS_PANE, KBlocks.JELLY_BLOCK,
-			KBlocks.BRONZE_FLUID_TANK, KBlocks.GLASS_FLUID_PIPE, KBlocks.GLASS_ENCASED_SHAFT, KBlocks.REINFORCED_GLASS);
+			KBlocks.BRONZE_FLUID_TANK, KBlocks.GLASS_FLUID_PIPE, KBlocks.GLASS_ENCASED_SHAFT, KBlocks.REINFORCED_GLASS, KBlocks.LEAD_GLASS);
 		KBlocks.COLORED_GLASS.values().forEach(glass -> BlockRenderLayerMap.putBlock(glass, BlockRenderLayer.TRANSLUCENT));
 		for (var kind : KFluids.ALL) {
 			FluidRenderHandlerRegistry.INSTANCE.register(kind.still, kind.flowing,
@@ -42,6 +43,7 @@ public class KinetikaClient implements ClientModInitializer {
 		BlockEntityRendererFactories.register(KBlockEntities.TANK, ContentsRenderer::new);
 
 		BlueprintGuideItem.openScreen = () -> MinecraftClient.getInstance().setScreen(new GuideScreen());
+		PeriodicTableBlock.openScreen = () -> MinecraftClient.getInstance().setScreen(new PeriodicTableScreen());
 		HudElementRegistry.addLast(WrenchHud.ID, WrenchHud::render);
 		ItemTooltipCallback.EVENT.register(Tooltips::append);
 	}

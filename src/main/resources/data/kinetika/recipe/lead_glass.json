@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "GLG",
+    "LGL",
+    "GLG"
+  ],
+  "key": {
+    "G": "minecraft:glass",
+    "L": "kinetika:element_lead"
+  },
+  "result": {
+    "id": "kinetika:lead_glass",
+    "count": 5
+  }
+}

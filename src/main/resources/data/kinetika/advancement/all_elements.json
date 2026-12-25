@@ -1,0 +1,1197 @@
+{
+  "parent": "kinetika:separator",
+  "display": {
+    "icon": {
+      "id": "kinetika:periodic_table"
+    },
+    "title": {
+      "translate": "advancements.kinetika.all_elements.title"
+    },
+    "description": {
+      "translate": "advancements.kinetika.all_elements.description"
+    },
+    "frame": "challenge"
+  },
+  "criteria": {
+    "element_hydrogen": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_hydrogen"
+          }
+        ]
+      }
+    },
+    "element_helium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_helium"
+          }
+        ]
+      }
+    },
+    "element_lithium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_lithium"
+          }
+        ]
+      }
+    },
+    "element_beryllium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_beryllium"
+          }
+        ]
+      }
+    },
+    "element_boron": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_boron"
+          }
+        ]
+      }
+    },
+    "element_carbon": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_carbon"
+          }
+        ]
+      }
+    },
+    "element_nitrogen": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_nitrogen"
+          }
+        ]
+      }
+    },
+    "element_oxygen": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_oxygen"
+          }
+        ]
+      }
+    },
+    "element_fluorine": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_fluorine"
+          }
+        ]
+      }
+    },
+    "element_neon": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_neon"
+          }
+        ]
+      }
+    },
+    "element_sodium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_sodium"
+          }
+        ]
+      }
+    },
+    "element_magnesium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_magnesium"
+          }
+        ]
+      }
+    },
+    "element_aluminium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_aluminium"
+          }
+        ]
+      }
+    },
+    "element_silicon": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_silicon"
+          }
+        ]
+      }
+    },
+    "element_phosphorus": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_phosphorus"
+          }
+        ]
+      }
+    },
+    "element_sulfur": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_sulfur"
+          }
+        ]
+      }
+    },
+    "element_chlorine": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_chlorine"
+          }
+        ]
+      }
+    },
+    "element_argon": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_argon"
+          }
+        ]
+      }
+    },
+    "element_potassium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_potassium"
+          }
+        ]
+      }
+    },
+    "element_calcium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_calcium"
+          }
+        ]
+      }
+    },
+    "element_scandium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_scandium"
+          }
+        ]
+      }
+    },
+    "element_titanium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_titanium"
+          }
+        ]
+      }
+    },
+    "element_vanadium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_vanadium"
+          }
+        ]
+      }
+    },
+    "element_chromium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_chromium"
+          }
+        ]
+      }
+    },
+    "element_manganese": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_manganese"
+          }
+        ]
+      }
+    },
+    "element_iron": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_iron"
+          }
+        ]
+      }
+    },
+    "element_cobalt": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_cobalt"
+          }
+        ]
+      }
+    },
+    "element_nickel": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_nickel"
+          }
+        ]
+      }
+    },
+    "element_copper": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_copper"
+          }
+        ]
+      }
+    },
+    "element_zinc": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_zinc"
+          }
+        ]
+      }
+    },
+    "element_gallium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_gallium"
+          }
+        ]
+      }
+    },
+    "element_germanium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_germanium"
+          }
+        ]
+      }
+    },
+    "element_arsenic": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_arsenic"
+          }
+        ]
+      }
+    },
+    "element_selenium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_selenium"
+          }
+        ]
+      }
+    },
+    "element_bromine": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_bromine"
+          }
+        ]
+      }
+    },
+    "element_krypton": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_krypton"
+          }
+        ]
+      }
+    },
+    "element_rubidium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_rubidium"
+          }
+        ]
+      }
+    },
+    "element_strontium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_strontium"
+          }
+        ]
+      }
+    },
+    "element_yttrium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_yttrium"
+          }
+        ]
+      }
+    },
+    "element_zirconium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_zirconium"
+          }
+        ]
+      }
+    },
+    "element_niobium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_niobium"
+          }
+        ]
+      }
+    },
+    "element_molybdenum": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_molybdenum"
+          }
+        ]
+      }
+    },
+    "element_technetium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_technetium"
+          }
+        ]
+      }
+    },
+    "element_ruthenium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_ruthenium"
+          }
+        ]
+      }
+    },
+    "element_rhodium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_rhodium"
+          }
+        ]
+      }
+    },
+    "element_palladium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_palladium"
+          }
+        ]
+      }
+    },
+    "element_silver": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_silver"
+          }
+        ]
+      }
+    },
+    "element_cadmium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_cadmium"
+          }
+        ]
+      }
+    },
+    "element_indium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_indium"
+          }
+        ]
+      }
+    },
+    "element_tin": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_tin"
+          }
+        ]
+      }
+    },
+    "element_antimony": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_antimony"
+          }
+        ]
+      }
+    },
+    "element_tellurium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_tellurium"
+          }
+        ]
+      }
+    },
+    "element_iodine": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_iodine"
+          }
+        ]
+      }
+    },
+    "element_xenon": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_xenon"
+          }
+        ]
+      }
+    },
+    "element_caesium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_caesium"
+          }
+        ]
+      }
+    },
+    "element_barium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_barium"
+          }
+        ]
+      }
+    },
+    "element_lanthanum": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_lanthanum"
+          }
+        ]
+      }
+    },
+    "element_cerium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_cerium"
+          }
+        ]
+      }
+    },
+    "element_praseodymium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_praseodymium"
+          }
+        ]
+      }
+    },
+    "element_neodymium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_neodymium"
+          }
+        ]
+      }
+    },
+    "element_promethium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_promethium"
+          }
+        ]
+      }
+    },
+    "element_samarium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_samarium"
+          }
+        ]
+      }
+    },
+    "element_europium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_europium"
+          }
+        ]
+      }
+    },
+    "element_gadolinium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_gadolinium"
+          }
+        ]
+      }
+    },
+    "element_terbium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_terbium"
+          }
+        ]
+      }
+    },
+    "element_dysprosium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_dysprosium"
+          }
+        ]
+      }
+    },
+    "element_holmium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_holmium"
+          }
+        ]
+      }
+    },
+    "element_erbium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_erbium"
+          }
+        ]
+      }
+    },
+    "element_thulium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_thulium"
+          }
+        ]
+      }
+    },
+    "element_ytterbium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_ytterbium"
+          }
+        ]
+      }
+    },
+    "element_lutetium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_lutetium"
+          }
+        ]
+      }
+    },
+    "element_hafnium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_hafnium"
+          }
+        ]
+      }
+    },
+    "element_tantalum": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_tantalum"
+          }
+        ]
+      }
+    },
+    "element_tungsten": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_tungsten"
+          }
+        ]
+      }
+    },
+    "element_rhenium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_rhenium"
+          }
+        ]
+      }
+    },
+    "element_osmium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_osmium"
+          }
+        ]
+      }
+    },
+    "element_iridium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_iridium"
+          }
+        ]
+      }
+    },
+    "element_platinum": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_platinum"
+          }
+        ]
+      }
+    },
+    "element_gold": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_gold"
+          }
+        ]
+      }
+    },
+    "element_mercury": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_mercury"
+          }
+        ]
+      }
+    },
+    "element_thallium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_thallium"
+          }
+        ]
+      }
+    },
+    "element_lead": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_lead"
+          }
+        ]
+      }
+    },
+    "element_bismuth": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_bismuth"
+          }
+        ]
+      }
+    },
+    "element_polonium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_polonium"
+          }
+        ]
+      }
+    },
+    "element_astatine": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_astatine"
+          }
+        ]
+      }
+    },
+    "element_radon": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_radon"
+          }
+        ]
+      }
+    },
+    "element_francium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_francium"
+          }
+        ]
+      }
+    },
+    "element_radium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_radium"
+          }
+        ]
+      }
+    },
+    "element_actinium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_actinium"
+          }
+        ]
+      }
+    },
+    "element_thorium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_thorium"
+          }
+        ]
+      }
+    },
+    "element_protactinium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_protactinium"
+          }
+        ]
+      }
+    },
+    "element_uranium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_uranium"
+          }
+        ]
+      }
+    },
+    "element_neptunium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_neptunium"
+          }
+        ]
+      }
+    },
+    "element_plutonium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_plutonium"
+          }
+        ]
+      }
+    },
+    "element_americium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_americium"
+          }
+        ]
+      }
+    },
+    "element_curium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_curium"
+          }
+        ]
+      }
+    },
+    "element_berkelium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_berkelium"
+          }
+        ]
+      }
+    },
+    "element_californium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_californium"
+          }
+        ]
+      }
+    },
+    "element_einsteinium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_einsteinium"
+          }
+        ]
+      }
+    },
+    "element_fermium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_fermium"
+          }
+        ]
+      }
+    },
+    "element_mendelevium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_mendelevium"
+          }
+        ]
+      }
+    },
+    "element_nobelium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_nobelium"
+          }
+        ]
+      }
+    },
+    "element_lawrencium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_lawrencium"
+          }
+        ]
+      }
+    },
+    "element_rutherfordium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_rutherfordium"
+          }
+        ]
+      }
+    },
+    "element_dubnium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_dubnium"
+          }
+        ]
+      }
+    },
+    "element_seaborgium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_seaborgium"
+          }
+        ]
+      }
+    },
+    "element_bohrium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_bohrium"
+          }
+        ]
+      }
+    },
+    "element_hassium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_hassium"
+          }
+        ]
+      }
+    },
+    "element_meitnerium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_meitnerium"
+          }
+        ]
+      }
+    },
+    "element_darmstadtium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_darmstadtium"
+          }
+        ]
+      }
+    },
+    "element_roentgenium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_roentgenium"
+          }
+        ]
+      }
+    },
+    "element_copernicium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_copernicium"
+          }
+        ]
+      }
+    },
+    "element_nihonium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_nihonium"
+          }
+        ]
+      }
+    },
+    "element_flerovium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_flerovium"
+          }
+        ]
+      }
+    },
+    "element_moscovium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_moscovium"
+          }
+        ]
+      }
+    },
+    "element_livermorium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_livermorium"
+          }
+        ]
+      }
+    },
+    "element_tennessine": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_tennessine"
+          }
+        ]
+      }
+    },
+    "element_oganesson": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_oganesson"
+          }
+        ]
+      }
+    }
+  }
+}

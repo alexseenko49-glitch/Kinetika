@@ -1,0 +1,28 @@
+{
+  "type": "kinetika:reacting",
+  "inputs": [
+    {
+      "ingredient": "kinetika:bronze_gear",
+      "count": 1
+    },
+    {
+      "ingredient": "kinetika:gold_sheet",
+      "count": 1
+    },
+    {
+      "ingredient": "kinetika:copper_wire",
+      "count": 2
+    },
+    {
+      "ingredient": "kinetika:element_caesium",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:precision_mechanism",
+      "count": 3
+    }
+  ],
+  "time": 200
+}

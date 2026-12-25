@@ -1,5 +1,7 @@
 package com.kinetika.registry;
 
+import com.kinetika.chemistry.NuclearGeneratorEntity;
+import com.kinetika.chemistry.PeriodicTableBlock;
 import com.kinetika.Kinetika;
 import com.kinetika.block.*;
 import com.kinetika.block.FacingBlockBase.Placement;
@@ -378,6 +380,40 @@ public final class KBlocks {
 		for (DyeColor color : DyeColor.values()) {
 			COLORED_GLASS.put(color, register("industrial_glass_" + color.asString(), TransparentBlock::new, glass().mapColor(color)));
 		}
+	}
+
+	// ================================================================ version 1.3: chemistry
+	public static final Block CHEMICAL_REACTOR = register("chemical_reactor", s -> new ProcessorBlock(s, MachineType.REACTING, 5, true).impact(4), lit(machine(), 7));
+	public static final Block ELECTROLYZER = register("electrolyzer", s -> new ProcessorBlock(s, MachineType.ELECTROLYZING, 2, true).impact(6), lit(machine(), 9));
+	public static final Block ELEMENT_SEPARATOR = register("element_separator", s -> new ProcessorBlock(s, MachineType.SEPARATING, 1, 8, false).impact(6), lit(machine(), 6));
+	public static final Block AIR_SEPARATOR = register("air_separator", s -> new ProcessorBlock(s, MachineType.DISTILLING, 1, 8, false).impact(4), lit(machine(), 4));
+	public static final Block PARTICLE_ACCELERATOR = register("particle_accelerator", s -> new ProcessorBlock(s, MachineType.FUSING, 2, false).impact(32), lit(machine(), 12));
+	public static final Block NUCLEAR_REACTOR = register("nuclear_reactor", s -> new HorizontalBlockBase(s, NuclearGeneratorEntity.Reactor::new).capacity(128), lit(machine(), 13));
+	public static final Block RADIOISOTOPE_GENERATOR = register("radioisotope_generator", s -> new HorizontalBlockBase(s, NuclearGeneratorEntity.Radioisotope::new).capacity(32), lit(machine(), 7));
+	public static final Block PERIODIC_TABLE = register("periodic_table", PeriodicTableBlock::new, wood().luminance(s -> 4).nonOpaque());
+	public static final Block ROCK_SALT = register("rock_salt", Block::new, stone(1.5f, 3).mapColor(MapColor.PINK));
+	public static final Block SULFUR_ORE = register("sulfur_ore", Block::new, stone(3, 3));
+	public static final Block FLUORITE_ORE = register("fluorite_ore", Block::new, stone(3, 3));
+	public static final Block SPHALERITE_ORE = register("sphalerite_ore", Block::new, stone(3, 3));
+	public static final Block CINNABAR_ORE = register("cinnabar_ore", Block::new, stone(3, 3));
+	public static final Block TITANIUM_ORE = register("titanium_ore", Block::new, stone(4, 4));
+	public static final Block PEGMATITE_ORE = register("pegmatite_ore", Block::new, stone(3, 3));
+	public static final Block MONAZITE_ORE = register("monazite_ore", Block::new, stone(4, 4));
+	public static final Block PLATINUM_ORE = register("platinum_ore", Block::new, stone(4.5f, 4));
+	public static final Block URANIUM_ORE = register("uranium_ore", Block::new, stone(4.5f, 4).luminance(s -> 3));
+	public static final Block HELIUM_LAMP = gasLamp("helium_lamp");
+	public static final Block NEON_GAS_LAMP = gasLamp("neon_gas_lamp");
+	public static final Block ARGON_LAMP = gasLamp("argon_lamp");
+	public static final Block KRYPTON_LAMP = gasLamp("krypton_lamp");
+	public static final Block XENON_LAMP = gasLamp("xenon_lamp");
+	public static final Block TITANIUM_BLOCK = register("titanium_block", Block::new, metal(7));
+	public static final Block TITANIUM_PLATING = register("titanium_plating", Block::new, metal(5));
+	public static final Block LEAD_BRICKS = register("lead_bricks", Block::new, metal(4).resistance(1200));
+	public static final Block LEAD_GLASS = register("lead_glass", TransparentBlock::new, glass().strength(2, 1200));
+	public static final Block LAB_TILES = register("lab_tiles", Block::new, stone(2, 6).mapColor(MapColor.WHITE));
+
+	private static Block gasLamp(String name) {
+		return register(name, Block::new, machine().luminance(s -> 15).sounds(BlockSoundGroup.GLASS));
 	}
 
 	private KBlocks() {

@@ -1,0 +1,32 @@
+{
+  "type": "kinetika:separating",
+  "inputs": [
+    {
+      "ingredient": "minecraft:tuff",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:element_magnesium",
+      "count": 1,
+      "chance": 0.2
+    },
+    {
+      "id": "kinetika:element_potassium",
+      "count": 1,
+      "chance": 0.15
+    },
+    {
+      "id": "kinetika:element_barium",
+      "count": 1,
+      "chance": 0.15
+    },
+    {
+      "id": "kinetika:element_silicon",
+      "count": 1,
+      "chance": 0.4
+    }
+  ],
+  "time": 80
+}

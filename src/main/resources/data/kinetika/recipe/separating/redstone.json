@@ -1,0 +1,27 @@
+{
+  "type": "kinetika:separating",
+  "inputs": [
+    {
+      "ingredient": "minecraft:redstone",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:element_copper",
+      "count": 1,
+      "chance": 0.2
+    },
+    {
+      "id": "kinetika:element_mercury",
+      "count": 1,
+      "chance": 0.08
+    },
+    {
+      "id": "kinetika:element_iron",
+      "count": 1,
+      "chance": 0.3
+    }
+  ],
+  "time": 60
+}

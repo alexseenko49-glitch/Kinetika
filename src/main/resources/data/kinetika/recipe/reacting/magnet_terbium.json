@@ -1,0 +1,28 @@
+{
+  "type": "kinetika:reacting",
+  "inputs": [
+    {
+      "ingredient": "kinetika:element_neodymium",
+      "count": 2
+    },
+    {
+      "ingredient": "kinetika:element_iron",
+      "count": 14
+    },
+    {
+      "ingredient": "kinetika:element_boron",
+      "count": 1
+    },
+    {
+      "ingredient": "kinetika:element_terbium",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:neodymium_magnet",
+      "count": 6
+    }
+  ],
+  "time": 240
+}

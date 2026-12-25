@@ -1,0 +1,41 @@
+{
+  "type": "kinetika:separating",
+  "inputs": [
+    {
+      "ingredient": "minecraft:raw_copper",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:element_copper",
+      "count": 2
+    },
+    {
+      "id": "kinetika:element_cobalt",
+      "count": 1,
+      "chance": 0.25
+    },
+    {
+      "id": "kinetika:element_nickel",
+      "count": 1,
+      "chance": 0.2
+    },
+    {
+      "id": "kinetika:element_arsenic",
+      "count": 1,
+      "chance": 0.1
+    },
+    {
+      "id": "kinetika:element_selenium",
+      "count": 1,
+      "chance": 0.1
+    },
+    {
+      "id": "kinetika:element_silver",
+      "count": 1,
+      "chance": 0.05
+    }
+  ],
+  "time": 160
+}

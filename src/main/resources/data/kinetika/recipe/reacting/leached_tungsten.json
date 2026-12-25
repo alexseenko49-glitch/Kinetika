@@ -1,0 +1,20 @@
+{
+  "type": "kinetika:reacting",
+  "inputs": [
+    {
+      "ingredient": "kinetika:raw_tungsten",
+      "count": 2
+    },
+    {
+      "ingredient": "kinetika:sulfuric_acid",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:crushed_tungsten",
+      "count": 6
+    }
+  ],
+  "time": 160
+}

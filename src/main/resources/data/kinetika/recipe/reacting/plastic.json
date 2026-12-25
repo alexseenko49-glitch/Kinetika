@@ -1,0 +1,16 @@
+{
+  "type": "kinetika:reacting",
+  "inputs": [
+    {
+      "ingredient": "kinetika:methane",
+      "count": 2
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:plastic",
+      "count": 3
+    }
+  ],
+  "time": 120
+}

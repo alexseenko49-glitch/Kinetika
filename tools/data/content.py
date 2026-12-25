@@ -178,3 +178,10 @@ BLOCKS |= v11.BLOCKS
 ITEMS |= v11.ITEMS
 OTHER |= v11.OTHER
 ADVANCEMENTS |= v11.ADVANCEMENTS
+
+# ---------------------------------------------------------------- version 1.3
+import content13 as v13
+BLOCKS |= v13.BLOCKS
+ITEMS |= v13.ITEMS
+OTHER |= v13.OTHER
+ADVANCEMENTS |= v13.ADVANCEMENTS

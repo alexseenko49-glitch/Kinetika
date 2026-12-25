@@ -1,0 +1,28 @@
+{
+  "type": "kinetika:assembling",
+  "inputs": [
+    {
+      "ingredient": "kinetika:copper_coil",
+      "count": 1
+    },
+    {
+      "ingredient": "kinetika:neodymium_magnet",
+      "count": 1
+    },
+    {
+      "ingredient": "kinetika:aluminium_sheet",
+      "count": 1
+    },
+    {
+      "ingredient": "kinetika:cable",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:drive_unit",
+      "count": 3
+    }
+  ],
+  "time": 240
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "kinetika:block/periodic_table"
+    },
+    "facing=east": {
+      "model": "kinetika:block/periodic_table",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "kinetika:block/periodic_table",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "kinetika:block/periodic_table",
+      "y": 270
+    }
+  }
+}

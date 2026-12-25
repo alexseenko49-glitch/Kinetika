@@ -1,0 +1,52 @@
+{
+  "type": "kinetika:separating",
+  "inputs": [
+    {
+      "ingredient": "kinetika:heavy_rare_earths",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:element_terbium",
+      "count": 1,
+      "chance": 0.2
+    },
+    {
+      "id": "kinetika:element_dysprosium",
+      "count": 1,
+      "chance": 0.35
+    },
+    {
+      "id": "kinetika:element_holmium",
+      "count": 1,
+      "chance": 0.2
+    },
+    {
+      "id": "kinetika:element_erbium",
+      "count": 1,
+      "chance": 0.3
+    },
+    {
+      "id": "kinetika:element_thulium",
+      "count": 1,
+      "chance": 0.15
+    },
+    {
+      "id": "kinetika:element_ytterbium",
+      "count": 1,
+      "chance": 0.25
+    },
+    {
+      "id": "kinetika:element_lutetium",
+      "count": 1,
+      "chance": 0.15
+    },
+    {
+      "id": "kinetika:element_yttrium",
+      "count": 1,
+      "chance": 0.7
+    }
+  ],
+  "time": 160
+}

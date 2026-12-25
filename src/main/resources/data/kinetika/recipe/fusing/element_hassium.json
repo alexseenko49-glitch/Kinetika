@@ -1,0 +1,20 @@
+{
+  "type": "kinetika:fusing",
+  "inputs": [
+    {
+      "ingredient": "kinetika:element_lead",
+      "count": 1
+    },
+    {
+      "ingredient": "kinetika:element_iron",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:element_hassium",
+      "count": 1
+    }
+  ],
+  "time": 388
+}

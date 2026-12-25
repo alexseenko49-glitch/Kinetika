@@ -1,0 +1,47 @@
+{
+  "type": "kinetika:separating",
+  "inputs": [
+    {
+      "ingredient": "kinetika:light_rare_earths",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:element_lanthanum",
+      "count": 1,
+      "chance": 0.5
+    },
+    {
+      "id": "kinetika:element_cerium",
+      "count": 1,
+      "chance": 0.7
+    },
+    {
+      "id": "kinetika:element_praseodymium",
+      "count": 1,
+      "chance": 0.3
+    },
+    {
+      "id": "kinetika:element_neodymium",
+      "count": 1,
+      "chance": 0.5
+    },
+    {
+      "id": "kinetika:element_samarium",
+      "count": 1,
+      "chance": 0.25
+    },
+    {
+      "id": "kinetika:element_europium",
+      "count": 1,
+      "chance": 0.2
+    },
+    {
+      "id": "kinetika:element_gadolinium",
+      "count": 1,
+      "chance": 0.25
+    }
+  ],
+  "time": 160
+}

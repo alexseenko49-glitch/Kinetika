@@ -11,10 +11,12 @@ import net.minecraft.item.Items;
 import net.minecraft.server.world.ServerWorld;
 import net.minecraft.sound.SoundCategory;
 import net.minecraft.sound.SoundEvents;
+import net.minecraft.storage.NbtWriteView;
 import net.minecraft.storage.ReadView;
 import net.minecraft.storage.WriteView;
 import net.minecraft.text.Text;
 import net.minecraft.util.Formatting;
+import net.minecraft.util.ErrorReporter;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.util.math.Box;
 import net.minecraft.util.math.Vec3d;
@@ -42,7 +44,7 @@ public class XpCollectorEntity extends KineticBlockEntity implements UsableBlock
 		for (ExperienceOrbEntity orb : world.getEntitiesByClass(ExperienceOrbEntity.class, new Box(pos).expand(radius), e -> true)) {
 			Vec3d way = centre.subtract(orb.getEntityPos());
 			if (way.length() < 1.3) {
-				points = Math.min(MAX, points + orb.getValue());
+				points = Math.min(MAX, points + worth(orb));
 				orb.discard();
 				world.playSound(null, pos, SoundEvents.ENTITY_EXPERIENCE_ORB_PICKUP, SoundCategory.BLOCKS, 0.1f, 0.7f);
 				sync();
@@ -51,6 +53,13 @@ public class XpCollectorEntity extends KineticBlockEntity implements UsableBlock
 				orb.velocityDirty = true;
 			}
 		}
+	}
+
+	/** Equal orbs merge into one that counts several times; the number is only visible in its saved data. */
+	private static int worth(ExperienceOrbEntity orb) {
+		NbtWriteView view = NbtWriteView.create(ErrorReporter.EMPTY, orb.getRegistryManager());
+		orb.writeData(view);
+		return orb.getValue() * Math.max(1, view.getNbt().getInt("Count", 1));
 	}
 
 	@Override

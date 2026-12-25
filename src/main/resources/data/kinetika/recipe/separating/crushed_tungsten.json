@@ -1,0 +1,36 @@
+{
+  "type": "kinetika:separating",
+  "inputs": [
+    {
+      "ingredient": "kinetika:crushed_tungsten",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:element_tungsten",
+      "count": 1
+    },
+    {
+      "id": "kinetika:element_molybdenum",
+      "count": 1,
+      "chance": 0.35
+    },
+    {
+      "id": "kinetika:element_rhenium",
+      "count": 1,
+      "chance": 0.12
+    },
+    {
+      "id": "kinetika:element_tin",
+      "count": 1,
+      "chance": 0.2
+    },
+    {
+      "id": "kinetika:element_iron",
+      "count": 1,
+      "chance": 0.3
+    }
+  ],
+  "time": 160
+}

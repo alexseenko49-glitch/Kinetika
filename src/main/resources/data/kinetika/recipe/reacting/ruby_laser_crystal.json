@@ -1,0 +1,24 @@
+{
+  "type": "kinetika:reacting",
+  "inputs": [
+    {
+      "ingredient": "kinetika:element_aluminium",
+      "count": 4
+    },
+    {
+      "ingredient": "kinetika:element_oxygen",
+      "count": 6
+    },
+    {
+      "ingredient": "kinetika:element_chromium",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:laser_crystal",
+      "count": 1
+    }
+  ],
+  "time": 300
+}

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CKC",
+    "RMR",
+    "SSS"
+  ],
+  "key": {
+    "C": "kinetika:element_capsule",
+    "K": "kinetika:copper_coil",
+    "R": "minecraft:coal_block",
+    "M": "kinetika:copper_casing",
+    "S": "kinetika:copper_sheet"
+  },
+  "result": {
+    "id": "kinetika:electrolyzer",
+    "count": 1
+  }
+}

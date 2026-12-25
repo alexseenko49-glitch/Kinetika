@@ -1,0 +1,30 @@
+{
+  "type": "kinetika:reacting",
+  "inputs": [
+    {
+      "ingredient": "kinetika:element_carbon",
+      "count": 4
+    },
+    {
+      "ingredient": "kinetika:element_hydrogen",
+      "count": 4
+    },
+    {
+      "ingredient": "kinetika:element_oxygen",
+      "count": 2
+    },
+    {
+      "ingredient": "kinetika:element_gadolinium",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:medicine",
+      "count": 8
+    }
+  ],
+  "time": 200,
+  "fluid": "minecraft:water",
+  "fluid_amount": 250
+}

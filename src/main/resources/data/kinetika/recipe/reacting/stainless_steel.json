@@ -1,0 +1,28 @@
+{
+  "type": "kinetika:reacting",
+  "inputs": [
+    {
+      "ingredient": "kinetika:element_iron",
+      "count": 8
+    },
+    {
+      "ingredient": "kinetika:element_chromium",
+      "count": 1
+    },
+    {
+      "ingredient": "kinetika:element_nickel",
+      "count": 1
+    },
+    {
+      "ingredient": "kinetika:element_carbon",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:steel_ingot",
+      "count": 12
+    }
+  ],
+  "time": 160
+}

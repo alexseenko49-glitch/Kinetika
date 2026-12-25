@@ -1,0 +1,16 @@
+{
+  "type": "kinetika:compacting",
+  "inputs": [
+    {
+      "ingredient": "kinetika:element_silicon",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:silicon",
+      "count": 1
+    }
+  ],
+  "time": 40
+}

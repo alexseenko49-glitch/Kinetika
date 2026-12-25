@@ -1,0 +1,20 @@
+{
+  "type": "kinetika:fusing",
+  "inputs": [
+    {
+      "ingredient": "kinetika:element_curium",
+      "count": 1
+    },
+    {
+      "ingredient": "kinetika:element_carbon",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:element_nobelium",
+      "count": 1
+    }
+  ],
+  "time": 364
+}

@@ -1,0 +1,51 @@
+{
+  "type": "kinetika:separating",
+  "inputs": [
+    {
+      "ingredient": "kinetika:platinum_ore",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:element_platinum",
+      "count": 1
+    },
+    {
+      "id": "kinetika:element_palladium",
+      "count": 1,
+      "chance": 0.5
+    },
+    {
+      "id": "kinetika:element_rhodium",
+      "count": 1,
+      "chance": 0.2
+    },
+    {
+      "id": "kinetika:element_ruthenium",
+      "count": 1,
+      "chance": 0.2
+    },
+    {
+      "id": "kinetika:element_osmium",
+      "count": 1,
+      "chance": 0.12
+    },
+    {
+      "id": "kinetika:element_iridium",
+      "count": 1,
+      "chance": 0.12
+    },
+    {
+      "id": "kinetika:element_nickel",
+      "count": 1,
+      "chance": 0.6
+    },
+    {
+      "id": "kinetika:element_gold",
+      "count": 1,
+      "chance": 0.2
+    }
+  ],
+  "time": 300
+}

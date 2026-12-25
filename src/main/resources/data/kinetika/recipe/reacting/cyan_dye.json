@@ -1,0 +1,24 @@
+{
+  "type": "kinetika:reacting",
+  "inputs": [
+    {
+      "ingredient": "kinetika:element_copper",
+      "count": 1
+    },
+    {
+      "ingredient": "kinetika:element_barium",
+      "count": 1
+    },
+    {
+      "ingredient": "kinetika:element_silicon",
+      "count": 4
+    }
+  ],
+  "outputs": [
+    {
+      "id": "minecraft:cyan_dye",
+      "count": 12
+    }
+  ],
+  "time": 100
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "FCF",
+    "SMS"
+  ],
+  "key": {
+    "F": "kinetika:propeller",
+    "C": "kinetika:element_capsule",
+    "S": "kinetika:aluminium_sheet",
+    "M": "kinetika:aluminium_casing"
+  },
+  "result": {
+    "id": "kinetika:air_separator",
+    "count": 1
+  }
+}

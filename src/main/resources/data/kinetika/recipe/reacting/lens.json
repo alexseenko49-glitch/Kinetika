@@ -1,0 +1,24 @@
+{
+  "type": "kinetika:reacting",
+  "inputs": [
+    {
+      "ingredient": "kinetika:nitric_acid",
+      "count": 1
+    },
+    {
+      "ingredient": "kinetika:element_silver",
+      "count": 1
+    },
+    {
+      "ingredient": "minecraft:glass",
+      "count": 4
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:lens",
+      "count": 6
+    }
+  ],
+  "time": 160
+}

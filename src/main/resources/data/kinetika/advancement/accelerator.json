@@ -1,0 +1,27 @@
+{
+  "parent": "kinetika:uranium",
+  "display": {
+    "icon": {
+      "id": "kinetika:particle_accelerator"
+    },
+    "title": {
+      "translate": "advancements.kinetika.accelerator.title"
+    },
+    "description": {
+      "translate": "advancements.kinetika.accelerator.description"
+    },
+    "frame": "goal"
+  },
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:particle_accelerator"
+          }
+        ]
+      }
+    }
+  }
+}

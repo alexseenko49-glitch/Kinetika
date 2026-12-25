@@ -65,7 +65,7 @@ public record MachineRecipe(MachineType machine, List<Input> inputs, List<Output
 	static MapCodec<MachineRecipe> codec(MachineType machine) {
 		return RecordCodecBuilder.mapCodec(i -> i.group(
 			Input.CODEC.listOf(1, 9).fieldOf("inputs").forGetter(MachineRecipe::inputs),
-			Output.CODEC.listOf(1, 4).fieldOf("outputs").forGetter(MachineRecipe::outputs),
+			Output.CODEC.listOf(1, 8).fieldOf("outputs").forGetter(MachineRecipe::outputs),
 			Registries.FLUID.getCodec().optionalFieldOf("fluid", Fluids.EMPTY).forGetter(MachineRecipe::fluid),
 			Codec.INT.optionalFieldOf("fluid_amount", 0).forGetter(MachineRecipe::fluidAmount),
 			Codec.intRange(1, 72000).optionalFieldOf("time", 100).forGetter(MachineRecipe::time)

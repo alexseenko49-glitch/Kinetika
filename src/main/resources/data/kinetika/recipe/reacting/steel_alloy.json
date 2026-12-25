@@ -1,0 +1,24 @@
+{
+  "type": "kinetika:reacting",
+  "inputs": [
+    {
+      "ingredient": "kinetika:element_iron",
+      "count": 8
+    },
+    {
+      "ingredient": "kinetika:element_carbon",
+      "count": 1
+    },
+    {
+      "ingredient": "kinetika:element_manganese",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:steel_ingot",
+      "count": 9
+    }
+  ],
+  "time": 160
+}

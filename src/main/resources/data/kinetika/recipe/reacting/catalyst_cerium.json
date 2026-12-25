@@ -1,0 +1,24 @@
+{
+  "type": "kinetika:reacting",
+  "inputs": [
+    {
+      "ingredient": "kinetika:element_platinum",
+      "count": 1
+    },
+    {
+      "ingredient": "kinetika:element_cerium",
+      "count": 2
+    },
+    {
+      "ingredient": "kinetika:element_oxygen",
+      "count": 4
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:catalyst",
+      "count": 1
+    }
+  ],
+  "time": 200
+}

@@ -1,0 +1,27 @@
+{
+  "type": "kinetika:separating",
+  "inputs": [
+    {
+      "ingredient": "minecraft:kelp",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:element_iodine",
+      "count": 1,
+      "chance": 0.08
+    },
+    {
+      "id": "kinetika:element_potassium",
+      "count": 1,
+      "chance": 0.3
+    },
+    {
+      "id": "kinetika:element_sodium",
+      "count": 1,
+      "chance": 0.2
+    }
+  ],
+  "time": 60
+}

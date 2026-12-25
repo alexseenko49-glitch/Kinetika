@@ -1,0 +1,20 @@
+{
+  "type": "kinetika:fusing",
+  "inputs": [
+    {
+      "ingredient": "kinetika:element_lead",
+      "count": 1
+    },
+    {
+      "ingredient": "kinetika:element_zinc",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:element_copernicium",
+      "count": 1
+    }
+  ],
+  "time": 404
+}

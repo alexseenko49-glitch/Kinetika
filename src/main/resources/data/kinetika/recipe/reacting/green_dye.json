@@ -1,0 +1,20 @@
+{
+  "type": "kinetika:reacting",
+  "inputs": [
+    {
+      "ingredient": "kinetika:element_chromium",
+      "count": 2
+    },
+    {
+      "ingredient": "kinetika:element_oxygen",
+      "count": 3
+    }
+  ],
+  "outputs": [
+    {
+      "id": "minecraft:green_dye",
+      "count": 12
+    }
+  ],
+  "time": 100
+}

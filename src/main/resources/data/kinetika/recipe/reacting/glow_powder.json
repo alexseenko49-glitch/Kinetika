@@ -1,0 +1,32 @@
+{
+  "type": "kinetika:reacting",
+  "inputs": [
+    {
+      "ingredient": "kinetika:element_strontium",
+      "count": 1
+    },
+    {
+      "ingredient": "kinetika:element_aluminium",
+      "count": 2
+    },
+    {
+      "ingredient": "kinetika:element_oxygen",
+      "count": 4
+    },
+    {
+      "ingredient": "kinetika:element_europium",
+      "count": 1
+    },
+    {
+      "ingredient": "kinetika:element_dysprosium",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:glow_stick",
+      "count": 8
+    }
+  ],
+  "time": 200
+}

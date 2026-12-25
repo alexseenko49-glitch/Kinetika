@@ -1,0 +1,51 @@
+{
+  "type": "kinetika:separating",
+  "inputs": [
+    {
+      "ingredient": "kinetika:uranium_ore",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:element_uranium",
+      "count": 1
+    },
+    {
+      "id": "kinetika:element_lead",
+      "count": 1,
+      "chance": 0.5
+    },
+    {
+      "id": "kinetika:element_thorium",
+      "count": 1,
+      "chance": 0.25
+    },
+    {
+      "id": "kinetika:element_radium",
+      "count": 1,
+      "chance": 0.12
+    },
+    {
+      "id": "kinetika:element_radon",
+      "count": 1,
+      "chance": 0.12
+    },
+    {
+      "id": "kinetika:element_actinium",
+      "count": 1,
+      "chance": 0.06
+    },
+    {
+      "id": "kinetika:element_protactinium",
+      "count": 1,
+      "chance": 0.06
+    },
+    {
+      "id": "kinetika:element_polonium",
+      "count": 1,
+      "chance": 0.05
+    }
+  ],
+  "time": 300
+}

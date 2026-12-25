@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BLB",
+    "LBL",
+    "BLB"
+  ],
+  "key": {
+    "B": "minecraft:stone_bricks",
+    "L": "kinetika:element_lead"
+  },
+  "result": {
+    "id": "kinetika:lead_bricks",
+    "count": 5
+  }
+}

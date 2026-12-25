@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CQ",
+    "QC"
+  ],
+  "key": {
+    "C": "kinetika:ceramic_plate",
+    "Q": "minecraft:quartz"
+  },
+  "result": {
+    "id": "kinetika:lab_tiles",
+    "count": 8
+  }
+}

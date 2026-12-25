@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "NSN",
+    "LMP",
+    "NSN"
+  ],
+  "key": {
+    "N": "kinetika:neodymium_magnet",
+    "S": "kinetika:superconductor",
+    "L": "kinetika:laser_crystal",
+    "M": "kinetika:tungsten_casing",
+    "P": "kinetika:processor_chip"
+  },
+  "result": {
+    "id": "kinetika:particle_accelerator",
+    "count": 1
+  }
+}

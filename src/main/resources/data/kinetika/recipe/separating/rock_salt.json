@@ -1,0 +1,40 @@
+{
+  "type": "kinetika:separating",
+  "inputs": [
+    {
+      "ingredient": "kinetika:rock_salt",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:element_sodium",
+      "count": 1
+    },
+    {
+      "id": "kinetika:element_chlorine",
+      "count": 1
+    },
+    {
+      "id": "kinetika:element_potassium",
+      "count": 1,
+      "chance": 0.4
+    },
+    {
+      "id": "kinetika:element_magnesium",
+      "count": 1,
+      "chance": 0.3
+    },
+    {
+      "id": "kinetika:element_bromine",
+      "count": 1,
+      "chance": 0.2
+    },
+    {
+      "id": "kinetika:element_iodine",
+      "count": 1,
+      "chance": 0.08
+    }
+  ],
+  "time": 160
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " T ",
+    "G G",
+    " T "
+  ],
+  "key": {
+    "T": "kinetika:tin_nugget",
+    "G": "minecraft:glass"
+  },
+  "result": {
+    "id": "kinetika:element_capsule",
+    "count": 8
+  }
+}

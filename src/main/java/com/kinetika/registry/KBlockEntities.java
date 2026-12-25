@@ -1,5 +1,6 @@
 package com.kinetika.registry;
 
+import com.kinetika.chemistry.NuclearGeneratorEntity;
 import com.kinetika.Kinetika;
 import com.kinetika.block.PulseGeneratorEntity;
 import com.kinetika.fluid.RainCollectorEntity;
@@ -106,9 +107,12 @@ public final class KBlockEntities {
 	public static final BlockEntityType<LiftChuteEntity> LIFT_CHUTE = kinetic("lift_chute", LiftChuteEntity::new, KBlocks.LIFT_CHUTE);
 	public static final BlockEntityType<PulseGeneratorEntity> PULSE_GENERATOR = kinetic("pulse_generator", PulseGeneratorEntity::new, KBlocks.PULSE_GENERATOR);
 	public static final BlockEntityType<ProcessorEntity> PROCESSOR = kinetic("processor", ProcessorEntity::of, LATHE, POLISHER, COMPACTOR, SIFTER, MOLDING_PRESS, MECHANICAL_LOOM,
-		PAINTING_MACHINE, ASSEMBLER, DEEP_FRYER);
-	public static final BlockEntityType<FluidMixerEntity> WET_PROCESSOR = kinetic("wet_processor", FluidMixerEntity::of, CRYSTALLIZER, FERMENTER, BREWING_MACHINE);
+		PAINTING_MACHINE, ASSEMBLER, DEEP_FRYER, ELEMENT_SEPARATOR, AIR_SEPARATOR, PARTICLE_ACCELERATOR);
+	public static final BlockEntityType<FluidMixerEntity> WET_PROCESSOR = kinetic("wet_processor", FluidMixerEntity::of, CRYSTALLIZER, FERMENTER, BREWING_MACHINE, CHEMICAL_REACTOR, ELECTROLYZER);
 	public static final BlockEntityType<RainCollectorEntity> RAIN_COLLECTOR = register("rain_collector", RainCollectorEntity::new, KBlocks.RAIN_COLLECTOR);
+
+	public static final BlockEntityType<NuclearGeneratorEntity.Reactor> NUCLEAR_REACTOR = kinetic("nuclear_reactor", NuclearGeneratorEntity.Reactor::new, KBlocks.NUCLEAR_REACTOR);
+	public static final BlockEntityType<NuclearGeneratorEntity.Radioisotope> RADIOISOTOPE_GENERATOR = kinetic("radioisotope_generator", NuclearGeneratorEntity.Radioisotope::new, KBlocks.RADIOISOTOPE_GENERATOR);
 
 	private KBlockEntities() {
 	}
@@ -124,7 +128,7 @@ public final class KBlockEntities {
 	}
 
 	public static void init() {
-		FluidStorage.SIDED.registerForBlockEntities((be, side) -> ((FluidHolder) be).tank(), TANK, BASIN, STEAM_ENGINE, SPRINKLER, DIESEL_GENERATOR, FLUID_MIXER, WET_PROCESSOR, RAIN_COLLECTOR);
+		FluidStorage.SIDED.registerForBlockEntities((be, side) -> ((FluidHolder) be).tank(), TANK, BASIN, STEAM_ENGINE, SPRINKLER, DIESEL_GENERATOR, FLUID_MIXER, WET_PROCESSOR, RAIN_COLLECTOR, NUCLEAR_REACTOR);
 		FluidStorage.SIDED.registerForBlockEntity((be, side) -> be.storage(), REFINER);
 	}
 }

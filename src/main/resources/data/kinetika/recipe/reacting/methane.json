@@ -1,0 +1,20 @@
+{
+  "type": "kinetika:reacting",
+  "inputs": [
+    {
+      "ingredient": "kinetika:element_carbon",
+      "count": 1
+    },
+    {
+      "ingredient": "kinetika:element_hydrogen",
+      "count": 4
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:methane",
+      "count": 1
+    }
+  ],
+  "time": 120
+}

@@ -1,0 +1,35 @@
+{
+  "type": "kinetika:separating",
+  "inputs": [
+    {
+      "ingredient": "kinetika:monazite_ore",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:light_rare_earths",
+      "count": 2
+    },
+    {
+      "id": "kinetika:heavy_rare_earths",
+      "count": 1
+    },
+    {
+      "id": "kinetika:element_phosphorus",
+      "count": 1,
+      "chance": 0.6
+    },
+    {
+      "id": "kinetika:element_thorium",
+      "count": 1,
+      "chance": 0.4
+    },
+    {
+      "id": "kinetika:element_scandium",
+      "count": 1,
+      "chance": 0.1
+    }
+  ],
+  "time": 240
+}

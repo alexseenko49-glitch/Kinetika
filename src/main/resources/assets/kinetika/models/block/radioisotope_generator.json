@@ -1,0 +1,360 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "kinetika:block/tungsten_casing",
+    "radioisotope_generator_front": "kinetika:block/radioisotope_generator_front",
+    "radioisotope_generator_side": "kinetika:block/radioisotope_generator_side",
+    "tungsten_port": "kinetika:block/tungsten_port",
+    "radioisotope_generator_top": "kinetika:block/radioisotope_generator_top",
+    "tungsten_casing": "kinetika:block/tungsten_casing",
+    "aluminium_casing": "kinetika:block/aluminium_casing"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#radioisotope_generator_front",
+          "cullface": "north"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#radioisotope_generator_side",
+          "cullface": "south"
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#tungsten_port",
+          "cullface": "west"
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#tungsten_port",
+          "cullface": "east"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#radioisotope_generator_top",
+          "cullface": "up"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#tungsten_casing",
+          "cullface": "down"
+        }
+      }
+    },
+    {
+      "from": [
+        2.5,
+        16,
+        2
+      ],
+      "to": [
+        3.5,
+        19,
+        14
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            12.5,
+            0,
+            13.5,
+            3
+          ],
+          "texture": "#aluminium_casing"
+        },
+        "south": {
+          "uv": [
+            2.5,
+            0,
+            3.5,
+            3
+          ],
+          "texture": "#aluminium_casing"
+        },
+        "west": {
+          "uv": [
+            2,
+            0,
+            14,
+            3
+          ],
+          "texture": "#aluminium_casing"
+        },
+        "east": {
+          "uv": [
+            2,
+            0,
+            14,
+            3
+          ],
+          "texture": "#aluminium_casing"
+        },
+        "up": {
+          "uv": [
+            2.5,
+            2,
+            3.5,
+            14
+          ],
+          "texture": "#aluminium_casing"
+        },
+        "down": {
+          "uv": [
+            2.5,
+            2,
+            3.5,
+            14
+          ],
+          "texture": "#aluminium_casing"
+        }
+      }
+    },
+    {
+      "from": [
+        5.5,
+        16,
+        2
+      ],
+      "to": [
+        6.5,
+        19,
+        14
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            9.5,
+            0,
+            10.5,
+            3
+          ],
+          "texture": "#aluminium_casing"
+        },
+        "south": {
+          "uv": [
+            5.5,
+            0,
+            6.5,
+            3
+          ],
+          "texture": "#aluminium_casing"
+        },
+        "west": {
+          "uv": [
+            2,
+            0,
+            14,
+            3
+          ],
+          "texture": "#aluminium_casing"
+        },
+        "east": {
+          "uv": [
+            2,
+            0,
+            14,
+            3
+          ],
+          "texture": "#aluminium_casing"
+        },
+        "up": {
+          "uv": [
+            5.5,
+            2,
+            6.5,
+            14
+          ],
+          "texture": "#aluminium_casing"
+        },
+        "down": {
+          "uv": [
+            5.5,
+            2,
+            6.5,
+            14
+          ],
+          "texture": "#aluminium_casing"
+        }
+      }
+    },
+    {
+      "from": [
+        8.5,
+        16,
+        2
+      ],
+      "to": [
+        9.5,
+        19,
+        14
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            6.5,
+            0,
+            7.5,
+            3
+          ],
+          "texture": "#aluminium_casing"
+        },
+        "south": {
+          "uv": [
+            8.5,
+            0,
+            9.5,
+            3
+          ],
+          "texture": "#aluminium_casing"
+        },
+        "west": {
+          "uv": [
+            2,
+            0,
+            14,
+            3
+          ],
+          "texture": "#aluminium_casing"
+        },
+        "east": {
+          "uv": [
+            2,
+            0,
+            14,
+            3
+          ],
+          "texture": "#aluminium_casing"
+        },
+        "up": {
+          "uv": [
+            8.5,
+            2,
+            9.5,
+            14
+          ],
+          "texture": "#aluminium_casing"
+        },
+        "down": {
+          "uv": [
+            8.5,
+            2,
+            9.5,
+            14
+          ],
+          "texture": "#aluminium_casing"
+        }
+      }
+    },
+    {
+      "from": [
+        11.5,
+        16,
+        2
+      ],
+      "to": [
+        12.5,
+        19,
+        14
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            3.5,
+            0,
+            4.5,
+            3
+          ],
+          "texture": "#aluminium_casing"
+        },
+        "south": {
+          "uv": [
+            11.5,
+            0,
+            12.5,
+            3
+          ],
+          "texture": "#aluminium_casing"
+        },
+        "west": {
+          "uv": [
+            2,
+            0,
+            14,
+            3
+          ],
+          "texture": "#aluminium_casing"
+        },
+        "east": {
+          "uv": [
+            2,
+            0,
+            14,
+            3
+          ],
+          "texture": "#aluminium_casing"
+        },
+        "up": {
+          "uv": [
+            11.5,
+            2,
+            12.5,
+            14
+          ],
+          "texture": "#aluminium_casing"
+        },
+        "down": {
+          "uv": [
+            11.5,
+            2,
+            12.5,
+            14
+          ],
+          "texture": "#aluminium_casing"
+        }
+      }
+    }
+  ]
+}

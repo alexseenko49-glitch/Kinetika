@@ -1,0 +1,21 @@
+{
+  "type": "kinetika:separating",
+  "inputs": [
+    {
+      "ingredient": "minecraft:sand",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:element_silicon",
+      "count": 1,
+      "chance": 0.5
+    },
+    {
+      "id": "kinetika:element_oxygen",
+      "count": 1
+    }
+  ],
+  "time": 60
+}

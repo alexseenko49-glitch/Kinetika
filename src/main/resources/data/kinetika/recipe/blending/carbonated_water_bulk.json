@@ -1,0 +1,22 @@
+{
+  "type": "kinetika:blending",
+  "inputs": [
+    {
+      "ingredient": "minecraft:glass_bottle",
+      "count": 3
+    },
+    {
+      "ingredient": "kinetika:carbon_dioxide",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:carbonated_water",
+      "count": 3
+    }
+  ],
+  "time": 80,
+  "fluid": "minecraft:water",
+  "fluid_amount": 750
+}

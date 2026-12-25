@@ -1,0 +1,20 @@
+{
+  "type": "kinetika:reacting",
+  "inputs": [
+    {
+      "ingredient": "kinetika:element_gallium",
+      "count": 1
+    },
+    {
+      "ingredient": "kinetika:element_arsenic",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:semiconductor",
+      "count": 1
+    }
+  ],
+  "time": 200
+}

@@ -1,0 +1,24 @@
+{
+  "type": "kinetika:reacting",
+  "inputs": [
+    {
+      "ingredient": "kinetika:element_praseodymium",
+      "count": 1
+    },
+    {
+      "ingredient": "kinetika:element_zirconium",
+      "count": 1
+    },
+    {
+      "ingredient": "kinetika:element_silicon",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "minecraft:lime_dye",
+      "count": 16
+    }
+  ],
+  "time": 100
+}

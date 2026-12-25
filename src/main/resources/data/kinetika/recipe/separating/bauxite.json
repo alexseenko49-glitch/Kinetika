@@ -1,0 +1,35 @@
+{
+  "type": "kinetika:separating",
+  "inputs": [
+    {
+      "ingredient": "kinetika:bauxite",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:element_aluminium",
+      "count": 1
+    },
+    {
+      "id": "kinetika:element_oxygen",
+      "count": 1
+    },
+    {
+      "id": "kinetika:element_gallium",
+      "count": 1,
+      "chance": 0.08
+    },
+    {
+      "id": "kinetika:element_titanium",
+      "count": 1,
+      "chance": 0.1
+    },
+    {
+      "id": "kinetika:element_iron",
+      "count": 1,
+      "chance": 0.2
+    }
+  ],
+  "time": 100
+}

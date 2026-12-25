@@ -6,7 +6,8 @@
 	"environment": "*",
 	"entrypoints": {
 		"fabric-gametest": ["com.kinetika.gametest.KinetikaGameTests",
-      "com.kinetika.gametest.Version12Tests"],
+      "com.kinetika.gametest.Version12Tests",
+      "com.kinetika.gametest.ChemistryTests"],
 		"fabric-client-gametest": ["com.kinetika.gametest.KinetikaClientGameTest"]
 	},
 	"depends": { "kinetika": "*", "fabric-gametest-api-v1": "*" }

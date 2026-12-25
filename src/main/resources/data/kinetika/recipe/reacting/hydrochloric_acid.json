@@ -1,0 +1,20 @@
+{
+  "type": "kinetika:reacting",
+  "inputs": [
+    {
+      "ingredient": "kinetika:element_hydrogen",
+      "count": 1
+    },
+    {
+      "ingredient": "kinetika:element_chlorine",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:hydrochloric_acid",
+      "count": 1
+    }
+  ],
+  "time": 120
+}

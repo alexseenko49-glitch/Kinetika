@@ -1,0 +1,16 @@
+{
+  "type": "kinetika:separating",
+  "inputs": [
+    {
+      "ingredient": "minecraft:diamond",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:element_carbon",
+      "count": 8
+    }
+  ],
+  "time": 200
+}

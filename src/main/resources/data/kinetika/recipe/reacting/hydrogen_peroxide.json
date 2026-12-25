@@ -1,0 +1,20 @@
+{
+  "type": "kinetika:reacting",
+  "inputs": [
+    {
+      "ingredient": "kinetika:element_hydrogen",
+      "count": 2
+    },
+    {
+      "ingredient": "kinetika:element_oxygen",
+      "count": 2
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:hydrogen_peroxide",
+      "count": 1
+    }
+  ],
+  "time": 120
+}

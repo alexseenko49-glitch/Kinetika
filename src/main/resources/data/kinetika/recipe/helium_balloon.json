@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "RRR",
+    "RHR",
+    " S "
+  ],
+  "key": {
+    "R": "kinetika:rubber",
+    "H": "kinetika:element_helium",
+    "S": "minecraft:string"
+  },
+  "result": {
+    "id": "kinetika:helium_balloon",
+    "count": 3
+  }
+}

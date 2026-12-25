@@ -1,0 +1,20 @@
+{
+  "type": "kinetika:fusing",
+  "inputs": [
+    {
+      "ingredient": "kinetika:element_bismuth",
+      "count": 1
+    },
+    {
+      "ingredient": "kinetika:element_zinc",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:element_nihonium",
+      "count": 1
+    }
+  ],
+  "time": 408
+}

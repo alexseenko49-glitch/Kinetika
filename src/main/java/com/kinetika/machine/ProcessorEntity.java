@@ -32,7 +32,11 @@ public class ProcessorEntity extends InventoryMachineEntity {
 	private int duration;
 
 	public ProcessorEntity(MachineType machine, int inputs, BlockEntityType<?> type, BlockPos pos, BlockState state) {
-		super(type, pos, state, inputs, 4);
+		this(machine, inputs, 4, type, pos, state);
+	}
+
+	public ProcessorEntity(MachineType machine, int inputs, int outputs, BlockEntityType<?> type, BlockPos pos, BlockState state) {
+		super(type, pos, state, inputs, outputs);
 		this.machine = machine;
 	}
 
@@ -75,7 +79,7 @@ public class ProcessorEntity extends InventoryMachineEntity {
 	/** Any {@link ProcessorBlock}. */
 	public static ProcessorEntity of(BlockPos pos, BlockState state) {
 		ProcessorBlock block = (ProcessorBlock) state.getBlock();
-		return new ProcessorEntity(block.machine, block.inputs, KBlockEntities.PROCESSOR, pos, state);
+		return new ProcessorEntity(block.machine, block.inputs, block.outputs, KBlockEntities.PROCESSOR, pos, state);
 	}
 
 	protected MachineRecipe.Contents contents() {
@@ -153,18 +157,18 @@ public class ProcessorEntity extends InventoryMachineEntity {
 		return switch (machine) {
 			case ALLOYING, BAKING, FRYING -> ParticleTypes.SMOKE;
 			case COOKING, BREWING -> ParticleTypes.CLOUD;
-			case FREEZING -> ParticleTypes.SNOWFLAKE;
-			case CARBONATING, FERMENTING -> ParticleTypes.BUBBLE_POP;
-			case CRYSTALLIZING -> ParticleTypes.END_ROD;
-			case TURNING, ASSEMBLING -> ParticleTypes.ELECTRIC_SPARK;
+			case FREEZING, DISTILLING -> ParticleTypes.SNOWFLAKE;
+			case CARBONATING, FERMENTING, REACTING -> ParticleTypes.BUBBLE_POP;
+			case CRYSTALLIZING, FUSING -> ParticleTypes.END_ROD;
+			case TURNING, ASSEMBLING, ELECTROLYZING -> ParticleTypes.ELECTRIC_SPARK;
 			default -> null;
 		};
 	}
 
 	private SoundEvent workSound() {
 		return switch (machine) {
-			case BLENDING, CARBONATING, COOKING, FERMENTING, BREWING -> SoundEvents.BLOCK_BUBBLE_COLUMN_UPWARDS_AMBIENT;
-			case CRYSTALLIZING -> SoundEvents.BLOCK_AMETHYST_BLOCK_CHIME;
+			case BLENDING, CARBONATING, COOKING, FERMENTING, BREWING, REACTING, ELECTROLYZING -> SoundEvents.BLOCK_BUBBLE_COLUMN_UPWARDS_AMBIENT;
+			case CRYSTALLIZING, FUSING -> SoundEvents.BLOCK_AMETHYST_BLOCK_CHIME;
 			case WEAVING -> SoundEvents.UI_LOOM_TAKE_RESULT;
 			case SIFTING -> SoundEvents.BLOCK_SAND_HIT;
 			case PAINTING -> SoundEvents.ITEM_DYE_USE;

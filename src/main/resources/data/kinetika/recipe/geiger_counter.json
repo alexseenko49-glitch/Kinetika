@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " C ",
+    "TBT",
+    " P "
+  ],
+  "key": {
+    "C": "kinetika:element_capsule",
+    "T": "kinetika:aluminium_sheet",
+    "B": "kinetika:lithium_battery",
+    "P": "kinetika:circuit_board"
+  },
+  "result": {
+    "id": "kinetika:geiger_counter",
+    "count": 1
+  }
+}

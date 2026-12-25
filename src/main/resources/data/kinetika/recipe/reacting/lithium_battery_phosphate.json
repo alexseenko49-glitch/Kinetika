@@ -1,0 +1,28 @@
+{
+  "type": "kinetika:reacting",
+  "inputs": [
+    {
+      "ingredient": "kinetika:element_lithium",
+      "count": 1
+    },
+    {
+      "ingredient": "kinetika:element_iron",
+      "count": 1
+    },
+    {
+      "ingredient": "kinetika:element_phosphorus",
+      "count": 1
+    },
+    {
+      "ingredient": "kinetika:element_oxygen",
+      "count": 4
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:lithium_battery",
+      "count": 1
+    }
+  ],
+  "time": 160
+}

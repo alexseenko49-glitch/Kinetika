@@ -1,6 +1,7 @@
 package com.kinetika.registry;
 
 import com.kinetika.Kinetika;
+import com.kinetika.chemistry.*;
 import com.kinetika.item.BlueprintGuideItem;
 import com.kinetika.item.ClockworkDrillItem;
 import com.kinetika.item.ClockworkChainsawItem;
@@ -24,6 +25,9 @@ import net.minecraft.item.ToolMaterial;
 import net.minecraft.item.equipment.ArmorMaterial;
 import net.minecraft.item.equipment.EquipmentAssetKeys;
 import net.minecraft.item.equipment.EquipmentType;
+import net.minecraft.entity.LivingEntity;
+import net.minecraft.entity.player.PlayerEntity;
+import net.minecraft.sound.SoundEvent;
 import net.minecraft.sound.SoundEvents;
 import net.minecraft.item.Item;
 import net.minecraft.item.Items;
@@ -42,6 +46,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Map;
 import java.util.Optional;
+import java.util.function.Consumer;
 import java.util.function.Function;
 
 public final class KItems {
@@ -218,6 +223,56 @@ public final class KItems {
 	public static final Item SYRNIKI = food("syrniki", 7, 0.7f);
 	public static final Item CUPCAKE = food("cupcake", 6, 0.5f);
 
+	// ================================================================ version 1.3: chemistry
+	public static final int BEFORE_CHEMISTRY = ALL.size();
+	public static final Item ELEMENT_CAPSULE = register("element_capsule");
+	public static final Item SULFURIC_ACID = register("sulfuric_acid");
+	public static final Item HYDROCHLORIC_ACID = register("hydrochloric_acid");
+	public static final Item NITRIC_ACID = register("nitric_acid");
+	public static final Item SODIUM_HYDROXIDE = register("sodium_hydroxide");
+	public static final Item AMMONIA = register("ammonia");
+	public static final Item CARBON_DIOXIDE = register("carbon_dioxide");
+	public static final Item METHANE = register("methane");
+	public static final Item HYDROGEN_PEROXIDE = register("hydrogen_peroxide");
+	public static final Item TABLE_SALT = register("table_salt");
+	public static final Item BAKING_SODA = register("baking_soda");
+	public static final Item TITANIUM_INGOT = register("titanium_ingot");
+	public static final Item SUPERALLOY_INGOT = register("superalloy_ingot");
+	public static final Item CATALYST = register("catalyst");
+	public static final Item SEMICONDUCTOR = register("semiconductor");
+	public static final Item NEODYMIUM_MAGNET = register("neodymium_magnet");
+	public static final Item LITHIUM_BATTERY = register("lithium_battery");
+	public static final Item SUPERCONDUCTOR = register("superconductor");
+	public static final Item LASER_CRYSTAL = register("laser_crystal");
+	public static final Item THERMOELEMENT = register("thermoelement");
+	public static final Item LEAD_BOX = register("lead_box", Item::new, new Item.Settings().maxCount(1));
+	public static final Item LIGHT_RARE_EARTHS = register("light_rare_earths");
+	public static final Item HEAVY_RARE_EARTHS = register("heavy_rare_earths");
+	public static final Item FUEL_ROD = register("fuel_rod", RadioactiveItem::new, new Item.Settings().maxCount(16));
+	public static final Item DEPLETED_FUEL_ROD = register("depleted_fuel_rod", RadioactiveItem::new, new Item.Settings().maxCount(16));
+	public static final Item RADIOISOTOPE_BATTERY = register("radioisotope_battery", RadioactiveItem::new, new Item.Settings().maxCount(16));
+	public static final Item FERTILIZER = register("fertilizer", FertilizerItem::new, new Item.Settings());
+	public static final Item SOAP = supplies("soap", SoundEvents.ENTITY_GENERIC_SPLASH, LivingEntity::clearStatusEffects);
+	public static final Item MEDICINE = supplies("medicine", SoundEvents.ENTITY_PLAYER_LEVELUP, player -> {
+		player.heal(10);
+		for (var harm : List.of(StatusEffects.POISON, StatusEffects.WITHER, StatusEffects.WEAKNESS, StatusEffects.HUNGER, StatusEffects.NAUSEA, StatusEffects.SLOWNESS)) {
+			player.removeStatusEffect(harm);
+		}
+	});
+	public static final Item GLOW_STICK = supplies("glow_stick", SoundEvents.BLOCK_GLASS_BREAK, player -> player.addStatusEffect(effect(StatusEffects.NIGHT_VISION, 300, 0)));
+	public static final Item HELIUM_BALLOON = supplies("helium_balloon", SoundEvents.ENTITY_PUFFER_FISH_BLOW_UP, player -> {
+		player.addStatusEffect(effect(StatusEffects.LEVITATION, 5, 2));
+		player.addStatusEffect(effect(StatusEffects.SLOW_FALLING, 60, 0));
+	});
+	public static final Item GEIGER_COUNTER = register("geiger_counter", GeigerCounterItem::new, new Item.Settings().maxCount(1));
+	/** All 118, by atomic number. */
+	public static final List<Item> ELEMENTS = Element.ALL.stream()
+		.map(e -> register(e.itemName(), e.radioactive() ? RadioactiveItem::new : Item::new, new Item.Settings().rarity(e.number() > 94 ? Rarity.EPIC : e.radioactive() ? Rarity.UNCOMMON : Rarity.COMMON))).toList();
+
+	private static Item supplies(String name, SoundEvent sound, Consumer<PlayerEntity> effect) {
+		return register(name, s -> new SuppliesItem(s, sound, effect), new Item.Settings().maxCount(16));
+	}
+
 	private KItems() {
 	}
 
@@ -265,6 +320,7 @@ public final class KItems {
 			builder.add(COAL_DUST, 1600);
 			builder.add(KBlocks.COAL_DUST_BLOCK, 16000);
 			builder.add(BIOMASS, 2400);
+			builder.add(METHANE, 3200);
 		});
 	}
 }

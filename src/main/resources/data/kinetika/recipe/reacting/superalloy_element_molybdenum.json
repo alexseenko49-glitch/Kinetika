@@ -1,0 +1,28 @@
+{
+  "type": "kinetika:reacting",
+  "inputs": [
+    {
+      "ingredient": "kinetika:element_nickel",
+      "count": 4
+    },
+    {
+      "ingredient": "kinetika:element_cobalt",
+      "count": 1
+    },
+    {
+      "ingredient": "kinetika:element_chromium",
+      "count": 1
+    },
+    {
+      "ingredient": "kinetika:element_molybdenum",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:superalloy_ingot",
+      "count": 4
+    }
+  ],
+  "time": 240
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "GNG",
+    "NEN",
+    "GNG"
+  ],
+  "key": {
+    "G": "minecraft:glass",
+    "N": "kinetika:aluminium_nugget",
+    "E": "kinetika:element_krypton"
+  },
+  "result": {
+    "id": "kinetika:krypton_lamp",
+    "count": 8
+  }
+}

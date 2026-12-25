@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CGC",
+    "HMH",
+    "PPP"
+  ],
+  "key": {
+    "C": "kinetika:element_capsule",
+    "G": "minecraft:glass",
+    "H": "kinetika:heating_element",
+    "M": "kinetika:aluminium_casing",
+    "P": "kinetika:ceramic_plate"
+  },
+  "result": {
+    "id": "kinetika:chemical_reactor",
+    "count": 1
+  }
+}

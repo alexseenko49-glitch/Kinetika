@@ -1,0 +1,34 @@
+{
+  "type": "kinetika:separating",
+  "inputs": [
+    {
+      "ingredient": "minecraft:emerald",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:element_beryllium",
+      "count": 1
+    },
+    {
+      "id": "kinetika:element_aluminium",
+      "count": 1
+    },
+    {
+      "id": "kinetika:element_silicon",
+      "count": 2
+    },
+    {
+      "id": "kinetika:element_chromium",
+      "count": 1,
+      "chance": 0.5
+    },
+    {
+      "id": "kinetika:element_vanadium",
+      "count": 1,
+      "chance": 0.2
+    }
+  ],
+  "time": 200
+}

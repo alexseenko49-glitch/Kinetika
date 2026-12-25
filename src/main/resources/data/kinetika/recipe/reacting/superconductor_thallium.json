@@ -1,0 +1,32 @@
+{
+  "type": "kinetika:reacting",
+  "inputs": [
+    {
+      "ingredient": "kinetika:element_thallium",
+      "count": 2
+    },
+    {
+      "ingredient": "kinetika:element_barium",
+      "count": 2
+    },
+    {
+      "ingredient": "kinetika:element_calcium",
+      "count": 2
+    },
+    {
+      "ingredient": "kinetika:element_copper",
+      "count": 3
+    },
+    {
+      "ingredient": "kinetika:element_oxygen",
+      "count": 10
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:superconductor",
+      "count": 3
+    }
+  ],
+  "time": 300
+}

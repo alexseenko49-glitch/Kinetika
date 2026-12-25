@@ -1,0 +1,20 @@
+{
+  "type": "kinetika:fusing",
+  "inputs": [
+    {
+      "ingredient": "kinetika:element_berkelium",
+      "count": 1
+    },
+    {
+      "ingredient": "kinetika:element_calcium",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:element_tennessine",
+      "count": 1
+    }
+  ],
+  "time": 424
+}

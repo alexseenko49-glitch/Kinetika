@@ -1,0 +1,20 @@
+{
+  "type": "kinetika:fusing",
+  "inputs": [
+    {
+      "ingredient": "kinetika:element_molybdenum",
+      "count": 1
+    },
+    {
+      "ingredient": "kinetika:element_hydrogen",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:element_technetium",
+      "count": 1
+    }
+  ],
+  "time": 200
+}

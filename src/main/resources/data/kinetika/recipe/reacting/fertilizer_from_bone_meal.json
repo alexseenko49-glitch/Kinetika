@@ -1,0 +1,24 @@
+{
+  "type": "kinetika:reacting",
+  "inputs": [
+    {
+      "ingredient": "kinetika:nitric_acid",
+      "count": 1
+    },
+    {
+      "ingredient": "minecraft:bone_meal",
+      "count": 4
+    },
+    {
+      "ingredient": "kinetika:element_potassium",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:fertilizer",
+      "count": 6
+    }
+  ],
+  "time": 120
+}

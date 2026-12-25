@@ -1,0 +1,20 @@
+{
+  "type": "kinetika:reacting",
+  "inputs": [
+    {
+      "ingredient": "minecraft:raw_iron",
+      "count": 4
+    },
+    {
+      "ingredient": "kinetika:sulfuric_acid",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:crushed_iron",
+      "count": 12
+    }
+  ],
+  "time": 160
+}

@@ -1,0 +1,20 @@
+{
+  "type": "kinetika:reacting",
+  "inputs": [
+    {
+      "ingredient": "kinetika:element_antimony",
+      "count": 2
+    },
+    {
+      "ingredient": "kinetika:element_tellurium",
+      "count": 3
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:thermoelement",
+      "count": 2
+    }
+  ],
+  "time": 160
+}

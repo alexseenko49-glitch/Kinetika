@@ -1,0 +1,20 @@
+{
+  "type": "kinetika:fusing",
+  "inputs": [
+    {
+      "ingredient": "kinetika:element_bismuth",
+      "count": 1
+    },
+    {
+      "ingredient": "kinetika:element_nickel",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:element_roentgenium",
+      "count": 1
+    }
+  ],
+  "time": 400
+}

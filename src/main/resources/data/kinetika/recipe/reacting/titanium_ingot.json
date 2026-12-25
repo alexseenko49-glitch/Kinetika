@@ -1,0 +1,24 @@
+{
+  "type": "kinetika:reacting",
+  "inputs": [
+    {
+      "ingredient": "kinetika:element_titanium",
+      "count": 6
+    },
+    {
+      "ingredient": "kinetika:element_aluminium",
+      "count": 1
+    },
+    {
+      "ingredient": "kinetika:element_vanadium",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:titanium_ingot",
+      "count": 6
+    }
+  ],
+  "time": 200
+}

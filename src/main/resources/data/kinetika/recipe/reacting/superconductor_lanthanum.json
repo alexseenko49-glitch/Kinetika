@@ -1,0 +1,28 @@
+{
+  "type": "kinetika:reacting",
+  "inputs": [
+    {
+      "ingredient": "kinetika:element_lanthanum",
+      "count": 2
+    },
+    {
+      "ingredient": "kinetika:element_strontium",
+      "count": 1
+    },
+    {
+      "ingredient": "kinetika:element_copper",
+      "count": 1
+    },
+    {
+      "ingredient": "kinetika:element_oxygen",
+      "count": 4
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:superconductor",
+      "count": 1
+    }
+  ],
+  "time": 300
+}

@@ -1,0 +1,51 @@
+{
+  "type": "kinetika:separating",
+  "inputs": [
+    {
+      "ingredient": "kinetika:titanium_ore",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:element_titanium",
+      "count": 2
+    },
+    {
+      "id": "kinetika:element_iron",
+      "count": 1,
+      "chance": 0.6
+    },
+    {
+      "id": "kinetika:element_zirconium",
+      "count": 1,
+      "chance": 0.35
+    },
+    {
+      "id": "kinetika:element_vanadium",
+      "count": 1,
+      "chance": 0.3
+    },
+    {
+      "id": "kinetika:element_niobium",
+      "count": 1,
+      "chance": 0.2
+    },
+    {
+      "id": "kinetika:element_tantalum",
+      "count": 1,
+      "chance": 0.15
+    },
+    {
+      "id": "kinetika:element_scandium",
+      "count": 1,
+      "chance": 0.12
+    },
+    {
+      "id": "kinetika:element_hafnium",
+      "count": 1,
+      "chance": 0.08
+    }
+  ],
+  "time": 240
+}

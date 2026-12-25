@@ -10,6 +10,7 @@ import blocks_machines
 import blocks_parts
 import blocks_v11
 import blocks_v12
+import chem_v13
 import decor_v11
 import icon
 import items
@@ -29,7 +30,7 @@ def main():
     os.makedirs(block, exist_ok=True)
     os.makedirs(item, exist_ok=True)
     n = 0
-    for mod in (blocks_base, blocks_parts, blocks_machines, blocks_v11, decor_v11, machines_v12, blocks_v12):
+    for mod in (blocks_base, blocks_parts, blocks_machines, blocks_v11, decor_v11, machines_v12, blocks_v12, chem_v13):
         for name, draw in mod.B.items():
             draw().img().save(os.path.join(block, name + '.png'), optimize=True)
             n += 1
@@ -41,6 +42,9 @@ def main():
         for name, draw in mod.B.items():
             draw().img().save(os.path.join(item, name + '.png'), optimize=True)
             n += 1
+    for name, draw in chem_v13.ITEMS.items():
+        draw().img().save(os.path.join(item, name + '.png'), optimize=True)
+        n += 1
     for name, draw in items_v12.ARMOUR.items():
         path = os.path.join(ASSETS, 'textures/entity/equipment', name + '.png')
         os.makedirs(os.path.dirname(path), exist_ok=True)

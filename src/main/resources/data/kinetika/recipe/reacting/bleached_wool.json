@@ -1,0 +1,20 @@
+{
+  "type": "kinetika:reacting",
+  "inputs": [
+    {
+      "ingredient": "kinetika:hydrogen_peroxide",
+      "count": 1
+    },
+    {
+      "ingredient": "#minecraft:wool",
+      "count": 16
+    }
+  ],
+  "outputs": [
+    {
+      "id": "minecraft:white_wool",
+      "count": 16
+    }
+  ],
+  "time": 100
+}

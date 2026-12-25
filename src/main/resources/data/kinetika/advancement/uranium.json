@@ -1,0 +1,27 @@
+{
+  "parent": "kinetika:separator",
+  "display": {
+    "icon": {
+      "id": "kinetika:element_uranium"
+    },
+    "title": {
+      "translate": "advancements.kinetika.uranium.title"
+    },
+    "description": {
+      "translate": "advancements.kinetika.uranium.description"
+    },
+    "frame": "goal"
+  },
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_uranium"
+          }
+        ]
+      }
+    }
+  }
+}

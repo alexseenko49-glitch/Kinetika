@@ -1,0 +1,20 @@
+{
+  "type": "kinetika:fusing",
+  "inputs": [
+    {
+      "ingredient": "kinetika:element_uranium",
+      "count": 1
+    },
+    {
+      "ingredient": "kinetika:element_nitrogen",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:element_einsteinium",
+      "count": 1
+    }
+  ],
+  "time": 352
+}

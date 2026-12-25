@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "facing=north,lit=false": {
+      "model": "kinetika:block/particle_accelerator"
+    },
+    "facing=north,lit=true": {
+      "model": "kinetika:block/particle_accelerator_on"
+    },
+    "facing=east,lit=false": {
+      "model": "kinetika:block/particle_accelerator",
+      "y": 90
+    },
+    "facing=east,lit=true": {
+      "model": "kinetika:block/particle_accelerator_on",
+      "y": 90
+    },
+    "facing=south,lit=false": {
+      "model": "kinetika:block/particle_accelerator",
+      "y": 180
+    },
+    "facing=south,lit=true": {
+      "model": "kinetika:block/particle_accelerator_on",
+      "y": 180
+    },
+    "facing=west,lit=false": {
+      "model": "kinetika:block/particle_accelerator",
+      "y": 270
+    },
+    "facing=west,lit=true": {
+      "model": "kinetika:block/particle_accelerator_on",
+      "y": 270
+    }
+  }
+}

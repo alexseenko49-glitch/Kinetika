@@ -1,0 +1,20 @@
+{
+  "type": "kinetika:reacting",
+  "inputs": [
+    {
+      "ingredient": "kinetika:element_carbon",
+      "count": 2
+    },
+    {
+      "ingredient": "kinetika:element_oxygen",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "minecraft:black_dye",
+      "count": 4
+    }
+  ],
+  "time": 100
+}

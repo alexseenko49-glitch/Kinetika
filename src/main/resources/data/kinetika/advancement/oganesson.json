@@ -1,0 +1,27 @@
+{
+  "parent": "kinetika:accelerator",
+  "display": {
+    "icon": {
+      "id": "kinetika:element_oganesson"
+    },
+    "title": {
+      "translate": "advancements.kinetika.oganesson.title"
+    },
+    "description": {
+      "translate": "advancements.kinetika.oganesson.description"
+    },
+    "frame": "challenge"
+  },
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kinetika:element_oganesson"
+          }
+        ]
+      }
+    }
+  }
+}

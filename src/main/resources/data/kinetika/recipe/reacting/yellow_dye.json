@@ -1,0 +1,20 @@
+{
+  "type": "kinetika:reacting",
+  "inputs": [
+    {
+      "ingredient": "kinetika:element_cadmium",
+      "count": 1
+    },
+    {
+      "ingredient": "kinetika:element_sulfur",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "minecraft:yellow_dye",
+      "count": 12
+    }
+  ],
+  "time": 100
+}

@@ -1,0 +1,41 @@
+{
+  "type": "kinetika:separating",
+  "inputs": [
+    {
+      "ingredient": "kinetika:cinnabar_ore",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:element_mercury",
+      "count": 2
+    },
+    {
+      "id": "kinetika:element_sulfur",
+      "count": 1,
+      "chance": 0.6
+    },
+    {
+      "id": "kinetika:element_antimony",
+      "count": 1,
+      "chance": 0.35
+    },
+    {
+      "id": "kinetika:element_bismuth",
+      "count": 1,
+      "chance": 0.3
+    },
+    {
+      "id": "kinetika:element_arsenic",
+      "count": 1,
+      "chance": 0.3
+    },
+    {
+      "id": "kinetika:element_thallium",
+      "count": 1,
+      "chance": 0.12
+    }
+  ],
+  "time": 200
+}

@@ -1,0 +1,20 @@
+{
+  "type": "kinetika:reacting",
+  "inputs": [
+    {
+      "ingredient": "kinetika:element_thorium",
+      "count": 4
+    },
+    {
+      "ingredient": "kinetika:element_zirconium",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:fuel_rod",
+      "count": 1
+    }
+  ],
+  "time": 300
+}

@@ -1,0 +1,20 @@
+{
+  "type": "kinetika:reacting",
+  "inputs": [
+    {
+      "ingredient": "kinetika:element_niobium",
+      "count": 3
+    },
+    {
+      "ingredient": "kinetika:element_tin",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:superconductor",
+      "count": 1
+    }
+  ],
+  "time": 300
+}

@@ -1,0 +1,22 @@
+{
+  "type": "kinetika:reacting",
+  "inputs": [
+    {
+      "ingredient": "kinetika:bauxite",
+      "count": 4
+    },
+    {
+      "ingredient": "kinetika:sodium_hydroxide",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:alumina",
+      "count": 10
+    }
+  ],
+  "time": 160,
+  "fluid": "minecraft:water",
+  "fluid_amount": 250
+}

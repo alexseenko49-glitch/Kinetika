@@ -1,0 +1,20 @@
+{
+  "type": "kinetika:fusing",
+  "inputs": [
+    {
+      "ingredient": "kinetika:element_gold",
+      "count": 1
+    },
+    {
+      "ingredient": "kinetika:element_oxygen",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:element_francium",
+      "count": 1
+    }
+  ],
+  "time": 304
+}

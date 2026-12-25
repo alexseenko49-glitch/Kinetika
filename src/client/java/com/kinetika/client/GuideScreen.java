@@ -50,7 +50,8 @@ public class GuideScreen extends Screen {
 		Map.entry("sawing", "mechanical_saw"), Map.entry("centrifuging", "centrifuge"), Map.entry("washing", "mechanical_fan"), Map.entry("rolling", "rolling_mill"),
 		Map.entry("alloying", "alloy_smelter"), Map.entry("blending", "fluid_mixer"), Map.entry("carbonating", "carbonator"), Map.entry("baking", "industrial_oven"),
 		Map.entry("cooking", "candy_cooker"), Map.entry("freezing", "freezer"),
-		Map.entry("turning", "lathe"), Map.entry("polishing", "polisher"), Map.entry("compacting", "compactor"), Map.entry("sifting", "sifter"), Map.entry("crystallizing", "crystallizer"), Map.entry("molding", "molding_press"), Map.entry("weaving", "mechanical_loom"), Map.entry("painting", "painting_machine"), Map.entry("assembling", "assembler"), Map.entry("fermenting", "fermenter"), Map.entry("brewing", "brewing_machine"), Map.entry("frying", "deep_fryer"));
+		Map.entry("turning", "lathe"), Map.entry("polishing", "polisher"), Map.entry("compacting", "compactor"), Map.entry("sifting", "sifter"), Map.entry("crystallizing", "crystallizer"), Map.entry("molding", "molding_press"), Map.entry("weaving", "mechanical_loom"), Map.entry("painting", "painting_machine"), Map.entry("assembling", "assembler"), Map.entry("fermenting", "fermenter"), Map.entry("brewing", "brewing_machine"), Map.entry("frying", "deep_fryer"),
+		Map.entry("reacting", "chemical_reactor"), Map.entry("electrolyzing", "electrolyzer"), Map.entry("separating", "element_separator"), Map.entry("distilling", "air_separator"), Map.entry("fusing", "particle_accelerator"));
 
 	/** What was open last; the guide opens there again. */
 	private record Place(int chapter, String entry) {
@@ -494,9 +495,11 @@ public class GuideScreen extends Screen {
 			arrow(g, out + 20, cy + 8);
 			out += 34;
 		}
+		int line = chances ? CELL + 11 : CELL, base = cy;
 		for (int i = 0; i < outputs.size(); i++) {
 			JsonArray o = outputs.get(i).getAsJsonArray();
-			int ox = out + i * (chances ? 24 : CELL);
+			int ox = out + i % 4 * (chances ? 24 : CELL);
+			cy = base + i / 4 * line;
 			icon(g, o.get(0).getAsString(), o.get(1).getAsInt(), ox, cy, true);
 			if (o.get(2).getAsFloat() < 1) {
 				g.drawText(textRenderer, Text.translatable("guide.kinetika.chance", Math.round(o.get(2).getAsFloat() * 100)), ox, cy + 19, SOFT, false);

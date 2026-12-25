@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "kinetika:item/heavy_rare_earths"
+  }
+}

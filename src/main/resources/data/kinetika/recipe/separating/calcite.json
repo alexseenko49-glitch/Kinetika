@@ -1,0 +1,24 @@
+{
+  "type": "kinetika:separating",
+  "inputs": [
+    {
+      "ingredient": "minecraft:calcite",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:element_calcium",
+      "count": 1
+    },
+    {
+      "id": "kinetika:element_carbon",
+      "count": 1
+    },
+    {
+      "id": "kinetika:element_oxygen",
+      "count": 3
+    }
+  ],
+  "time": 80
+}

@@ -1,0 +1,20 @@
+{
+  "type": "kinetika:reacting",
+  "inputs": [
+    {
+      "ingredient": "kinetika:element_sodium",
+      "count": 1
+    },
+    {
+      "ingredient": "kinetika:element_chlorine",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:table_salt",
+      "count": 2
+    }
+  ],
+  "time": 120
+}

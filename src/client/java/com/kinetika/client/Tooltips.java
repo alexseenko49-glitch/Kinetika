@@ -1,5 +1,6 @@
 package com.kinetika.client;
 
+import com.kinetika.chemistry.Element;
 import com.kinetika.Kinetika;
 import com.kinetika.kinetic.KineticBlock;
 import com.kinetika.kinetic.KineticBlockEntity;
@@ -21,12 +22,28 @@ public final class Tooltips {
 	private Tooltips() {
 	}
 
+	public static Text category(Element e) {
+		return Text.translatable("chemistry.kinetika.category." + e.category());
+	}
+
+	private static void describe(Element e, List<Text> lines) {
+		lines.add(1, Text.literal(e.number() + " · " + e.symbol() + " · " + e.mass()).withColor(e.color()));
+		lines.add(2, category(e).copy().append(", ").append(Text.translatable("chemistry.kinetika.state." + e.state())).formatted(Formatting.GRAY));
+		if (e.radioactive()) {
+			lines.add(3, Text.translatable("chemistry.kinetika.radioactive").formatted(Formatting.GREEN));
+		}
+	}
+
 	public static void append(ItemStack stack, Item.TooltipContext context, TooltipType type, List<Text> lines) {
 		Identifier id = Registries.ITEM.getId(stack.getItem());
 		if (!id.getNamespace().equals(Kinetika.MOD_ID)) {
 			return;
 		}
 		String key = "tooltip.kinetika." + id.getPath();
+		if (id.getPath().startsWith("element_")) {
+			Element.ALL.stream().filter(e -> e.itemName().equals(id.getPath())).findFirst().ifPresent(e -> describe(e, lines));
+			return;
+		}
 		KineticBlock kinetic = stack.getItem() instanceof BlockItem item && item.getBlock() instanceof KineticBlock block ? block : null;
 		boolean stats = kinetic != null && (kinetic.stressImpact > 0 || kinetic.capacityPerRpm > 0);
 		if (!I18n.hasTranslation(key) && !stats) {

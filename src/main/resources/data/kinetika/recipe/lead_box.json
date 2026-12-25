@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "LLL",
+    "LCL",
+    "LLL"
+  ],
+  "key": {
+    "L": "kinetika:element_lead",
+    "C": "minecraft:chest"
+  },
+  "result": {
+    "id": "kinetika:lead_box",
+    "count": 1
+  }
+}

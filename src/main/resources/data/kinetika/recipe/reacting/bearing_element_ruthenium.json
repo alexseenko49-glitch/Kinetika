@@ -1,0 +1,20 @@
+{
+  "type": "kinetika:reacting",
+  "inputs": [
+    {
+      "ingredient": "kinetika:steel_ingot",
+      "count": 2
+    },
+    {
+      "ingredient": "kinetika:element_ruthenium",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:bearing",
+      "count": 8
+    }
+  ],
+  "time": 160
+}

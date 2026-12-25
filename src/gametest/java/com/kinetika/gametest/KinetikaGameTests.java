@@ -109,10 +109,10 @@ public class KinetikaGameTests {
 
 	@GameTest
 	public void registryCounts(TestContext t) {
-		t.assertTrue(KBlocks.ALL.size() == 388, "388 blocks, got " + KBlocks.ALL.size());
-		t.assertTrue(KItems.ALL.size() == 142, "142 items with tools, got " + KItems.ALL.size());
+		t.assertTrue(KBlocks.ALL.size() == 416, "416 blocks, got " + KBlocks.ALL.size());
+		t.assertTrue(KItems.ALL.size() == 292, "292 items with tools, got " + KItems.ALL.size());
 		long recipes = t.getWorld().getRecipeManager().values().stream().filter(e -> e.id().getValue().getNamespace().equals("kinetika")).count();
-		t.assertTrue(recipes == 923, "all recipes load, got " + recipes);
+		t.assertTrue(recipes == 1151, "all recipes load, got " + recipes);
 		for (MachineType type : MachineType.values()) {
 			t.assertTrue(t.getWorld().getRecipeManager().values().stream().map(e -> (Recipe<?>) e.value())
 				.anyMatch(r -> r instanceof MachineRecipe m && m.machine() == type), "recipes for " + type);

@@ -1,0 +1,20 @@
+{
+  "type": "kinetika:separating",
+  "inputs": [
+    {
+      "ingredient": "minecraft:quartz",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:element_silicon",
+      "count": 1
+    },
+    {
+      "id": "kinetika:element_oxygen",
+      "count": 2
+    }
+  ],
+  "time": 80
+}

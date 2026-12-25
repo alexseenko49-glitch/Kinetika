@@ -419,7 +419,14 @@ b("bronze_catwalk_double", BLOCKS["bronze_catwalk"][0] + BLOCKS["bronze_catwalk_
 MACHINES12 = {n: metal for metal, names in {
     "steel": "lathe molding_press deep_fryer cobble_generator shearing_machine", "aluminium": "polisher crystallizer painting_machine milking_machine healing_station",
     "tungsten": "compactor assembler xp_collector lightning_dynamo", "bronze": "sifter mechanical_loom fermenter animal_feeder music_box spring_accumulator", "copper": "brewing_machine biofuel_generator"}.items() for n in names.split()}
+MACHINES12 |= {"chemical_reactor": "aluminium", "electrolyzer": "copper", "element_separator": "steel", "air_separator": "aluminium", "particle_accelerator": "tungsten",
+               "nuclear_reactor": "tungsten", "radioisotope_generator": "tungsten"}
 EXTRA12 = {
+    "chemical_reactor": _top((3, 16, 3), (7, 20, 7), "industrial_glass_lime") + _top((9, 16, 9), (13, 22, 13), "industrial_glass_light_blue") + _top((9, 16, 3), (12, 18, 6), "copper_casing"),
+    "electrolyzer": _top((4, 16, 6), (6, 21, 10), "copper_casing") + _top((10, 16, 6), (12, 21, 10), "steel_casing"),
+    "air_separator": _top((5, 16, 5), (11, 24, 11), "aluminium_casing") + _top((4, 19, 4), (12, 20, 12), "steel_casing"),
+    "element_separator": _top((4, 16, 4), (12, 18, 12), "steel_casing"), "nuclear_reactor": [e for x in (4, 10) for z in (4, 10) for e in _top((x, 16, z), (x + 2, 20, z + 2), "steel_casing")],
+    "particle_accelerator": frame_walls("tungsten_casing", 16, 18, 3), "radioisotope_generator": [e for x in (2, 5, 8, 11) for e in _top((x + 0.5, 16, 2), (x + 1.5, 19, 14), "aluminium_casing")],
     "deep_fryer": frame_walls("steel_casing", 16, 17.5, 2), "crystallizer": _top((4, 16, 4), (12, 20, 12), "crystallizer_side") + _top((3, 20, 3), (13, 21.5, 13), "aluminium_casing"),
     "brewing_machine": _top((5, 16, 5), (11, 20, 11), "copper_casing") + _top((6.5, 20, 6.5), (9.5, 21.5, 9.5), "bronze_casing"), "fermenter": _top((6, 16, 6), (10, 18, 10), "bronze_casing"),
     "biofuel_generator": _top((11, 16, 11), (14, 22, 14), "copper_casing"), "lightning_dynamo": _top((5, 16, 5), (11, 17, 11), "copper_casing"), "music_box": _top((1, 16, 13.5), (15, 24, 15), "music_box_side"),
@@ -482,6 +489,7 @@ for n in ("cable_spool", "pipe_bundle", "copper_pipe_bundle"):
     b(n, cube(side=n + "_side", up=n + "_end", down=n + "_end"), n + "_side")
 b("pallet", [box((0, 3.5, 0), (16, 5, 16), {"up": "pallet_top", "down": "pallet_top", "*": "pallet_side"}, uv={"up": [0, 0, 16, 16], "down": [0, 0, 16, 16]}),
              *[box((x, 0, 0), (x + 3, 3.5, 16), "pallet_side") for x in (0, 6.5, 13)]], "pallet_side")
+b("periodic_table", [box((0, 0, 14), (16, 16, 16), {"north": "periodic_table", "*": "wooden_casing"}, uv={"north": [0, 0, 16, 16]})], "wooden_casing")
 for n, back in (("server_rack", "steel_casing"), ("monitor_wall", "steel_casing"), ("switchboard", "steel_casing"), ("tool_shelf", "wooden_casing")):
     b(n, cube(side=back, north=n + "_front"), back)
 b("radiator", cube(side="radiator_side", north="radiator_front", south="radiator_front"), "radiator_side")
@@ -492,7 +500,9 @@ for m in ("aluminium",):
 import content11
 COLORS = list(content11.COLORS)
 CUBES12 = ("tungsten_ore deepslate_tungsten_ore raw_tungsten_block tungsten_block aluminium_block bauxite polished_bauxite bauxite_bricks aluminium_plating tungsten_plating aluminium_casing tungsten_casing "
-           "aluminium_grate exhaust_vent chimney_bricks tungsten_lamp red_hazard_block reinforced_glass rubber_block plastic_block silicon_block metro_tiles chocolate_block").split()
+           "aluminium_grate exhaust_vent chimney_bricks tungsten_lamp red_hazard_block reinforced_glass rubber_block plastic_block silicon_block metro_tiles chocolate_block "
+           "rock_salt sulfur_ore fluorite_ore sphalerite_ore cinnabar_ore titanium_ore pegmatite_ore monazite_ore platinum_ore uranium_ore "
+           "helium_lamp neon_gas_lamp argon_lamp krypton_lamp xenon_lamp titanium_block titanium_plating lead_bricks lead_glass lab_tiles").split()
 CUBES12 += [f"{f}_{c}" for f in ("colored_bricks", "corrugated_metal", "neon_lamp", "industrial_glass") for c in COLORS]
 for n in CUBES12:
     b(n, cube(all=n), n)
@@ -504,7 +514,7 @@ PARTS["borer_head"] = ([box((0, 14.5, 0), (16, 15, 16), {"up": "borer_head", "do
                        + [box((7.2, 14.8, 1 + 4 * i), (8.8, 16.6, 2.6 + 4 * i), "drill_bit", ("y", 45 * j)) for j in range(4) for i in (0, 3)], "tungsten_block")
 FACE_BLOCKS12 = ["universal_gearbox", "quad_overdrive", "quad_reducer", "tunnel_borer", "fast_extractor", "bronze_mechanical_pump"]
 AXIS_BLOCKS12 = ["glass_encased_shaft", "wooden_encased_shaft", "steel_barrel", "cable_spool", "pipe_bundle", "copper_pipe_bundle"]
-HORIZONTAL12 = ["treadmill", "elevator", "launch_pad", "lift_chute", "steel_vault", "wooden_crate", "server_rack", "monitor_wall", "switchboard", "tool_shelf", "radiator"]
+HORIZONTAL12 = ["treadmill", "elevator", "launch_pad", "lift_chute", "steel_vault", "wooden_crate", "server_rack", "monitor_wall", "switchboard", "tool_shelf", "radiator", "periodic_table"]
 
 
 def lantern(y, metal="bronze"):
@@ -660,7 +670,7 @@ def generate(items):
         write(ASSETS / f"items/{name}.json", {"model": {"type": "minecraft:model", "model": k("item/" + name)}})
 
 
-FLAT_ICONS = {"aluminium_bars": "block/aluminium_bars", "bronze_ladder": "block/bronze_ladder", "aluminium_door": "item/aluminium_door", "steel_bars": "block/steel_bars", "bronze_bars": "block/bronze_bars", "industrial_glass_pane": "block/industrial_glass",
+FLAT_ICONS = {"periodic_table": "block/periodic_table", "aluminium_bars": "block/aluminium_bars", "bronze_ladder": "block/bronze_ladder", "aluminium_door": "item/aluminium_door", "steel_bars": "block/steel_bars", "bronze_bars": "block/bronze_bars", "industrial_glass_pane": "block/industrial_glass",
               "framed_bronze_glass_pane": "block/framed_bronze_glass", "steel_ladder": "block/steel_ladder", "steel_door": "item/steel_door", "bronze_door": "item/bronze_door"}
 DIRS = ("east", "north", "south", "west")
 

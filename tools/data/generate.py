@@ -3,7 +3,7 @@
 from common import *
 import re
 
-import content, content11, models, recipes
+import content, content11, content13, elements, models, recipes
 
 BLOCKS, ITEMS = content.BLOCKS, content.ITEMS
 
@@ -43,14 +43,14 @@ def tags():
     def tag(ns, path, values):
         write(RES / f"data/{ns}/tags/{path}.json", {"values": values})
     ends = lambda *suffixes: [k(n) for n in BLOCKS if n.endswith(suffixes)]
-    shovel, axe, hoe = ["sugar_block", "coal_dust_block"], ["soda_crate", "wooden_crate", "pallet", "cable_spool", "tool_shelf", "wooden_encased_shaft"], ["flour_sack"]
+    shovel, axe, hoe = ["sugar_block", "coal_dust_block"], ["soda_crate", "wooden_crate", "pallet", "cable_spool", "tool_shelf", "wooden_encased_shaft", "periodic_table"], ["flour_sack"]
     tag("minecraft", "block/mineable/pickaxe", [k(n) for n in BLOCKS if n not in shovel + axe + hoe])
     tag("minecraft", "block/mineable/shovel", list(map(k, shovel)))
     tag("minecraft", "block/mineable/axe", list(map(k, axe)))
     tag("minecraft", "block/mineable/hoe", list(map(k, hoe)))
     tag("minecraft", "block/climbable", ["kinetika:steel_ladder", "kinetika:bronze_ladder"])
     tag("minecraft", "block/needs_stone_tool", ["kinetika:tin_ore", "kinetika:deepslate_tin_ore", "kinetika:raw_tin_block", "kinetika:tin_block", "kinetika:bronze_block", "kinetika:aluminium_block"])
-    tag("minecraft", "block/needs_iron_tool", ["kinetika:tungsten_ore", "kinetika:deepslate_tungsten_ore", "kinetika:raw_tungsten_block", "kinetika:tungsten_block", "kinetika:steel_block", "kinetika:reinforced_concrete", "kinetika:reinforced_concrete_stairs", "kinetika:reinforced_concrete_slab"])
+    tag("minecraft", "block/needs_iron_tool", ["kinetika:tungsten_ore", "kinetika:deepslate_tungsten_ore", "kinetika:raw_tungsten_block", "kinetika:tungsten_block", "kinetika:titanium_block", "kinetika:platinum_ore", "kinetika:uranium_ore", "kinetika:titanium_ore", "kinetika:monazite_ore", "kinetika:steel_block", "kinetika:reinforced_concrete", "kinetika:reinforced_concrete_stairs", "kinetika:reinforced_concrete_slab"])
     tag("kinetika", "block/mineable/clockwork_drill", ["#minecraft:mineable/pickaxe", "#minecraft:mineable/shovel"])
     for kind in ("block", "item"):
         tag("minecraft", kind + "/stairs", ends("_stairs"))
@@ -69,6 +69,7 @@ def tags():
         tag("c", "item/plates/" + m, [f"kinetika:{m}_sheet"])
     tag("c", "item/raw_materials/tin", ["kinetika:raw_tin"])
     tag("c", "item/tools/wrench", ["kinetika:wrench"])
+    tag("c", "item/ingots/titanium", ["kinetika:titanium_ingot"])
     tag("c", "item/raw_materials/tungsten", ["kinetika:raw_tungsten"])
     tag("kinetika", "item/tungsten_tool_materials", ["kinetika:tungsten_ingot"])
     tag("minecraft", "item/enchantable/mining", ["kinetika:clockwork_drill", "kinetika:clockwork_chainsaw"])
@@ -85,7 +86,8 @@ def advancements():
         if parent is None:
             display["background"] = "kinetika:block/tuff_casing"
         write(DATA / f"advancement/{name}.json", ({"parent": k(parent)} if parent else {}) | {"display": display, "criteria": {
-            "has_item": {"trigger": "minecraft:inventory_changed", "conditions": {"items": [{"items": k(item)}]}}}})
+            criterion: {"trigger": "minecraft:inventory_changed", "conditions": {"items": [{"items": k(n)}]}}
+                                 for n, criterion in ([(item, "has_item")] if item else [(e["id"], e["id"]) for e in elements.TABLE])}})
     # recipes appear in the book as soon as one of their Kinetika ingredients (or tuff) has been picked up
     for name, r in recipes.OUT.items():
         if not r["type"].startswith("minecraft:crafting"):
@@ -116,6 +118,13 @@ def world():
     write(DATA / "worldgen/placed_feature/ore_bauxite.json", {"feature": "kinetika:ore_bauxite", "placement": [
         {"type": "minecraft:count", "count": 1}, {"type": "minecraft:in_square"},
         {"type": "minecraft:height_range", "height": {"type": "minecraft:uniform", "min_inclusive": {"absolute": 8}, "max_inclusive": {"absolute": 96}}}, {"type": "minecraft:biome"}]})
+    # chemistry: (block, blob size, tries per chunk, lowest, highest)
+    for name, size, count, low, high in (("rock_salt", 40, 1, 0, 80), ("sulfur_ore", 9, 5, -32, 64), ("fluorite_ore", 8, 4, -48, 48), ("sphalerite_ore", 9, 6, -40, 64), ("cinnabar_ore", 7, 4, -56, 32),
+                                         ("titanium_ore", 8, 5, -56, 40), ("pegmatite_ore", 14, 2, -24, 72), ("monazite_ore", 7, 4, -56, 24), ("platinum_ore", 4, 3, -64, 0), ("uranium_ore", 4, 3, -64, 8)):
+        both = [{"state": {"Name": k(name)}, "target": {"predicate_type": "minecraft:tag_match", "tag": f"minecraft:{rock}_ore_replaceables"}} for rock in ("stone", "deepslate")]
+        write(DATA / f"worldgen/configured_feature/{name}.json", {"type": "minecraft:ore", "config": {"size": size, "discard_chance_on_air_exposure": 0, "targets": both}})
+        write(DATA / f"worldgen/placed_feature/{name}.json", {"feature": k(name), "placement": [{"type": "minecraft:count", "count": count}, {"type": "minecraft:in_square"},
+            {"type": "minecraft:height_range", "height": {"type": "minecraft:uniform", "min_inclusive": {"absolute": low}, "max_inclusive": {"absolute": high}}}, {"type": "minecraft:biome"}]})
     # little lakes of crude oil: one try in 96 chunks, and only where a cave has a floor
     simple = lambda name, **p: {"type": "minecraft:simple_state_provider", "state": {"Name": name} | ({"Properties": p} if p else {})}
     write(DATA / "worldgen/configured_feature/oil_lake.json", {"type": "minecraft:lake", "config": {"barrier": simple("minecraft:tuff"), "fluid": simple("kinetika:crude_oil", level="0")}})
@@ -166,6 +175,7 @@ def handbook():
     made["kinetika:refined_oil_bucket"] = [fluid("crude_oil_bucket", "oil_refinery", "refined_oil_bucket")]
     made["kinetika:diesel_bucket"] = [fluid("refined_oil_bucket", "diesel_machine", "diesel_bucket")]
     made["kinetika:diesel_canister"] = [fluid("canister", "diesel_machine", "diesel_canister")]
+    made["kinetika:depleted_fuel_rod"] = [fluid("fuel_rod", "nuclear_reactor", "depleted_fuel_rod")]
     made["kinetika:mainspring"] = [fluid("spring", "winding_station", "mainspring")]
     made["kinetika:crude_oil_bucket"] = [{"kind": "world", "inputs": [["minecraft:bucket", 1]], "outputs": [["kinetika:crude_oil_bucket", 1, 1]]}]
     listed = {n for c in content11.CHAPTERS.values() for n in c[3] or ()}
@@ -209,16 +219,18 @@ def handbook():
 
 def check():
     """Everything except the creative motor must be obtainable starting from vanilla items."""
-    have = {"kinetika:raw_tin", "kinetika:tin_ore", "kinetika:deepslate_tin_ore", "kinetika:tungsten_ore", "kinetika:deepslate_tungsten_ore", "kinetika:raw_tungsten", "kinetika:bauxite"}
+    have = {"kinetika:raw_tin", "kinetika:tin_ore", "kinetika:deepslate_tin_ore", "kinetika:tungsten_ore", "kinetika:deepslate_tungsten_ore", "kinetika:raw_tungsten", "kinetika:bauxite",
+            *(k(n) for n in BLOCKS if n in ("rock_salt", "sulfur_ore", "fluorite_ore", "sphalerite_ore", "cinnabar_ore", "titanium_ore", "pegmatite_ore", "monazite_ore", "platinum_ore", "uranium_ore"))}
     ok = lambda i: not i.startswith("kinetika:") or i in have
     needs = {"pressing": ["mechanical_press", "depot"], "mixing": ["mechanical_mixer", "basin"], "milling": ["millstone", "hand_crank"], "crushing": ["crusher"],
              "alloying": ["alloy_smelter"], "rolling": ["rolling_mill"], "centrifuging": ["centrifuge"], "washing": ["mechanical_fan"], "sawing": ["mechanical_saw"],
              "blending": ["fluid_mixer"], "carbonating": ["carbonator"], "baking": ["industrial_oven"], "cooking": ["candy_cooker"], "freezing": ["freezer"],
              "turning": ["lathe"], "polishing": ["polisher"], "compacting": ["compactor"], "sifting": ["sifter"], "crystallizing": ["crystallizer"], "molding": ["molding_press"], "weaving": ["mechanical_loom"],
-             "painting": ["painting_machine"], "assembling": ["assembler"], "fermenting": ["fermenter"], "brewing": ["brewing_machine"], "frying": ["deep_fryer"]}
+             "painting": ["painting_machine"], "assembling": ["assembler"], "fermenting": ["fermenter"], "brewing": ["brewing_machine"], "frying": ["deep_fryer"],
+             "reacting": ["chemical_reactor"], "electrolyzing": ["electrolyzer"], "separating": ["element_separator"], "distilling": ["air_separator"], "fusing": ["particle_accelerator"]}
     # liquids: what comes out of the machine once its input can be made
     chain = {"kinetika:refined_oil_bucket": ["kinetika:oil_refinery", "kinetika:crude_oil_bucket"], "kinetika:diesel_bucket": ["kinetika:diesel_machine", "kinetika:refined_oil_bucket"],
-             "kinetika:diesel_canister": ["kinetika:diesel_bucket", "kinetika:canister"], "kinetika:mainspring": ["kinetika:spring", "kinetika:winding_station"]}
+             "kinetika:diesel_canister": ["kinetika:diesel_bucket", "kinetika:canister"], "kinetika:mainspring": ["kinetika:spring", "kinetika:winding_station"], "kinetika:depleted_fuel_rod": ["kinetika:fuel_rod", "kinetika:nuclear_reactor"]}
     have.add("kinetika:crude_oil_bucket")  # found in caves
     grew = True
     while grew:
@@ -236,7 +248,16 @@ def check():
                 grew = True
     missing = {k(n) for n in [*BLOCKS, *ITEMS]} - have - {"kinetika:creative_motor"}
     assert not missing, f"unobtainable: {missing}"
-    assert (len(BLOCKS), len(ITEMS)) == (388, 142), (len(BLOCKS), len(ITEMS))
+    assert (len(BLOCKS), len(ITEMS)) == (416, 292), (len(BLOCKS), len(ITEMS))
+    slots = {"reacting": 5, "electrolyzing": 2, "separating": 1, "distilling": 1, "fusing": 2, "compacting": 1, "assembling": 9}
+    consumed = set()
+    for name, recipe in recipes.OUT.items():
+        ins = [i["ingredient"] for i in recipe.get("inputs", [])]
+        assert len(ins) <= slots.get(name.split("/")[0], 9), f"too many inputs: {name}"
+        consumed |= {i for i in [*map(ingredient, ins), *recipe.get("ingredients", []), *recipe.get("key", {}).values()]}
+    print("elements without a use:", [e["symbol"] for e in elements.TABLE if k(e["id"]) not in consumed])
+    natural = {o["id"] for n, recipe in recipes.OUT.items() if not n.startswith("fusing/") for o in recipe.get("outputs", [])}
+    assert {e["n"] for e in elements.TABLE if k(e["id"]) not in natural} == content13.MADE, {e["symbol"] for e in elements.TABLE if k(e["id"]) not in natural}
     # every referenced texture exists, every texture is used
     used = set()
     for f in (ASSETS / "models").rglob("*.json"):
@@ -252,7 +273,7 @@ def check():
         for m in re.findall(r'"model": "kinetika:([^"]+)"', f.read_text()):
             assert (ASSETS / f"models/{m}.json").exists(), f"{f.name}: no model {m}"
     for name, recipe in recipes.OUT.items():
-        assert len(recipe.get("outputs", [])) <= 4, f"too many outputs: {name}"
+        assert len(recipe.get("outputs", [])) <= (8 if name.startswith(("separating/", "distilling/")) else 4), f"too many outputs: {name}"
     for n in BLOCKS:
         assert (ASSETS / f"blockstates/{n}.json").exists(), n
 

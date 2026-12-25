@@ -1,0 +1,20 @@
+{
+  "type": "kinetika:fusing",
+  "inputs": [
+    {
+      "ingredient": "kinetika:element_californium",
+      "count": 1
+    },
+    {
+      "ingredient": "kinetika:element_boron",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:element_lawrencium",
+      "count": 1
+    }
+  ],
+  "time": 368
+}

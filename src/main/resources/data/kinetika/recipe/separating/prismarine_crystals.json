@@ -1,0 +1,32 @@
+{
+  "type": "kinetika:separating",
+  "inputs": [
+    {
+      "ingredient": "minecraft:prismarine_crystals",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:element_magnesium",
+      "count": 1,
+      "chance": 0.4
+    },
+    {
+      "id": "kinetika:element_bromine",
+      "count": 1,
+      "chance": 0.2
+    },
+    {
+      "id": "kinetika:element_cobalt",
+      "count": 1,
+      "chance": 0.1
+    },
+    {
+      "id": "kinetika:element_silicon",
+      "count": 1,
+      "chance": 0.5
+    }
+  ],
+  "time": 80
+}

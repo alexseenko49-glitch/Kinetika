@@ -1,0 +1,24 @@
+{
+  "type": "kinetika:reacting",
+  "inputs": [
+    {
+      "ingredient": "kinetika:element_nitrogen",
+      "count": 4
+    },
+    {
+      "ingredient": "kinetika:element_hydrogen",
+      "count": 12
+    },
+    {
+      "ingredient": "kinetika:element_ruthenium",
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "kinetika:ammonia",
+      "count": 12
+    }
+  ],
+  "time": 300
+}
